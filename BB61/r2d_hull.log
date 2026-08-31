@@ -1,0 +1,297 @@
+# R2d self-checks
+  ok   lyndon(8) = the aperiodic necklaces, count = Witt's formula   71 Lyndon, 93 R2b rows, 22 imprimitive
+  ok   lyndon(12) = the aperiodic necklaces, count = Witt's formula   747 Lyndon, 801 R2b rows, 54 imprimitive
+  ok   lyndon(14) = the aperiodic necklaces, count = Witt's formula   2538 Lyndon, 2615 R2b rows, 77 imprimitive
+  ok   orbit_phi_true == R1a phi_fl at 1+sqrt2; reversal moves Phi   forward 6.20e-15, reversed 1.13e+00
+  ok   orbit_phi_true == R1a phi_fl at golden2; reversal is a symmetry (abar = 1/alpha)   forward 3.29e-15, reversed 3.24e-15
+  ok   orbit_phi_true == R1a phi_fl at root13; reversal moves Phi   forward 4.15e-15, reversed 9.44e-01
+  ok   golden2: F(omega) = sum_j (a-1)a^-j (omega_j + omega_{1-j}) -- the flip fixes F   worst 0.00e+00 over the 7 shifts
+  ok   bern_phi_true == phi_fl(circ_bernoulli)   diff 1.09e-16, R1a radius 2.46e-13
+  ok   circ_bernoulli(1,p).entropy() = H(p) on the whole grid   worst 5.55e-17
+  ok   Lyndon beats R2b's necklaces at both ends of the ladder   H=8: 4.6367e-02 vs 4.4968e-02 (1.031x); H=64: 1.2221e-02 vs 1.1891e-02 (1.028x)
+  ok   R2b's (1+sqrt2, H=32, q<=14) delta reproduced bit-for-bit   here 1.893317740929e-02, r2b_orbits.json 1.893317740929e-02
+  ok   R2d's two corrections to R2b's row are both improvements, and both tiny   R2b 1.893318e-02 -> per-coefficient eps 1.893318e-02 -> Lyndon 1.941875e-02 (1.0256x); the enclosure was never the binding term
+  ok   rmax_sub == weighted_maximin_lp (the m-free reformulation)   4.685647378e-02 vs 4.685647378e-02, m=226
+  ok   entropy LP: simplex, zero residual, floor respected   |sum-1| 4.4e-16, |V lam|_inf 1.1e-15
+  ok   orbits + Bernoulli cannot reach h_min at 1+sqrt2 (0.4407) at any H here   H=8: h <= 0.2986; H=32: h <= 0.1338; H=64: h <= 0.0777
+  ok   union entropy vector: orbits 0, Bernoulli H(p), M7 from the pool file; affine   129 M7 rows, 226 orbits at h=0, 7 Bernoulli; h_mix 0.035944303
+  ok   the orbit ladder carries no truncation to trust-rule   eps(H=128) = 3.06e-13 per coefficient, vs eps_L(12) = 1.01e-2
+# self-checks: 17 ok, 0 failed
+
+====================================================================================================
+R2d: R1b's certificates and R2a's m(H) ladder on the periodic-orbit hull
+====================================================================================================
+
+# ladder A -- m(H) on the orbit hull alone (Lyndon words, no window, no pool loop)
+    1+sqrt2 H=4    q<=14  m=2538   sigma 8.616e+00  delta +6.808015e-02  rho_up 3.3559e-01  e2 2.08e-14  K_H != empty  (2s)
+    1+sqrt2 H=8    q<=14  m=2538   sigma 8.441e+00  delta +4.636691e-02  rho_up 2.8680e-01  e2 5.64e-14  K_H != empty  (2s)
+    1+sqrt2 H=16   q<=14  m=2538   sigma 7.827e+00  delta +3.093043e-02  rho_up 2.0569e-01  e2 1.56e-13  K_H != empty  (2s)
+    1+sqrt2 H=32   q<=14  m=2538   sigma 7.072e+00  delta +1.941896e-02  rho_up 1.4667e-01  e2 4.36e-13  K_H != empty  (2s)
+    1+sqrt2 H=64   q<=14  m=2538   sigma 6.666e+00  delta +1.222125e-02  rho_up 1.0398e-01  e2 1.23e-12  K_H != empty  (8s)
+    1+sqrt2 H=128  q<=14  m=2538   sigma 5.167e+00  delta +3.242284e-03  rho_up 7.2638e-02  e2 3.46e-12  K_H != empty  (23s)
+    golden2 H=4    q<=14  m=2538   sigma 6.792e+00  delta +4.298954e-02  rho_up 1.7699e-01  e2 1.29e-14  K_H != empty  (2s)
+    golden2 H=8    q<=14  m=2538   sigma 6.403e+00  delta +2.721237e-02  rho_up 1.5165e-01  e2 3.41e-14  K_H != empty  (2s)
+    golden2 H=16   q<=14  m=2538   sigma 5.596e+00  delta +1.526807e-02  rho_up 1.1514e-01  e2 9.28e-14  K_H != empty  (2s)
+    golden2 H=32   q<=14  m=2538   sigma 5.146e+00  delta +5.617529e-03  rho_up 5.2902e-02  e2 2.58e-13  K_H != empty  (2s)
+    golden2 H=64   q<=14  m=2538   sigma 4.067e+00  delta +2.312592e-03  rho_up 2.8948e-02  e2 7.21e-13  K_H != empty  (4s)
+    golden2 H=128  q<=14  m=2538   sigma 2.980e+00  LP infeasible: 0 is not interior to this hull   rho_up 2.1348e-01  (5s)
+     root13 H=4    q<=14  m=2538   sigma 4.742e+00  delta +4.984950e-02  rho_up 2.8010e-01  e2 1.78e-14  K_H != empty  (2s)
+     root13 H=8    q<=14  m=2538   sigma 3.945e+00  delta +3.328504e-02  rho_up 1.8088e-01  e2 4.78e-14  K_H != empty  (2s)
+     root13 H=16   q<=14  m=2538   sigma 3.658e+00  delta +2.076080e-02  rho_up 2.0031e-01  e2 1.32e-13  K_H != empty  (2s)
+     root13 H=32   q<=14  m=2538   sigma 3.125e+00  delta +1.387464e-02  rho_up 1.4311e-01  e2 3.67e-13  K_H != empty  (4s)
+     root13 H=64   q<=14  m=2538   sigma 2.834e+00  delta +7.436936e-03  rho_up 1.0253e-01  e2 1.03e-12  K_H != empty  (5s)
+     root13 H=128  q<=14  m=2538   sigma 2.503e+00  delta +3.570206e-03  rho_up 7.3226e-02  e2 2.91e-12  K_H != empty  (41s)
+
+# ladder B -- the pool-augmentation loop, replaced by one integer
+     root13 H=32   q<=8   m=71      rank deficient
+     root13 H=32   q<=10  m=226    sigma 6.925e-01  delta +1.256151e-02  rho_up nan  e2 3.67e-13  K_H != empty  (0s)
+     root13 H=32   q<=12  m=747    sigma 1.798e+00  delta +1.471584e-02  rho_up nan  e2 3.67e-13  K_H != empty  (1s)
+     root13 H=32   q<=14  m=2538   sigma 3.125e+00  delta +1.387464e-02  rho_up nan  e2 3.67e-13  K_H != empty  (2s)
+     root13 H=32   q<=16  m=8800   sigma 5.473e+00  delta +1.279254e-02  rho_up nan  e2 3.67e-13  K_H != empty  (7s)
+     root13 H=64   q<=8   m=71      rank deficient
+     root13 H=64   q<=10  m=226    sigma 3.082e-01  LP infeasible: 0 is not interior to this hull   rho_up nan  (0s)
+     root13 H=64   q<=12  m=747    sigma 1.536e+00  delta +6.399102e-03  rho_up nan  e2 1.03e-12  K_H != empty  (1s)
+     root13 H=64   q<=14  m=2538   sigma 2.834e+00  delta +7.436936e-03  rho_up nan  e2 1.03e-12  K_H != empty  (2s)
+     root13 H=64   q<=16  m=8800   sigma 5.026e+00  delta +7.273271e-03  rho_up nan  e2 1.03e-12  K_H != empty  (8s)
+
+# ladder C -- R1b's entropy certificate: M7 alone, orbits alone, and the union
+    1+sqrt2 H=4        M7 m=65     q<=16   delta +1.9641e-08  E_4 >= 0.691073  (h_min 0.440687, upper 0.691068)  H_flat,H_ent > 4  (5s)
+    1+sqrt2 H=4     orb+B m=8807   q<=16   delta +6.3797e-08  E_4 >= 0.654875  (h_min 0.440687, upper 0.691068)  H_flat,H_ent > 4  (1s)
+    1+sqrt2 H=4     union m=8872   q<=16   delta +6.3723e-08  E_4 >= 0.691073  (h_min 0.440687, upper 0.691068)  H_flat,H_ent > 4  (1s)
+    1+sqrt2 H=8        M7 m=129    q<=16   delta +8.8806e-09  E_8 >= 0.690102  (h_min 0.440687, upper 0.690096)  H_flat,H_ent > 8  (5s)
+    1+sqrt2 H=8     orb+B m=8807   q<=16   delta +4.2661e-08  E_8 >= 0.616542  (h_min 0.440687, upper 0.690096)  H_flat,H_ent > 8  (2s)
+    1+sqrt2 H=8     union m=8936   q<=16   delta +4.2572e-08  E_8 >= 0.690101  (h_min 0.440687, upper 0.690096)  H_flat,H_ent > 8  (2s)
+    1+sqrt2 H=16       M7 m=257    q<=16   delta +4.1629e-09  E_16 >= 0.689054  (h_min 0.440687, upper 0.689063)  H_flat,H_ent > 16  (6s)
+    1+sqrt2 H=16    orb+B m=8807   q<=16   delta +2.8682e-08  E_16 >= 0.598889  (h_min 0.440687, upper 0.689063)  H_flat,H_ent > 16  (4s)
+    1+sqrt2 H=16    union m=9064   q<=16   delta +2.8574e-08  E_16 >= 0.689053  (h_min 0.440687, upper 0.689063)  H_flat,H_ent > 16  (3s)
+    1+sqrt2 H=32       M7 m=513    q<=16   delta +1.8391e-09  E_32 >= 0.687024  (h_min 0.440687, upper 0.687346)  H_flat,H_ent > 32  (6s)
+    1+sqrt2 H=32    orb+B m=8807   q<=16   delta +1.8293e-08  E_32 >= 0.551803  (h_min 0.440687, upper 0.687346)  H_flat,H_ent > 32  (8s)
+    1+sqrt2 H=32    union m=9320   q<=16   delta +1.8190e-08  E_32 >= 0.687024  (h_min 0.440687, upper 0.687346)  H_flat,H_ent > 32  (6s)
+    1+sqrt2 H=64       M7 m=1025   q<=16   delta +5.3756e-10  E_64 >= 0.677497  (h_min 0.440687, upper 0.683271)  H_flat,H_ent > 64  (9s)
+    1+sqrt2 H=64    orb+B m=8807   q<=16   delta +1.1805e-08  E_64 >= 0.499723  (h_min 0.440687, upper 0.683271)  H_flat,H_ent > 64  (19s)
+    1+sqrt2 H=64    union m=9832   q<=16   delta +1.1696e-08  E_64 >= 0.677794  (h_min 0.440687, upper 0.683271)  H_flat,H_ent > 64  (18s)
+    golden2 H=4        M7 m=65     q<=16   delta +1.4078e-08  E_4 >= 0.671937  (h_min 0.481212, upper 0.672111)  H_flat,H_ent > 4  (5s)
+    golden2 H=4     orb+B m=8807   q<=16   delta +3.9486e-08  E_4 >= 0.424741  (h_min 0.481212, upper 0.672111)  H_flat > 4 only  (1s)
+    golden2 H=4     union m=8872   q<=16   delta +3.9443e-08  E_4 >= 0.671936  (h_min 0.481212, upper 0.672111)  H_flat,H_ent > 4  (1s)
+    golden2 H=8        M7 m=129    q<=16   delta +4.3244e-09  E_8 >= 0.648870  (h_min 0.481212, upper 0.649254)  H_flat,H_ent > 8  (5s)
+    golden2 H=8     orb+B m=8807   q<=16   delta +2.4891e-08  E_8 >= 0.374354  (h_min 0.481212, upper 0.649254)  H_flat > 8 only  (2s)
+    golden2 H=8     union m=8936   q<=16   delta +2.4853e-08  E_8 >= 0.648870  (h_min 0.481212, upper 0.649254)  H_flat,H_ent > 8  (2s)
+    golden2 H=16       M7 m=257    q<=16   delta +1.6631e-09  E_16 >= 0.639979  (h_min 0.481212, upper 0.640665)  H_flat,H_ent > 16  (6s)
+    golden2 H=16    orb+B m=8807   q<=16   delta +1.4238e-08  E_16 >= 0.306285  (h_min 0.481212, upper 0.640665)  H_flat > 16 only  (3s)
+    golden2 H=16    union m=9064   q<=16   delta +1.4209e-08  E_16 >= 0.639979  (h_min 0.481212, upper 0.640665)  H_flat,H_ent > 16  (3s)
+    golden2 H=32       M7 m=513    q<=16   delta +4.2254e-10  E_32 >= 0.576990  (h_min 0.481212, upper 0.596576)  H_flat,H_ent > 32  (6s)
+    golden2 H=32    orb+B m=8807   q<=16   delta +5.6376e-09  E_32 >= 0.175504  (h_min 0.481212, upper 0.596576)  H_flat > 32 only  (6s)
+    golden2 H=32    union m=9320   q<=16   delta +5.6036e-09  E_32 >= 0.581060  (h_min 0.481212, upper 0.596576)  H_flat,H_ent > 32  (7s)
+    golden2 H=64       M7 m=1025    0 not in conv: NOT certified  (6s)
+    golden2 H=64    orb+B m=8807   q<=16   delta +2.5955e-09  E_64 >= 0.113757  (h_min 0.481212, upper 0.544161)  H_flat > 64 only  (12s)
+    golden2 H=64    union m=9832   q<=16   delta +2.6072e-09  E_64 >= 0.481560  (h_min 0.481212, upper 0.544161)  H_flat,H_ent > 64  (16s)
+     root13 H=4        M7 m=65     q<=16   delta +1.3976e-08  E_4 >= 0.681613  (h_min 0.597382, upper 0.681631)  H_flat,H_ent > 4  (5s)
+     root13 H=4     orb+B m=8807   q<=16   delta +4.5805e-08  E_4 >= 0.548082  (h_min 0.597382, upper 0.681631)  H_flat > 4 only  (1s)
+     root13 H=4     union m=8872   q<=16   delta +4.5745e-08  E_4 >= 0.681613  (h_min 0.597382, upper 0.681631)  H_flat,H_ent > 4  (1s)
+     root13 H=8        M7 m=129    q<=16   delta +5.7754e-09  E_8 >= 0.679789  (h_min 0.597382, upper 0.679809)  H_flat,H_ent > 8  (6s)
+     root13 H=8     orb+B m=8807   q<=16   delta +3.0686e-08  E_8 >= 0.523372  (h_min 0.597382, upper 0.679809)  H_flat > 8 only  (2s)
+     root13 H=8     union m=8936   q<=16   delta +3.0599e-08  E_8 >= 0.679788  (h_min 0.597382, upper 0.679809)  H_flat,H_ent > 8  (2s)
+     root13 H=16       M7 m=257    q<=16   delta +2.5900e-09  E_16 >= 0.672729  (h_min 0.597382, upper 0.672736)  H_flat,H_ent > 16  (6s)
+     root13 H=16    orb+B m=8807   q<=16   delta +1.9068e-08  E_16 >= 0.456693  (h_min 0.597382, upper 0.672736)  H_flat > 16 only  (3s)
+     root13 H=16    union m=9064   q<=16   delta +1.9010e-08  E_16 >= 0.672728  (h_min 0.597382, upper 0.672736)  H_flat,H_ent > 16  (3s)
+     root13 H=32       M7 m=513    q<=16   delta +7.2352e-10  E_32 >= 0.668510  (h_min 0.597382, upper 0.668581)  H_flat,H_ent > 32  (6s)
+     root13 H=32    orb+B m=8807   q<=16   delta +1.2780e-08  E_32 >= 0.431811  (h_min 0.597382, upper 0.668581)  H_flat > 32 only  (7s)
+     root13 H=32    union m=9320   q<=16   delta +1.2677e-08  E_32 >= 0.668509  (h_min 0.597382, upper 0.668581)  H_flat,H_ent > 32  (7s)
+     root13 H=64       M7 m=1025   q<=16   delta +2.4582e-10  E_64 >= 0.653915  (h_min 0.597382, upper 0.654501)  H_flat,H_ent > 64  (9s)
+     root13 H=64    orb+B m=8807   q<=16   delta +7.2607e-09  E_64 >= 0.348330  (h_min 0.597382, upper 0.654501)  H_flat > 64 only  (17s)
+     root13 H=64    union m=9832   q<=16   delta +7.1770e-09  E_64 >= 0.653919  (h_min 0.597382, upper 0.654501)  H_flat,H_ent > 64  (19s)
+
+#   the one row that needs a deeper pool: R1b's refutation, at q <= 18
+    golden2 H=64    union m=32074  q<=18   delta +2.3908e-09  E_64 >= 0.483661  (h_min 0.481212, upper 0.544161)  H_flat,H_ent > 64  (76s)
+
+# and past the M7 ladder's reach, by raising q instead of running a loop
+     root13 H=256  q<=14  m=2538   sigma 2.168e+00  delta +1.366062e-03  rho_up nan  e2 8.21e-12  K_H != empty  (9s)
+     root13 H=256  q<=16  m=8800   sigma 4.120e+00  delta +2.192813e-03  rho_up nan  e2 8.21e-12  K_H != empty  (31s)
+     root13 H=256  q<=18  m=31042  sigma 7.280e+00  delta +2.301457e-03  rho_up nan  e2 8.21e-12  K_H != empty  (151s)
+     root13 H=512  q<=18  m=31042  sigma 6.965e+00  delta +1.060626e-03  rho_up nan  e2 2.32e-11  K_H != empty  (687s)
+
+# wrote /home/ralf/math/lean-code/BB61/r2d_hull.json
+
+# ladder A, continued: the two units the q<=14 hull does not reach
+    1+sqrt2 H=256  q<=14  m=2538   sigma 2.215e+00  LP infeasible: 0 is not interior to this hull   rho_up nan  (5s)
+    1+sqrt2 H=256  q<=16  m=8800   sigma 7.133e+00  delta +3.353588e-03  rho_up nan  e2 9.77e-12  K_H != empty  (68s)
+    1+sqrt2 H=256  q<=18  m=31042  sigma 2.095e+01  delta +4.315003e-03  rho_up nan  e2 9.77e-12  K_H != empty  (425s)
+    golden2 H=128  q<=16  m=8800   sigma 6.082e+00  delta +3.296221e-04  rho_up nan  e2 2.03e-12  K_H != empty  (9s)
+    golden2 H=128  q<=18  m=31042  sigma 1.086e+01  delta +6.666116e-04  rho_up nan  e2 2.03e-12  K_H != empty  (40s)
+    golden2 H=256  q<=18  m=31042  sigma 9.653e+00  LP infeasible: 0 is not interior to this hull   rho_up nan  (121s)
+
+# rho at R2a's own search budget (starts=8, iters=30), so the two ladders are
+#   comparable line for line.  rho^ = sqrt(2H) rho is the scale-free reading.
+    1+sqrt2 H=4    q<=14  rho_up 3.355926e-01  sqrt(2H) rho 0.9492  (0s)
+    1+sqrt2 H=8    q<=14  rho_up 2.883860e-01  sqrt(2H) rho 1.1535  (0s)
+    1+sqrt2 H=16   q<=14  rho_up 2.056927e-01  sqrt(2H) rho 1.1636  (0s)
+    1+sqrt2 H=32   q<=14  rho_up 1.466692e-01  sqrt(2H) rho 1.1734  (1s)
+    1+sqrt2 H=64   q<=14  rho_up 1.039783e-01  sqrt(2H) rho 1.1764  (6s)
+    1+sqrt2 H=128  q<=14  rho_up 7.263811e-02  sqrt(2H) rho 1.1622  (20s)
+    golden2 H=4    q<=14  rho_up 1.769913e-01  sqrt(2H) rho 0.5006  (0s)
+    golden2 H=8    q<=14  rho_up 1.516536e-01  sqrt(2H) rho 0.6066  (0s)
+    golden2 H=16   q<=14  rho_up 1.144481e-01  sqrt(2H) rho 0.6474  (0s)
+    golden2 H=32   q<=14  rho_up 5.290211e-02  sqrt(2H) rho 0.4232  (0s)
+    golden2 H=64   q<=14  rho_up 2.894815e-02  sqrt(2H) rho 0.3275  (2s)
+    golden2 H=128  q<=14  rho_up 9.467417e-02  sqrt(2H) rho 1.5148  (2s)
+     root13 H=4    q<=14  rho_up 2.496497e-01  sqrt(2H) rho 0.7061  (0s)
+     root13 H=8    q<=14  rho_up 1.813828e-01  sqrt(2H) rho 0.7255  (0s)
+     root13 H=16   q<=14  rho_up 2.003096e-01  sqrt(2H) rho 1.1331  (0s)
+     root13 H=32   q<=14  rho_up 1.431097e-01  sqrt(2H) rho 1.1449  (2s)
+     root13 H=64   q<=14  rho_up 1.025278e-01  sqrt(2H) rho 1.1600  (3s)
+     root13 H=128  q<=14  rho_up 7.322647e-02  sqrt(2H) rho 1.1716  (38s)
+
+# ladder B redone at 1+sqrt2 WITH the geometric side: the hull is monotone in
+#   q, the certificate is not -- Theorem 1' has the ceiling R <= 1/sum_j g_j.
+    1+sqrt2 H=32   q<=8   m=71      rank deficient
+    1+sqrt2 H=32   q<=10  m=226    sigma 7.938e-01  delta +2.236338e-03  rho_up 1.1675e-02  e2 4.36e-13  K_H != empty  (0s)
+    1+sqrt2 H=32   q<=12  m=747    sigma 2.594e+00  delta +1.691386e-02  rho_up 1.4465e-01  e2 4.36e-13  K_H != empty  (1s)
+    1+sqrt2 H=32   q<=14  m=2538   sigma 7.072e+00  delta +1.941896e-02  rho_up 1.4667e-01  e2 4.36e-13  K_H != empty  (3s)
+    1+sqrt2 H=32   q<=16  m=8800   sigma 1.172e+01  delta +1.831374e-02  rho_up 1.4815e-01  e2 4.36e-13  K_H != empty  (10s)
+    1+sqrt2 H=64   q<=8   m=71      rank deficient
+    1+sqrt2 H=64   q<=10  m=226     rank deficient
+    1+sqrt2 H=64   q<=12  m=747    sigma 1.831e+00  delta +5.934933e-03  rho_up 9.8846e-02  e2 1.23e-12  K_H != empty  (1s)
+    1+sqrt2 H=64   q<=14  m=2538   sigma 6.666e+00  delta +1.222125e-02  rho_up 1.0398e-01  e2 1.23e-12  K_H != empty  (8s)
+    1+sqrt2 H=64   q<=16  m=8800   sigma 1.095e+01  delta +1.181478e-02  rho_up 1.0488e-01  e2 1.23e-12  K_H != empty  (34s)
+
+# why golden2 is the hard unit: distinct Phi points among the Lyndon words
+    1+sqrt2 q<=12: 747 Lyndon words, 505 up to reversal, 524 distinct Phi at H=8   
+    golden2 q<=12: 747 Lyndon words, 505 up to reversal, 464 distinct Phi at H=8   
+     root13 q<=12: 747 Lyndon words, 505 up to reversal, 706 distinct Phi at H=8   
+
+# wrote /home/ralf/math/lean-code/BB61/r2d_hull.json
+
+# ladder A, in the scale-free normalisation rho^ = sqrt(2H) rho.  R2a read
+#   `rho ~ H^-0.95` off the M7 pool; on a pool with no window and no loop the
+#   exponent is 1/2, i.e. rho^ is CONSTANT and the hull does not thin at all.
+      alpha     H    q          delta   rho (upper)  sqrt(2H) rho  gamma_d  gamma_r
+    1+sqrt2     4   14   6.808015e-02  3.355926e-01      0.949199      nan      nan
+    1+sqrt2     8   14   4.636691e-02  2.867955e-01      1.147182    0.554    0.227
+    1+sqrt2    16   14   3.093043e-02  2.056927e-01      1.163574    0.584    0.480
+    1+sqrt2    32   14   1.941896e-02  1.466692e-01      1.173354    0.672    0.488
+    1+sqrt2    64   14   1.222125e-02  1.039783e-01      1.176380    0.668    0.496
+    1+sqrt2   128   14   3.242284e-03  7.263811e-02      1.162210    1.914    0.517
+    golden2     4   14   4.298954e-02  1.769913e-01      0.500607      nan      nan
+    golden2     8   14   2.721237e-02  1.516536e-01      0.606614    0.660    0.223
+    golden2    16   14   1.526807e-02  1.151428e-01      0.651346    0.834    0.397
+    golden2    32   14   5.617529e-03  5.290211e-02      0.423217    1.443    1.122
+    golden2    64   14   2.312592e-03  2.894815e-02      0.327511    1.280    0.870
+    golden2   128   14  not certified
+     root13     4   14   4.984950e-02  2.801021e-01      0.792249      nan      nan
+     root13     8   14   3.328504e-02  1.808804e-01      0.723522    0.583    0.631
+     root13    16   14   2.076080e-02  2.003096e-01      1.133122    0.681   -0.147
+     root13    32   14   1.387464e-02  1.431097e-01      1.144878    0.581    0.485
+     root13    64   14   7.436936e-03  1.025278e-01      1.159970    0.900    0.481
+     root13   128   14   3.570206e-03  7.322647e-02      1.171624    1.059    0.486
+     root13   256   14   1.366062e-03           nan           nan    1.386      nan
+     root13   256   16   2.192813e-03           nan           nan      nan      nan
+     root13   256   18   2.301457e-03           nan           nan      nan      nan
+     root13   512   18   1.060626e-03           nan           nan    1.118      nan
+    1+sqrt2   256   14  not certified
+    1+sqrt2   256   16   3.353588e-03           nan           nan      nan      nan
+    1+sqrt2   256   18   4.315003e-03           nan           nan      nan      nan
+    golden2   128   16   3.296221e-04           nan           nan      nan      nan
+    golden2   128   18   6.666116e-04           nan           nan      nan      nan
+    golden2   256   18  not certified
+
+#   rho again at R2a's own search budget (starts=8, iters=30)
+      alpha     H   rho (upper)  sqrt(2H) rho
+    1+sqrt2     4  3.355926e-01        0.9492
+    1+sqrt2     8  2.883860e-01        1.1535
+    1+sqrt2    16  2.056927e-01        1.1636
+    1+sqrt2    32  1.466692e-01        1.1734
+    1+sqrt2    64  1.039783e-01        1.1764
+    1+sqrt2   128  7.263811e-02        1.1622
+    golden2     4  1.769913e-01        0.5006
+    golden2     8  1.516536e-01        0.6066
+    golden2    16  1.144481e-01        0.6474
+    golden2    32  5.290211e-02        0.4232
+    golden2    64  2.894815e-02        0.3275
+    golden2   128  9.467417e-02        1.5148
+     root13     4  2.496497e-01        0.7061
+     root13     8  1.813828e-01        0.7255
+     root13    16  2.003096e-01        1.1331
+     root13    32  1.431097e-01        1.1449
+     root13    64  1.025278e-01        1.1600
+     root13   128  7.322647e-02        1.1716
+
+# the M7 ladder of note-1061-R2a.html sec 7, in the same normalisation
+    1+sqrt2     4   M7                 1.188349e-01      0.336116
+    1+sqrt2     8   M7                 7.456049e-02      0.298242
+    1+sqrt2    16   M7                 3.919952e-02      0.221746
+    1+sqrt2    32   M7                 2.249992e-02      0.179999
+    1+sqrt2    64   M7                 8.470519e-03      0.095833
+
+# ladder B -- the loop, replaced by one integer.  `rho` grows with `q` (the hull)
+#   while `delta` need not (the certificate): Theorem 1' pays 1/sum_j g_j per row.
+      alpha     H    q       m          delta   rho (upper)
+    1+sqrt2    32    8      71            nan           nan
+    1+sqrt2    32   10     226   2.236338e-03  1.167456e-02
+    1+sqrt2    32   12     747   1.691386e-02  1.446545e-01
+    1+sqrt2    32   14    2538   1.941896e-02  1.466692e-01
+    1+sqrt2    32   16    8800   1.831374e-02  1.481550e-01
+    1+sqrt2    64    8      71            nan           nan
+    1+sqrt2    64   10     226            nan           nan
+    1+sqrt2    64   12     747   5.934933e-03  9.884563e-02
+    1+sqrt2    64   14    2538   1.222125e-02  1.039783e-01
+    1+sqrt2    64   16    8800   1.181478e-02  1.048752e-01
+      alpha     H    q       m          delta   rho (upper)
+     root13    32    8      71            nan           nan
+     root13    32   10     226   1.256151e-02           nan
+     root13    32   12     747   1.471584e-02           nan
+     root13    32   14    2538   1.387464e-02           nan
+     root13    32   16    8800   1.279254e-02           nan
+     root13    64    8      71            nan           nan
+     root13    64   10     226            nan           nan
+     root13    64   12     747   6.399102e-03           nan
+     root13    64   14    2538   7.436936e-03           nan
+     root13    64   16    8800   7.273271e-03           nan
+
+# ladder C -- E_H from below, by pool
+      alpha     H   pool    q       m        delta     E_H >=     h_min     upper  verdict
+    1+sqrt2     4     M7   16      65   1.9641e-08   0.691073  0.440687  0.691068  H_flat,H_ent > 4
+    1+sqrt2     4  orb+B   16    8807   6.3797e-08   0.654875  0.440687  0.691068  H_flat,H_ent > 4
+    1+sqrt2     4  union   16    8872   6.3723e-08   0.691073  0.440687  0.691068  H_flat,H_ent > 4
+    1+sqrt2     8     M7   16     129   8.8806e-09   0.690102  0.440687  0.690096  H_flat,H_ent > 8
+    1+sqrt2     8  orb+B   16    8807   4.2661e-08   0.616542  0.440687  0.690096  H_flat,H_ent > 8
+    1+sqrt2     8  union   16    8936   4.2572e-08   0.690101  0.440687  0.690096  H_flat,H_ent > 8
+    1+sqrt2    16     M7   16     257   4.1629e-09   0.689054  0.440687  0.689063  H_flat,H_ent > 16
+    1+sqrt2    16  orb+B   16    8807   2.8682e-08   0.598889  0.440687  0.689063  H_flat,H_ent > 16
+    1+sqrt2    16  union   16    9064   2.8574e-08   0.689053  0.440687  0.689063  H_flat,H_ent > 16
+    1+sqrt2    32     M7   16     513   1.8391e-09   0.687024  0.440687  0.687346  H_flat,H_ent > 32
+    1+sqrt2    32  orb+B   16    8807   1.8293e-08   0.551803  0.440687  0.687346  H_flat,H_ent > 32
+    1+sqrt2    32  union   16    9320   1.8190e-08   0.687024  0.440687  0.687346  H_flat,H_ent > 32
+    1+sqrt2    64     M7   16    1025   5.3756e-10   0.677497  0.440687  0.683271  H_flat,H_ent > 64
+    1+sqrt2    64  orb+B   16    8807   1.1805e-08   0.499723  0.440687  0.683271  H_flat,H_ent > 64
+    1+sqrt2    64  union   16    9832   1.1696e-08   0.677794  0.440687  0.683271  H_flat,H_ent > 64
+    golden2     4     M7   16      65   1.4078e-08   0.671937  0.481212  0.672111  H_flat,H_ent > 4
+    golden2     4  orb+B   16    8807   3.9486e-08   0.424741  0.481212  0.672111  H_flat > 4 only
+    golden2     4  union   16    8872   3.9443e-08   0.671936  0.481212  0.672111  H_flat,H_ent > 4
+    golden2     8     M7   16     129   4.3244e-09   0.648870  0.481212  0.649254  H_flat,H_ent > 8
+    golden2     8  orb+B   16    8807   2.4891e-08   0.374354  0.481212  0.649254  H_flat > 8 only
+    golden2     8  union   16    8936   2.4853e-08   0.648870  0.481212  0.649254  H_flat,H_ent > 8
+    golden2    16     M7   16     257   1.6631e-09   0.639979  0.481212  0.640665  H_flat,H_ent > 16
+    golden2    16  orb+B   16    8807   1.4238e-08   0.306285  0.481212  0.640665  H_flat > 16 only
+    golden2    16  union   16    9064   1.4209e-08   0.639979  0.481212  0.640665  H_flat,H_ent > 16
+    golden2    32     M7   16     513   4.2254e-10   0.576990  0.481212  0.596576  H_flat,H_ent > 32
+    golden2    32  orb+B   16    8807   5.6376e-09   0.175504  0.481212  0.596576  H_flat > 32 only
+    golden2    32  union   16    9320   5.6036e-09   0.581060  0.481212  0.596576  H_flat,H_ent > 32
+    golden2    64     M7   16    1025 no certificate
+    golden2    64  orb+B   16    8807   2.5955e-09   0.113757  0.481212  0.544161  H_flat > 64 only
+    golden2    64  union   16    9832   2.6072e-09   0.481560  0.481212  0.544161  H_flat,H_ent > 64
+     root13     4     M7   16      65   1.3976e-08   0.681613  0.597382  0.681631  H_flat,H_ent > 4
+     root13     4  orb+B   16    8807   4.5805e-08   0.548082  0.597382  0.681631  H_flat > 4 only
+     root13     4  union   16    8872   4.5745e-08   0.681613  0.597382  0.681631  H_flat,H_ent > 4
+     root13     8     M7   16     129   5.7754e-09   0.679789  0.597382  0.679809  H_flat,H_ent > 8
+     root13     8  orb+B   16    8807   3.0686e-08   0.523372  0.597382  0.679809  H_flat > 8 only
+     root13     8  union   16    8936   3.0599e-08   0.679788  0.597382  0.679809  H_flat,H_ent > 8
+     root13    16     M7   16     257   2.5900e-09   0.672729  0.597382  0.672736  H_flat,H_ent > 16
+     root13    16  orb+B   16    8807   1.9068e-08   0.456693  0.597382  0.672736  H_flat > 16 only
+     root13    16  union   16    9064   1.9010e-08   0.672728  0.597382  0.672736  H_flat,H_ent > 16
+     root13    32     M7   16     513   7.2352e-10   0.668510  0.597382  0.668581  H_flat,H_ent > 32
+     root13    32  orb+B   16    8807   1.2780e-08   0.431811  0.597382  0.668581  H_flat > 32 only
+     root13    32  union   16    9320   1.2677e-08   0.668509  0.597382  0.668581  H_flat,H_ent > 32
+     root13    64     M7   16    1025   2.4582e-10   0.653915  0.597382  0.654501  H_flat,H_ent > 64
+     root13    64  orb+B   16    8807   7.2607e-09   0.348330  0.597382  0.654501  H_flat > 64 only
+     root13    64  union   16    9832   7.1770e-09   0.653919  0.597382  0.654501  H_flat,H_ent > 64
+    golden2    64  union   18   32074   2.3908e-09   0.483661  0.481212  0.544161  H_flat,H_ent > 64

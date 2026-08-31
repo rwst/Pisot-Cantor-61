@@ -1,0 +1,42 @@
+=== L*(H, d) with the exact Jacobian ===
+d=2 H=8    L=8   |  4 its | ||Phi|| 6.126e-02 -> 3.980e-17 (floor 4.9e-14) | sup|Phi_h| 2.70e-17 | max|dq| 1.057e-01 | REACHED | 0s
+  -> d=2 H=8     L* = 8
+d=2 H=16   L=8   |  4 its | ||Phi|| 6.442e-02 -> 4.731e-17 (floor 9.8e-14) | sup|Phi_h| 2.97e-17 | max|dq| 1.357e-01 | REACHED | 0s
+  -> d=2 H=16    L* = 8
+d=2 H=32   L=8   |  5 its | ||Phi|| 8.117e-02 -> 1.056e-13 (floor 8.1e-14) | sup|Phi_h| 5.28e-14 | max|dq| 3.049e-01 | REACHED | 1s
+  -> d=2 H=32    L* = 8
+d=2 H=64   L=8   | 33 its | ||Phi|| 9.675e-02 -> 2.664e-02 (floor 6.7e-14) | sup|Phi_h| 1.37e-02 | max|dq| 5.000e-01 | stalls | 10s
+d=2 H=64   L=10  |  7 its | ||Phi|| 9.675e-02 -> 3.957e-14 (floor 6.7e-14) | sup|Phi_h| 2.11e-14 | max|dq| 4.545e-01 | REACHED | 5s
+  -> d=2 H=64    L* = 10
+d=2 H=128  L=8   | 39 its | ||Phi|| 1.118e-01 -> 5.543e-02 (floor 5.6e-14) | sup|Phi_h| 1.99e-02 | max|dq| 5.000e-01 | stalls | 19s
+d=2 H=128  L=10  | 39 its | ||Phi|| 1.118e-01 -> 2.410e-02 (floor 5.6e-14) | sup|Phi_h| 1.13e-02 | max|dq| 5.000e-01 | stalls | 40s
+d=2 H=128  L=12  |  7 its | ||Phi|| 1.118e-01 -> 4.399e-16 (floor 5.6e-14) | sup|Phi_h| 2.35e-16 | max|dq| 4.681e-01 | REACHED | 20s
+  -> d=2 H=128   L* = 12
+d=3 H=8    L=8   |  3 its | ||Phi|| 2.017e-03 -> 1.707e-17 (floor 8.1e-14) | sup|Phi_h| 1.66e-17 | max|dq| 5.634e-03 | REACHED | 0s
+  -> d=3 H=8     L* = 8
+d=3 H=16   L=8   |  3 its | ||Phi|| 2.047e-03 -> 8.320e-15 (floor 7.3e-14) | sup|Phi_h| 5.03e-15 | max|dq| 1.005e-02 | REACHED | 0s
+  -> d=3 H=16    L* = 8
+d=3 H=32   L=8   |  5 its | ||Phi|| 2.048e-03 -> 5.359e-17 (floor 6.6e-14) | sup|Phi_h| 5.21e-17 | max|dq| 1.558e-02 | REACHED | 1s
+  -> d=3 H=32    L* = 8
+d=3 H=64   L=8   |  6 its | ||Phi|| 2.106e-03 -> 1.441e-14 (floor 7.5e-14) | sup|Phi_h| 1.02e-14 | max|dq| 5.998e-02 | REACHED | 2s
+  -> d=3 H=64    L* = 8
+d=3 H=128  L=8   | 39 its | ||Phi|| 2.106e-03 -> 3.586e-08 (floor 6.8e-14) | sup|Phi_h| 1.80e-08 | max|dq| 1.364e-01 | stalls | 25s
+d=3 H=128  L=10  |  5 its | ||Phi|| 2.106e-03 -> 2.085e-16 (floor 6.8e-14) | sup|Phi_h| 1.55e-16 | max|dq| 3.843e-02 | REACHED | 7s
+  -> d=3 H=128   L* = 10
+d=4 H=8    L=8   |  4 its | ||Phi|| 1.610e-03 -> 2.149e-13 (floor 7.4e-14) | sup|Phi_h| 2.11e-13 | max|dq| 1.202e-02 | REACHED | 0s
+  -> d=4 H=8     L* = 8
+d=4 H=16   L=8   |  5 its | ||Phi|| 1.610e-03 -> 3.809e-14 (floor 7.6e-14) | sup|Phi_h| 3.62e-14 | max|dq| 1.184e-02 | REACHED | 0s
+  -> d=4 H=16    L* = 8
+d=4 H=32   L=8   | 39 its | ||Phi|| 1.610e-03 -> 1.331e-11 (floor 6.9e-14) | sup|Phi_h| 1.32e-11 | max|dq| 1.695e-02 | stalls | 12s
+d=4 H=32   L=10  |  9 its | ||Phi|| 1.610e-03 -> 4.301e-14 (floor 6.9e-14) | sup|Phi_h| 4.20e-14 | max|dq| 5.929e-03 | REACHED | 4s
+  -> d=4 H=32    L* = 10
+d=4 H=64   L=8   | 39 its | ||Phi|| 1.610e-03 -> 4.628e-11 (floor 7.1e-14) | sup|Phi_h| 2.84e-11 | max|dq| 1.580e-02 | stalls | 18s
+d=4 H=64   L=10  | 39 its | ||Phi|| 1.610e-03 -> 1.819e-11 (floor 7.1e-14) | sup|Phi_h| 1.12e-11 | max|dq| 5.986e-03 | stalls | 43s
+d=4 H=64   L=12  | 39 its | ||Phi|| 1.610e-03 -> 2.020e-12 (floor 7.1e-14) | sup|Phi_h| 1.52e-12 | max|dq| 4.224e-03 | REACHED | 103s
+  -> d=4 H=64    L* = 12
+d=4 H=128  L=8   | 39 its | ||Phi|| 1.610e-03 -> 3.914e-09 (floor 7.3e-14) | sup|Phi_h| 2.26e-09 | max|dq| 2.363e-02 | stalls | 33s
+d=4 H=128  L=10  | 39 its | ||Phi|| 1.610e-03 -> 3.867e-11 (floor 7.3e-14) | sup|Phi_h| 1.84e-11 | max|dq| 1.273e-02 | stalls | 75s
+d=4 H=128  L=12  | 39 its | ||Phi|| 1.610e-03 -> 4.182e-12 (floor 7.3e-14) | sup|Phi_h| 2.05e-12 | max|dq| 8.415e-03 | stalls | 197s
+d=4 H=128  L=14  | 39 its | ||Phi|| 1.610e-03 -> 1.052e-12 (floor 7.3e-14) | sup|Phi_h| 5.77e-13 | max|dq| 5.200e-03 | REACHED | 811s
+  -> d=4 H=128   L* = 14
+-> /home/ralf/math/lean-code/BB61/r3b_jacobian.json

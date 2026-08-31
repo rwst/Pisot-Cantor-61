@@ -1,0 +1,19 @@
+# R2a pool ladder  alpha^2 = 2 alpha + 1  (1+sqrt2)  H = [128, 256, 512]
+    minimize_pressure H=128: P=-2.355473019  1s
+Traceback (most recent call last):
+  File "/home/ralf/math/lean-code/BB61/r2a_pool.py", line 241, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/ralf/math/lean-code/BB61/r2a_pool.py", line 234, in main
+    build(A, B, name, Hs)
+    ~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ralf/math/lean-code/BB61/r2a_pool.py", line 195, in build
+    out_ = p.members(base_pool(p), label=f"H={H} ")
+  File "/home/ralf/math/lean-code/BB61/r2a_pool.py", line 142, in members
+    out = self.member(x)
+  File "/home/ralf/math/lean-code/BB61/r2a_pool.py", line 129, in member
+    c = R.circ_from_weights(LPOOL, w, TDEN)
+  File "/home/ralf/math/lean-code/BB61/r1a_enclose.py", line 225, in circ_from_weights
+    assert excess <= 4 * n, (
+           ^^^^^^^^^^^^^^^
+AssertionError: circ_from_weights: input is not a near-circulation (excess flow 3495355 > 4*2^L = 16384); is `w` built from a stationary vector?

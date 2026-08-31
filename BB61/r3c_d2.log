@@ -1,0 +1,4 @@
+  d=2 H=64   L=10  cap 0.30 | K=173 | ||Phi|| 2.291e-04 (+rad 4.7e-14) | s_min 9.112e-03 | eta 7.354e-03 rho 1.47e-02 | kappa 3.9966e+12 | fails | h(mu) >= -4019583.897699 | 22s
+  d=2 H=64   L=12  cap 0.30 | K=173 | ||Phi|| 5.855e-21 (+rad 3.6e-15) | s_min 1.153e-02 | eta 2.065e-12 rho 4.13e-12 | kappa 2.9650e-01 | CERTIFIED | h(mu) >= 0.682967 | 16s
+  d=2 H=128  L=12  cap 0.30 | K=175 | ||Phi|| 2.009e-05 (+rad 3.3e-10) | s_min 5.986e-03 | eta 1.516e-03 rho 3.03e-03 | kappa 1.2696e+17 | fails | h(mu) >= -40572158745.180084 | 107s
+  d=2 H=128  L=14  cap 0.30 | K=175 | ||Phi|| 4.627e-17 (+rad 1.6e-14) | s_min 7.564e-03 | eta 2.346e-11 rho 4.69e-11 | kappa 4.1495e+02 | fails | h(mu) >= 0.680685 | 587s

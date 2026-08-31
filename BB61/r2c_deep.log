@@ -1,0 +1,112 @@
+# R2c  1+sqrt2  alpha=2.414213562  h_min=0.440687  budget=0.2525  log2=0.693147
+  search (9,9) L=18 eps=7.179e-04;  penalty rate kappa * eps(L=24) = kappa * 5.102e-05;  deep L=22
+# ladder at kappa = 1
+  k=1       H=4    P~=0.691081  sum h|a|=     0.31  surrogate=0.691181  max|x|=0.080  . 1s
+  k=1       H=8    P~=0.690136  sum h|a|=     0.90  surrogate=0.690424  max|x|=0.071  . 8s
+  k=1       H=16   P~=0.689160  sum h|a|=     1.44  surrogate=0.689622  max|x|=0.087  . 36s
+  k=1       H=32   P~=0.687662  sum h|a|=     3.37  surrogate=0.688743  max|x|=0.087  . 57s
+  k=1       H=64   P~=0.686361  sum h|a|=     6.32  surrogate=0.688386  max|x|=0.086  . 82s
+  k=1       H=128  P~=0.686364  sum h|a|=     6.31  surrogate=0.688386  max|x|=0.086  . 62s
+  k=1       H=256  P~=0.686363  sum h|a|=     6.31  surrogate=0.688386  max|x|=0.086  . 71s
+  k=1       H=512  P~=0.686363  sum h|a|=     6.31  surrogate=0.688386  max|x|=0.086  . 96s
+# certificates at L = 22
+  deep window (11,11) L=22 err=1.2317e-04  built in 0s
+    k=1       H=4    L=22  Lambda_enc=0.691200  Lambda_cw=0.691339  P_deep=0.691081  log2-Lam=+0.00195  k_ww=0.4929  <log2  6s
+    k=1       H=8    L=22  Lambda_enc=0.690351  Lambda_cw=0.690872  P_deep=0.690134  log2-Lam=+0.00280  k_ww=0.3112  <log2  8s
+    k=1       H=16   L=22  Lambda_enc=0.689481  Lambda_cw=0.690310  P_deep=0.689158  log2-Lam=+0.00367  k_ww=0.2890  <log2  10s
+    k=1       H=32   L=22  Lambda_enc=0.688227  Lambda_cw=0.690311  P_deep=0.687661  log2-Lam=+0.00492  k_ww=0.2168  <log2  14s
+    k=1       H=64   L=22  Lambda_enc=0.687383  Lambda_cw=0.691296  P_deep=0.686369  log2-Lam=+0.00576  k_ww=0.2073  <log2  22s
+    k=1       H=128  L=22  Lambda_enc=0.687383  Lambda_cw=0.691273  P_deep=0.686372  log2-Lam=+0.00576  k_ww=0.2071  <log2  32s
+    k=1       H=256  L=22  Lambda_enc=0.687384  Lambda_cw=0.691265  P_deep=0.686371  log2-Lam=+0.00576  k_ww=0.2073  <log2  53s
+    k=1       H=512  L=22  Lambda_enc=0.687384  Lambda_cw=0.691261  P_deep=0.686371  log2-Lam=+0.00576  k_ww=0.2073  <log2  95s
+# ladder at kappa = 0.25
+  k=0.25    H=4    P~=0.691078  sum h|a|=     0.33  surrogate=0.691104  max|x|=0.081  . 1s
+  k=0.25    H=8    P~=0.690121  sum h|a|=     0.97  surrogate=0.690199  max|x|=0.071  . 3s
+  k=0.25    H=16   P~=0.689100  sum h|a|=     1.79  surrogate=0.689244  max|x|=0.090  . 7s
+  k=0.25    H=32   P~=0.687432  sum h|a|=     4.63  surrogate=0.687803  max|x|=0.090  . 36s
+  k=0.25    H=64   P~=0.684652  sum h|a|=    15.28  surrogate=0.685877  max|x|=0.091  . 69s
+  k=0.25    H=128  P~=0.683075  sum h|a|=    28.43  surrogate=0.685354  max|x|=0.092  . 101s
+  k=0.25    H=256  P~=0.682966  sum h|a|=    29.66  surrogate=0.685343  max|x|=0.091  . 122s
+  k=0.25    H=512  P~=0.682517  sum h|a|=    34.36  surrogate=0.685270  max|x|=0.091  . 167s
+# certificates at L = 22
+  deep window (11,11) L=22 err=1.2317e-04  built in 0s
+    k=0.25    H=4    L=22  Lambda_enc=0.691200  Lambda_cw=0.691348  P_deep=0.691078  log2-Lam=+0.00195  k_ww=0.4799  <log2  6s
+    k=0.25    H=8    L=22  Lambda_enc=0.690353  Lambda_cw=0.690920  P_deep=0.690119  log2-Lam=+0.00279  k_ww=0.3095  <log2  8s
+    k=0.25    H=16   L=22  Lambda_enc=0.689454  Lambda_cw=0.690531  P_deep=0.689099  log2-Lam=+0.00369  k_ww=0.2560  <log2  10s
+    k=0.25    H=32   L=22  Lambda_enc=0.688131  Lambda_cw=0.691067  P_deep=0.687432  log2-Lam=+0.00502  k_ww=0.1954  <log2  14s
+    k=0.25    H=64   L=22  Lambda_enc=0.686790  Lambda_cw=0.696603  P_deep=0.684683  log2-Lam=+0.00636  k_ww=0.1781  <log2  22s
+    k=0.25    H=128  L=22  Lambda_enc=0.686703  Lambda_cw=0.705232  P_deep=0.683141  log2-Lam=+0.00644  k_ww=0.1619  <log2  34s
+    k=0.25    H=256  L=22  Lambda_enc=0.686739  Lambda_cw=0.706031  P_deep=0.683037  log2-Lam=+0.00641  k_ww=0.1613  <log2  58s
+    k=0.25    H=512  L=22  Lambda_enc=0.687455  Lambda_cw=0.709246  P_deep=0.682628  log2-Lam=+0.00569  k_ww=0.1815  <log2  102s
+# ladder at kappa = 0.0625
+  k=0.0625  H=4    P~=0.691078  sum h|a|=     0.33  surrogate=0.691084  max|x|=0.082  . 1s
+  k=0.0625  H=8    P~=0.690120  sum h|a|=     0.99  surrogate=0.690140  max|x|=0.071  . 2s
+  k=0.0625  H=16   P~=0.689092  sum h|a|=     1.97  surrogate=0.689131  max|x|=0.090  . 1s
+  k=0.0625  H=32   P~=0.687389  sum h|a|=     5.56  surrogate=0.687501  max|x|=0.091  . 11s
+  k=0.0625  H=64   P~=0.684471  sum h|a|=    19.24  surrogate=0.684857  max|x|=0.093  . 41s
+  k=0.0625  H=128  P~=0.682122  sum h|a|=    48.28  surrogate=0.683089  max|x|=0.097  . 83s
+  k=0.0625  H=256  P~=0.681759  sum h|a|=    54.89  surrogate=0.682859  max|x|=0.095  . 117s
+  k=0.0625  H=512  P~=0.678820  sum h|a|=   119.24  surrogate=0.681209  max|x|=0.096  . 156s
+# certificates at L = 22
+  deep window (11,11) L=22 err=1.2317e-04  built in 0s
+    k=0.0625  H=4    L=22  Lambda_enc=0.691200  Lambda_cw=0.691350  P_deep=0.691078  log2-Lam=+0.00195  k_ww=0.4768  <log2  7s
+    k=0.0625  H=8    L=22  Lambda_enc=0.690356  Lambda_cw=0.690936  P_deep=0.690118  log2-Lam=+0.00279  k_ww=0.3084  <log2  8s
+    k=0.0625  H=16   L=22  Lambda_enc=0.689456  Lambda_cw=0.690663  P_deep=0.689090  log2-Lam=+0.00369  k_ww=0.2398  <log2  10s
+    k=0.0625  H=32   L=22  Lambda_enc=0.688143  Lambda_cw=0.691754  P_deep=0.687389  log2-Lam=+0.00500  k_ww=0.1754  <log2  15s
+    k=0.0625  H=64   L=22  Lambda_enc=0.686972  Lambda_cw=0.699517  P_deep=0.684512  log2-Lam=+0.00618  k_ww=0.1652  <log2  23s
+    k=0.0625  H=128  L=22  Lambda_enc=0.688072  Lambda_cw=0.719735  P_deep=0.682231  log2-Lam=+0.00508  k_ww=0.1563  <log2  37s
+    k=0.0625  H=256  L=22  Lambda_enc=0.689190  Lambda_cw=0.724442  P_deep=0.681880  log2-Lam=+0.00396  k_ww=0.1721  <log2  60s
+    k=0.0625  H=512  L=22  Lambda_enc=0.698331  Lambda_cw=0.771721  P_deep=0.679355  log2-Lam=-0.00518  k_ww=0.2057  .  107s
+# ladder at kappa = 0
+  k=0       H=4    P~=0.691078  sum h|a|=     0.33  surrogate=0.691078  max|x|=0.082  . 1s
+  k=0       H=8    P~=0.690120  sum h|a|=     1.00  surrogate=0.690120  max|x|=0.071  . 2s
+  k=0       H=16   P~=0.689091  sum h|a|=     2.03  surrogate=0.689091  max|x|=0.091  . 1s
+  k=0       H=32   P~=0.687385  sum h|a|=     5.97  surrogate=0.687385  max|x|=0.091  . 2s
+  k=0       H=64   P~=0.684443  sum h|a|=    22.22  surrogate=0.684443  max|x|=0.094  . 3s
+  k=0       H=128  P~=0.681985  sum h|a|=    65.23  surrogate=0.681985  max|x|=0.099  . 4s
+  k=0       H=256  P~=0.681510  sum h|a|=   104.12  surrogate=0.681510  max|x|=0.097  . 5s
+  k=0       H=512  P~=0.678079  sum h|a|=   299.04  surrogate=0.678079  max|x|=0.101  . 8s
+# certificates at L = 22
+  deep window (11,11) L=22 err=1.2317e-04  built in 0s
+    k=0       H=4    L=22  Lambda_enc=0.691200  Lambda_cw=0.691351  P_deep=0.691078  log2-Lam=+0.00195  k_ww=0.4758  <log2  7s
+    k=0       H=8    L=22  Lambda_enc=0.690357  Lambda_cw=0.690942  P_deep=0.690118  log2-Lam=+0.00279  k_ww=0.3078  <log2  8s
+    k=0       H=16   L=22  Lambda_enc=0.689459  Lambda_cw=0.690712  P_deep=0.689089  log2-Lam=+0.00369  k_ww=0.2346  <log2  10s
+    k=0       H=32   L=22  Lambda_enc=0.688162  Lambda_cw=0.692079  P_deep=0.687385  log2-Lam=+0.00499  k_ww=0.1681  <log2  15s
+    k=0       H=64   L=22  Lambda_enc=0.687121  Lambda_cw=0.701816  P_deep=0.684488  log2-Lam=+0.00603  k_ww=0.1531  <log2  23s
+    k=0       H=128  L=22  Lambda_enc=0.689208  Lambda_cw=0.732786  P_deep=0.682111  log2-Lam=+0.00394  k_ww=0.1406  <log2  37s
+    k=0       H=256  L=22  Lambda_enc=0.692911  Lambda_cw=0.762392  P_deep=0.681660  log2-Lam=+0.00024  k_ww=0.1396  <log2  62s
+    k=0       H=512  L=22  Lambda_enc=0.718830  Lambda_cw=0.910579  P_deep=0.678932  log2-Lam=-0.02568  k_ww=0.1724  .  111s
+# wrote /home/ralf/math/lean-code/BB61/r2c_deep.json
+# certifying all 24 rows at L = 24
+  deep window (12,12) L=24 err=5.1018e-05  built in 0s
+    k=1       H=16   L=24  Lambda_enc=0.689291  Lambda_cw=0.689656  P_deep=0.689159  log2-Lam=+0.00386  k_ww=0.2874  <log2  41s
+    k=1       H=32   L=24  Lambda_enc=0.687892  Lambda_cw=0.688783  P_deep=0.687662  log2-Lam=+0.00525  k_ww=0.2136  <log2  59s
+    k=1       H=64   L=24  Lambda_enc=0.686777  Lambda_cw=0.688433  P_deep=0.686370  log2-Lam=+0.00637  k_ww=0.2007  <log2  87s
+    k=1       H=128  L=24  Lambda_enc=0.686779  Lambda_cw=0.688414  P_deep=0.686373  log2-Lam=+0.00637  k_ww=0.2004  <log2  134s
+    k=1       H=256  L=24  Lambda_enc=0.686778  Lambda_cw=0.688405  P_deep=0.686372  log2-Lam=+0.00637  k_ww=0.2006  <log2  227s
+    k=1       H=512  L=24  Lambda_enc=0.686778  Lambda_cw=0.688400  P_deep=0.686372  log2-Lam=+0.00637  k_ww=0.2006  <log2  414s
+    k=0.25    H=16   L=24  Lambda_enc=0.689245  Lambda_cw=0.689717  P_deep=0.689099  log2-Lam=+0.00390  k_ww=0.2543  <log2  43s
+    k=0.25    H=32   L=24  Lambda_enc=0.687717  Lambda_cw=0.688970  P_deep=0.687432  log2-Lam=+0.00543  k_ww=0.1920  <log2  64s
+    k=0.25    H=64   L=24  Lambda_enc=0.685516  Lambda_cw=0.689677  P_deep=0.684686  log2-Lam=+0.00763  k_ww=0.1695  <log2  92s
+    k=0.25    H=128  L=24  Lambda_enc=0.684476  Lambda_cw=0.692353  P_deep=0.683153  log2-Lam=+0.00867  k_ww=0.1451  <log2  141s
+    k=0.25    H=256  L=24  Lambda_enc=0.684408  Lambda_cw=0.692603  P_deep=0.683052  log2-Lam=+0.00874  k_ww=0.1426  <log2  233s
+    k=0.25    H=512  L=24  Lambda_enc=0.684382  Lambda_cw=0.693697  P_deep=0.682656  log2-Lam=+0.00877  k_ww=0.1567  <log2  412s
+    k=0.0625  H=16   L=24  Lambda_enc=0.689241  Lambda_cw=0.689770  P_deep=0.689090  log2-Lam=+0.00391  k_ww=0.2380  <log2  41s
+    k=0.0625  H=32   L=24  Lambda_enc=0.687695  Lambda_cw=0.689236  P_deep=0.687389  log2-Lam=+0.00545  k_ww=0.1717  <log2  61s
+    k=0.0625  H=64   L=24  Lambda_enc=0.685479  Lambda_cw=0.690798  P_deep=0.684515  log2-Lam=+0.00767  k_ww=0.1563  <log2  93s
+    k=0.0625  H=128  L=24  Lambda_enc=0.684372  Lambda_cw=0.697872  P_deep=0.682253  log2-Lam=+0.00878  k_ww=0.1369  <log2  146s
+    k=0.0625  H=256  L=24  Lambda_enc=0.684520  Lambda_cw=0.699593  P_deep=0.681915  log2-Lam=+0.00863  k_ww=0.1480  <log2  244s
+    k=0.0625  H=512  L=24  Lambda_enc=0.685648  Lambda_cw=0.717845  P_deep=0.679533  log2-Lam=+0.00750  k_ww=0.1600  <log2  451s
+    k=0       H=16   L=24  Lambda_enc=0.689241  Lambda_cw=0.689790  P_deep=0.689090  log2-Lam=+0.00391  k_ww=0.2327  <log2  46s
+    k=0       H=32   L=24  Lambda_enc=0.687700  Lambda_cw=0.689371  P_deep=0.687385  log2-Lam=+0.00545  k_ww=0.1643  <log2  68s
+    k=0       H=64   L=24  Lambda_enc=0.685517  Lambda_cw=0.691747  P_deep=0.684492  log2-Lam=+0.00763  k_ww=0.1440  <log2  103s
+    k=0       H=128  L=24  Lambda_enc=0.684658  Lambda_cw=0.703241  P_deep=0.682136  log2-Lam=+0.00849  k_ww=0.1206  <log2  164s
+    k=0       H=256  L=24  Lambda_enc=0.685363  Lambda_cw=0.715237  P_deep=0.681705  log2-Lam=+0.00778  k_ww=0.1096  <log2  278s
+    k=0       H=512  L=24  Lambda_enc=0.690078  Lambda_cw=0.775303  P_deep=0.679221  log2-Lam=+0.00307  k_ww=0.1133  <log2  502s
+# wrote /home/ralf/math/lean-code/BB61/r2c_deep.json
+  deep window (13,13) L=26 err=2.1132e-05  built in 0s
+    k=0.0625  H=128  L=26  Lambda_enc=0.683077  Lambda_cw=0.688806  P_deep=0.682251  log2-Lam=+0.01007  k_ww=0.1289  <log2  814s
+# wrote /home/ralf/math/lean-code/BB61/r2c_deep.json
+  deep window (13,13) L=26 err=2.1132e-05  built in 0s
+    k=0.0625  H=512  L=26  Lambda_enc=0.681768  Lambda_cw=0.695456  P_deep=0.679535  log2-Lam=+0.01138  k_ww=0.1411  <log2  1921s
+# wrote /home/ralf/math/lean-code/BB61/r2c_deep.json

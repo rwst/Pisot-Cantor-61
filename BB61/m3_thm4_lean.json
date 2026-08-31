@@ -1,0 +1,34 @@
+{
+ "T1": {
+  "ok": true,
+  "msg": "the decomposition (alpha-1)alpha^j = T_j - c_j holds over 6 setups and 40 depths, worst residual 2.90e-95, and every T_j is a rational integer -- this identity, and only this, is why the past drops out"
+ },
+ "T2": {
+  "ok": true,
+  "msg": "Tr_m t(om+) = ladderHead + Ftilde(sigma^m om) + E_m on 576 (setup, word, depth) triples, worst residual 5.72e-112 at 120 dps"
+ },
+ "T3": {
+  "ok": true,
+  "msg": "the bound |E_m| <= (W+1)|beta|^m holds on all 672 instances, worst ratio 0.4822 (tightest setup 0.4822); and the constant does not split: the window tail alone already exceeds 1*|beta|^m by 1.00x, so neither summand of W+1 can be dropped"
+ },
+ "T4": {
+  "ok": true,
+  "msg": "over 4000 random (n, k, x, y): the Lipschitz ratio never exceeds 1 (worst 0.999721, so the constant 2pi|n| is not loose by much) and the integer head is invisible to the character (worst 2.99e-116)"
+ },
+ "T5": {
+  "ok": true,
+  "msg": "Theorem 4 on 1248 (setup, periodic-orbit measure, h, depth) instances -- each periodic orbit carries a genuine sigma-invariant measure -- worst ratio |nu-hat(h Tr_m) - Phi_h| / (2pi|h|(W+1)|beta|^m) = 0.1667"
+ },
+ "T6": {
+  "ok": true,
+  "msg": "Bernoulli(1/2) in closed form: nu-hat(Tr_m) -> Phi_1 on all 6 setups, residual at m = 11 between 1.59e-14 and 6.83e-06; every observed geometric decay rate is at or below the proved |beta| (at 2+sqrt3, 0.0971 against 0.2679), so Theorem 4's rate holds for a measure as well as pointwise -- and is not attained: on Bernoulli the two halves of E_m partly cancel, and at norm -1 the successive ratios oscillate"
+ },
+ "T7": {
+  "ok": true,
+  "msg": "M3 Cor. 5 at integer frequencies: on 36 (setup, periodic-orbit measure, h) instances the ladder limit exists and equals Phi_h -- worst residual at depths 14-16 is 1.34e-05. None of these measures is Bernoulli; the plateau M0 and M1 saw only for Bernoulli is a property of EVERY invariant measure, which is what turns it from an opportunity into a scope restriction.  Plateau moduli at h = 1 range over 0.0960 to 0.8130"
+ },
+ "T8": {
+  "ok": true,
+  "msg": "anchor: |Phi_h| along M0's own ladder 780, 2911, 10864, ... at 2+sqrt3 settles at 0.359300, against the 0.359300 of M0's plateau table -- so the Lean `phiCoeff` is the note's Phi, with the same normalisation"
+ }
+}

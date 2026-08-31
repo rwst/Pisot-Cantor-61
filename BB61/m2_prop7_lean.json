@@ -1,0 +1,42 @@
+{
+ "P1": {
+  "ok": true,
+  "msg": "sum_m c_m = -(d-1) exactly on all 9287 Pisot; the sum is real (max deviation 0.0e+00 over both parts)"
+ },
+ "P2": {
+  "ok": true,
+  "msg": "diam K = P - (-Q) = sum_m |c_m| on 1514 rows (max deviation 2.3e-13, vs M0 stored D 9.5e-11); 41 x 4000 random words all inside [-Q, P]"
+ },
+ "P3": {
+  "ok": true,
+  "msg": "diam K = (d-1) + 2 sum_{c_m>0} c_m on 1514 rows (max deviation 3.2e-12)"
+ },
+ "P4": {
+  "ok": true,
+  "msg": "diam K = d-1 iff no c_m > 0, on all 1514 rows; attained by 210/12/1 of 440/505/569 rows at degrees 2/3/4 -- the bound is reached, not merely approached"
+ },
+ "P5": {
+  "ok": true,
+  "msg": "(d-1) <= diam K <= Delta on all 9287 Pisot; min(diam K - (d-1)) = 0 to float64 precision at every degree (-2.2e-15/-2.2e-15/-3.6e-15) -- the note's \"attained, not approached\"; min(Delta - diam K) = -3.55e-14/-5.86e-14/0.197"
+ },
+ "P6": {
+  "ok": true,
+  "msg": "2 Delta < g fires for 0 of 9287 Pisot; min 2Delta/g = 2.20 / 4.81 / 8.34 at degrees 2/3/4 (note: 2.20 / 4.81 / 8.34)"
+ },
+ "P7": {
+  "ok": true,
+  "msg": "2 diam K < g fires for 0 of 9287 Pisot (min 2 diam K/g = 2.20 / 4.81 / 7.74); and 20000 sampled points of C(alpha) at each of 24 alpha all avoid (1/alpha, (alpha-1)/alpha), whose length is g"
+ },
+ "P8": {
+  "ok": true,
+  "msg": "Delta = |beta-1|/(1-|beta|) = sum_m |c_m| = diam K at all 440 quadratics unconditionally (max deviation 0.0e+00); above degree two it holds exactly when every conjugate is real and they share a sign -- 92/0 of the 8847 cubics and quartics, characterisation exact"
+ },
+ "P9": {
+  "ok": true,
+  "msg": "X^2-aX+1, a = 3..60: alpha > 2, beta = 1/alpha in (0,1), every c_m < 0, and Delta = diam K = d-1 = 1 exactly (all three); alpha(4) = 2+sqrt3 (dev 0.0e+00); alpha(22) gives 2Delta/g = 2.2005, which IS P6's degree-2 minimum"
+ },
+ "P10": {
+  "ok": true,
+  "msg": "2Delta/g = 2/g on the family, strictly > 2 and strictly decreasing for a = 3..2000 (8.472136 down to 2.002002); at a = 10^6 it is 2 + 4.0e-06 -- the constant 2 is the exact infimum, never attained"
+ }
+}

@@ -1,0 +1,15 @@
+X^3-4X^2-3X-1    alpha=4.68578  h_min=0.514844  pool window (8,4) eps=7.0e-03
+   H=1    E_ub=0.622801 (|Phi|<=4.1e-17)   E_lb=0.622838  atoms=3     NO CERTIFICATE of degree <= 1  43s
+   H=2    E_ub=0.619127 (|Phi|<=7.0e-12)   E_lb=0.619179  atoms=5     NO CERTIFICATE of degree <= 2  79s
+   H=4    E_ub=0.613889 (|Phi|<=2.5e-10)   E_lb=0.613950  atoms=9     NO CERTIFICATE of degree <= 4  159s
+   H=8    E_ub=0.574819 (|Phi|<=2.9e-10)   E_lb=0.574930  atoms=17    NO CERTIFICATE of degree <= 8  330s
+   H=16   E_ub=0.565371 (|Phi|<=3.7e-09)   E_lb=0.565674  atoms=33    NO CERTIFICATE of degree <= 16  655s
+   H=32   E_ub=0.459327 (|Phi|<=1.1e-08)   E_lb=infeasible  atoms=0       1191s
+   H=64   E_ub=0.432406 (|Phi|<=6.5e-09)   E_lb=infeasible  atoms=0       2524s
+X^3-4X^2-4X-1    alpha=4.86454  h_min=0.527324  pool window (8,4) eps=6.0e-03
+   H=1    E_ub=0.688638 (|Phi|<=5.9e-13)   E_lb=0.688634  atoms=3     NO CERTIFICATE of degree <= 1  32s
+   H=2    E_ub=0.688596 (|Phi|<=4.2e-12)   E_lb=0.688592  atoms=5     NO CERTIFICATE of degree <= 2  62s
+   H=4    E_ub=0.688594 (|Phi|<=3.2e-13)   E_lb=0.688590  atoms=9     NO CERTIFICATE of degree <= 4  123s
+   H=8    E_ub=0.603756 (|Phi|<=2.4e-08)   E_lb=0.598190  atoms=17    NO CERTIFICATE of degree <= 8  250s
+   H=16   E_ub=0.592477 (|Phi|<=3.5e-09)   E_lb=0.582675  atoms=33    NO CERTIFICATE of degree <= 16  512s
+   H=32   E_ub=0.450231 (|Phi|<=4.7e-08)   E_lb=infeasible  atoms=0       1080s

@@ -1,0 +1,13 @@
+1+sqrt2  reproducing m4_frontier.json: search (8,8) eps=1.73e-03, deep [20, 22, 24]
+   H=4   P~=0.691156002 (M4 0.691156002, +2.0e-11)  sum h|a|=0.2409 (-1.1e-08)
+   H=8   P~=0.690599777 (M4 0.690599811, -3.4e-08)  sum h|a|=0.4675 (+1.8e-05)
+   H=16  P~=0.689921780 (M4 0.689922331, -5.5e-07)  sum h|a|=0.7300 (+3.0e-04)
+   H=24  P~=0.689922129 (M4 0.689922069, +6.0e-08)  sum h|a|=0.7299 (-3.2e-05)
+   H=32  P~=0.689922129 (M4 0.689922069, +6.0e-08)  sum h|a|=0.7299 (-3.2e-05)
+   H=48  P~=0.689922111 (M4 0.689922051, +6.0e-08)  sum h|a|=0.7299 (-3.2e-05)
+   H=64  P~=0.689922094 (M4 0.689922034, +6.0e-08)  sum h|a|=0.7299 (-3.2e-05)
+   CERT L=20  H=16  Lambda_ub=0.690323375 (M4 0.690323631, -2.6e-07)  enclose_blk bitwise  cw_ub bitwise  4s
+   CERT L=22  H=16  Lambda_ub=0.690086043 (M4 0.690086473, -4.3e-07)  enclose_blk bitwise  cw_ub bitwise  18s
+   CERT L=24  H=16  Lambda_ub=0.689989451 (M4 0.689989953, -5.0e-07)  enclose_blk bitwise  cw_ub bitwise  93s
+  worst certificate deviation +5.0e-07, worst ladder deviation +5.5e-07, 236s
+# wrote r2c_repro.json

@@ -1,0 +1,46 @@
+{
+ "D1": {
+  "ok": true,
+  "msg": "M*L <= ceil(ML/R)*R on all 9287 Pisot x 10 depths, and rho^{M'} <= alpha^{-M} on the 440 quadratics recomputed exactly at 60 digits"
+ },
+ "D2": {
+  "ok": true,
+  "msg": "2^{M+M'} <= 2*2^{M(1+L/R)} on all 9287 Pisot x 10 depths"
+ },
+ "D3": {
+  "ok": true,
+  "msg": "1 + L/R - L = (1-(L-1)(R-1))/R on all 9287 Pisot (max deviation 4.5e-13)"
+ },
+ "D4": {
+  "ok": true,
+  "msg": "slope < 0  <->  (L-1)(R-1) > 1  <->  A < 1 on all 9287 Pisot"
+ },
+ "D5": {
+  "ok": true,
+  "msg": "log2 T <= 1 + log2(1+C/(1-rho)) + M*slope at both constants, all 9287 Pisot x 10 depths; largest excess of log2 T over the bound is 0.0e+00, i.e. within the 1e-9 float tolerance -- the bound is attained, not merely valid"
+ },
+ "D6": {
+  "ok": true,
+  "msg": "T(M, ceil(ML/R)) < 1 at the M the affine bound predicts, for all 221 firing Pisot; worst M = 938 at alpha = 8.015564 (A = 0.999066)"
+ },
+ "D7": {
+  "ok": true,
+  "msg": "engine certificate = 2(2K+1) * coverTotal exactly, on 120 quadratics x 3 depths (max relative deviation 0.0e+00)"
+ },
+ "D8": {
+  "ok": true,
+  "K": 3,
+  "factor": 14,
+  "slope": -0.0827257408918518,
+  "M_bound": 75,
+  "M_first": 63
+ },
+ "D9": {
+  "ok": true,
+  "msg": "Cor. 3 with C_alpha: T(17,17) = 0.9877 at 2+sqrt5 and T(751,1502) = 0.9994 at X^3-8X^2-1, both < 1 (note: 0.987 and \"T < 1\")"
+ },
+ "D10": {
+  "ok": true,
+  "msg": "certified M blows up at the ceiling: min M over the 3 cases with (L-1)(R-1)-1 < 0.05 is 100, max M over the 126 cases with (L-1)(R-1)-1 > 1 is 4"
+ }
+}

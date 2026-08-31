@@ -1,0 +1,3 @@
+# R2e frozen-centre pool   alpha=2.414213562  h_min=0.440687  L=12  window (6,6) eps=1.01e-02  centre frozen at H0=64  target H=128  T=1e10  enclosure (60,60)
+H=128  pool 2049 (skipped 0)  frozen at H0=64  entropy LP    --     hull distance 1.046e-02  radius 1.48e-13  repair 8.8e-07  entropies [0.552506, 0.684441]  47402s
+# wrote /home/ralf/math/lean-code/BB61/r2e_pool_frozen.json

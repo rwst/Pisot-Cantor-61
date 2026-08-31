@@ -1,0 +1,44 @@
+[
+ {
+  "id": "G1",
+  "what": "bitwise: Window == the naive reference (WP1 reorders nothing)",
+  "ok": true,
+  "detail": "240 comparisons over 4 alpha, 3 windows, 5 mode counts, all identical to the last bit"
+ },
+ {
+  "id": "G2",
+  "what": "the published rows recompute from their stored data",
+  "ok": true,
+  "detail": "m3_2r3.json: 8 recorded (P, delta) pairs at their own windows, worst deviation 1.7e-13 ; m4_frontier.json: 2 stored certificates re-certified from their own multiplier and window, worst deviation 0.0e+00 ; m4_lean_cert.json: a^8 < b^8 W 193 is True and the mean-corrected rate 0.600637 < h_min 0.658479, in exact integer arithmetic ; m7_price.json: all 17 recorded brackets have E_lb <= E_ub within the section-4 truncation slack"
+ },
+ {
+  "id": "G3",
+  "what": "every approximation is inside the enclosure (WP3, WP4, WP5)",
+  "ok": true,
+  "detail": "over 54 multipliers: pressure_ub + delta_bound encloses the reported pressure everywhere (True); eps == err + 1/(2G) exactly (True); the WP3 grid deviation is 0.811 of pi S1/G and the WP4 coefficient deviation 0.096 of (pi H/G)^2/2, both of which delta_bound already charges"
+ },
+ {
+  "id": "G4",
+  "what": "no reported optimum sits on the multiplier cap",
+  "ok": true,
+  "detail": "m4_frontier.json: max|a_h| over every stored certificate is 2.8152, inside the cap 8 those runs used ; a fresh 2+sqrt3 optimum reports max|a_h| = 2.2665 of cap 60, box inactive, so the value is E_H and not inf over a box ; at cap=0.5 the same run reports the box active, warns, and raises under strict_box"
+ },
+ {
+  "id": "G5",
+  "what": "WP6's bundle bracket is a lower bound over the box",
+  "ok": true,
+  "detail": "1+sqrt2 H=8: E_ub 0.690107830, bundle lb 0.690107830 (gap 0.0e+00); 25 box points and a deeper restart all stay above it ; (3+sqrt5)/2 H=8: E_ub 0.649080737, bundle lb 0.649080737 (gap 0.0e+00); 25 box points and a deeper restart all stay above it"
+ },
+ {
+  "id": "G6",
+  "what": "WP7's window arithmetic reproduces what it factors out",
+  "ok": true,
+  "detail": "window_eps == Window.err on 864 windows (0 bad); best_split == m4_fourier.best_window on 138 lengths (0 bad); choose_window at (3+sqrt5)/2, S1 = 0.7, budget 1e-3 gives L = 19, (N,M) = (9,10), eps = 1.32e-04"
+ },
+ {
+  "id": "G7",
+  "what": "WP9 turns a \"pool too small\" row into a two-sided bound",
+  "ok": true,
+  "detail": "M7 sec 4 records E_lb = infeasible at (3+sqrt5)/2, H = 1 with a 17-vector pool; the steered pool reaches feasibility in 40 rounds with 47 columns and brackets E_1 in [0.689241445, 0.689242713] (raw gap 1.3e-06), against the optimiser's 0.689241479"
+ }
+]

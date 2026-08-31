@@ -1,0 +1,22 @@
+# R1a pool   alpha=2.414213562  h_min=0.440687  transfer window (6,6) eps=1.01e-02  L=12  T=1e10  enclosure window (60,60)
+H=4    pool   65  upper(optimiser) 0.691068  lower(circulations) 0.691073  atoms   9  LP residual 3.33e-16  radius 1.48e-13  repair 8.6e-07  64s
+       same pool, M7's own Phi (float, numerical pi): lower 0.691074   hull distance: circulations -0.000e+00, M7 -0.000e+00
+       M7 sec 4 row: upper 0.691068 lower 0.691073   |delta upper| 1.79e-07  |delta lower| 4.98e-07
+H=8    pool  129  upper(optimiser) 0.690096  lower(circulations) 0.690102  atoms  17  LP residual 2.22e-16  radius 1.48e-13  repair 8.6e-07  131s
+       same pool, M7's own Phi (float, numerical pi): lower 0.690102   hull distance: circulations -0.000e+00, M7 -0.000e+00
+       M7 sec 4 row: upper 0.690096 lower 0.690102   |delta upper| 6.62e-08  |delta lower| 1.27e-07
+H=16   pool  257  upper(optimiser) 0.689063  lower(circulations)    --     atoms   0  LP residual nan  radius 1.48e-13  repair 8.8e-07  324s
+       same pool, M7's own Phi (float, numerical pi): lower 0.689054   hull distance: circulations -0.000e+00, M7 -0.000e+00
+       M7 sec 4 row: upper 0.689063 lower 0.689054   |delta upper| 2.30e-07  lower: pool infeasible after conversion
+# R1a pool   alpha=2.414213562  h_min=0.440687  transfer window (6,6) eps=1.01e-02  L=12  T=1e10  enclosure window (60,60)
+# resumed from /home/ralf/math/lean-code/BB61/r1b_pool64.json: rows [4, 8, 16], warm start at none (pre-xstar file)
+H=16   pool  257  upper(optimiser) 0.689063  lower(circulations)    --     atoms   0  LP residual nan  radius 1.48e-13  repair 8.8e-07  281s
+       same pool, M7's own Phi (float, numerical pi): lower 0.689054   hull distance: circulations -0.000e+00, M7 -0.000e+00
+       M7 sec 4 row: upper 0.689063 lower 0.689054   |delta upper| 2.30e-07  lower: pool infeasible after conversion
+H=32   pool  513  upper(optimiser) 0.687346  lower(circulations) 0.687024  atoms  65  LP residual 1.25e-13  radius 1.48e-13  repair 8.7e-07  653s
+       same pool, M7's own Phi (float, numerical pi): lower 0.687024   hull distance: circulations -0.000e+00, M7 -0.000e+00
+       M7 sec 4 row: upper 0.687346 lower 0.687024   |delta upper| 4.12e-07  |delta lower| 4.31e-07
+H=64   pool 1025  upper(optimiser) 0.683271  lower(circulations) 0.677497  atoms 129  LP residual 3.66e-15  radius 1.48e-13  repair 8.8e-07  1795s
+       same pool, M7's own Phi (float, numerical pi): lower 0.677497   hull distance: circulations -0.000e+00, M7 -0.000e+00
+       M7 sec 4 row: upper 0.683271 lower 0.677497   |delta upper| 1.15e-07  |delta lower| 3.55e-08
+# wrote /home/ralf/math/lean-code/BB61/r1b_pool64.json

@@ -1,0 +1,42 @@
+{
+ "P1": {
+  "ok": true,
+  "msg": "the integer ladder from (2, a) is t_n = alpha^n + beta^n on all 440 quadratics for n = 0..20, and every t_n is an int (max RELATIVE deviation 1.5e-60)"
+ },
+ "P2": {
+  "ok": true,
+  "msg": "X^2 - t_p X - (-(-b)^p) is monic with INTEGER coefficients, alpha^p > 1, |beta^p| < 1 and alpha^p is a root, on all 440 quadratics x 8 exponents (max RELATIVE |poly(alpha^p)| = 8.7e-61)"
+ },
+ "P3": {
+  "ok": true,
+  "msg": "the power polynomial recomputed from its integer coefficients has second root beta^p (max deviation 2.3e-61) -- and it is NOT beta (the naive reading differs by up to 0.731), which is why the note recomputes rho^p from the actual polynomial"
+ },
+ "P4": {
+  "ok": true,
+  "msg": "(log 2^p, log alpha^p, log 1/rho^p) = p * (log 2, log alpha, log 1/rho) on all 9287 Pisot x 8 exponents (max deviation 5.0e-60) -- the recoding IS the scaling action"
+ },
+ "P5": {
+  "ok": true,
+  "msg": "log 2^p/log alpha^p + log 2^p/log(1/rho^p) = A(alpha) on all 9287 Pisot x 8 exponents (max deviation 3.8e-56); the recomputed A also matches the stored column to 4.8e-09"
+ },
+ "P6": {
+  "ok": true,
+  "msg": "L, R and dim = log2/log alpha are invariant (max deviation 6.2e-61) and neither the entropy deficit (9287/9287 rows) nor Mendes-France rho < 1/2 (437/9287) flips at any of the 8 exponents"
+ },
+ "P7": {
+  "ok": true,
+  "msg": "same (L,R) iff proportional, on 4 triples x 4 scalings: scaling never changes the pair, and non-proportional triples are separated in it (min separation 0.678) -- so the fibres are exactly the recoding orbits.  A function of the RAW triple need not be neutral: \"log base > 1\" is false at 1+sqrt2 (log alpha = 0.8814) and true after recoding at p = 2"
+ },
+ "P8": {
+  "ok": true,
+  "msg": "the three instances are exactly X^2-14X+1, X^2-6X+1, X^2-14X-1 with roots 7+4sqrt3, 3+2sqrt2, 7+5sqrt2, and A recomputed from each power polynomial's OWN roots (alphabet 2^p) equals A(alpha) (max deviation 2.5e-60)"
+ },
+ "P9": {
+  "ok": true,
+  "msg": "on the 40 quadratic units the recoded criterion fires iff alpha > 4, at every one of the 8 exponents (36 fire, 4 do not -- 1+sqrt2 and 2+sqrt3 among them): the G-R freedom buys Route A not one new alpha"
+ },
+ "P10": {
+  "ok": true,
+  "msg": "A(alpha^p) = A(alpha)/p exactly (max deviation 2.5e-60); at 1+sqrt2, where Route A provably does not fire (A = 1.5729), the binary system at base alpha^p fires from p = 2 on -- because it is the BLOCK-CONSTANT sliver of C(alpha) (identity to 7.8e-62) and a proper one (the word 10^inf sits 2.4e-01 away, tail bound 4.4e-06)"
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "challenge_module": "ChallengeFlat",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BB61.QuadSetup.equidistributed_iff_exists_invariant_measure",
+    "BB61.QuadSetup.forall_not_equidistributed_iff_exists_trigCertificate",
+    "MeasureTheory.le_integral_of_partitionPressure_le",
+    "BB61.forall_not_equidistributed_of_partitionPressure_lt",
+    "BB61.forall_not_equidistributed_of_transferBound",
+    "BB61.QuadSetup.routeAExponent_mul_hMin",
+    "BB61.slope_neg_iff",
+    "BB61.logb_coverTotal_balancedDepth_le",
+    "BB61.QuadSetup.exists_avoided_interval",
+    "BB61.QuadSetup.not_equidistributed_of_routeAExponent_lt_one",
+    "BB61.QuadSetup.routeAExponent_lt_one_iff_quadratic",
+    "BB61.isPisot_family",
+    "BB61.norm_le_familyConjBound",
+    "BB61.routeA_family_lt_one",
+    "BB61.routeA_two_add_sqrt5",
+    "BB61.two_add_sqrt5_not_equidistributed",
+    "BB61.GapThree.problem_10_61_two_add_sqrt3_axiom_free"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

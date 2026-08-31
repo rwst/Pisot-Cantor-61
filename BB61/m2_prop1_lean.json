@@ -1,0 +1,42 @@
+{
+ "L1": {
+  "ok": true,
+  "msg": "A = 1/L + 1/R on all 9287 Pisot (max deviation 2.3e-13)"
+ },
+ "L2": {
+  "ok": true,
+  "msg": "L > 1 iff alpha > 2 on all 9287 Pisot (all of which have alpha > 2)"
+ },
+ "L3": {
+  "ok": true,
+  "msg": "A<1 <-> (L-1)(R-1)>1 <-> R > L/(L-1) <-> rho < 2^{-L/(L-1)} on all 9287 Pisot"
+ },
+ "L4": {
+  "ok": true,
+  "msg": "A * log2 alpha = 1 + L/R on all 9287 Pisot (max deviation 9.1e-13)"
+ },
+ "L5": {
+  "ok": true,
+  "msg": "threshold L/(L-1) > 1 on all 9287 Pisot, strictly decreasing in L, and -> 1 (value 1.000001000 at L = 10^6)"
+ },
+ "L6": {
+  "ok": true,
+  "msg": "|beta| = |b| / alpha on all 440 quadratics (max deviation 1.9e-60)"
+ },
+ "L7": {
+  "ok": true,
+  "msg": "R = L - log2 |b| on all 440 quadratics (max deviation 4.2e-59)"
+ },
+ "L8": {
+  "ok": true,
+  "msg": "Cor 6: A<1 <-> (log2 alpha - 1)(log2(alpha/|b|) - 1) > 1 on all 440 quadratics"
+ },
+ "L9": {
+  "ok": true,
+  "msg": "Cor 6 at units: A<1 <-> alpha > 4 on all 40 quadratic units"
+ },
+ "L10": {
+  "ok": true,
+  "msg": "A < 1 forces R > 1: holds at all 221 firing Pisot numbers of the enumeration"
+ }
+}

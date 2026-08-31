@@ -1,0 +1,128 @@
+[
+ {
+  "id": "V1",
+  "ok": true,
+  "statement": "Thm 1+2: (1/N)sum e(h xi a^n) -> G_p(h) (m5_direct.json)",
+  "detail": "48 comparisons, max |emp-G|*sqrt(N) = 2.58"
+ },
+ {
+  "id": "V2",
+  "ok": true,
+  "statement": "Thm 2: product formula = Monte-Carlo of int e(hF) dmu_p",
+  "detail": "max |MC - G|*sqrt(S) = 1.14 over 8 cases, S=4e5"
+ },
+ {
+  "id": "V3a",
+  "ok": true,
+  "statement": "Thm 3(i): c_m + (a-1)a^m in Z (M1 Lemma 2)",
+  "detail": "max distance to Z over 6 alpha, m<12: 1.43e-42"
+ },
+ {
+  "id": "V3b",
+  "ok": true,
+  "statement": "Thm 3(iii): (a-1)/a in (1/2,1) and (a-1)/a^2 in (0,1/2) for all 42 alpha",
+  "detail": "all 42 pass"
+ },
+ {
+  "id": "V3c",
+  "ok": true,
+  "statement": "Thm 3 remark: at alpha=2 the first future factor is exactly 0",
+  "detail": "|phi_{1/2}(1/2)| = 0.0e+00"
+ },
+ {
+  "id": "V3d",
+  "ok": true,
+  "statement": "Thm 3: no factor vanishes, but the bound is not uniform in h",
+  "detail": "smallest single factor over 42 alpha, h<=64: 0.000092 at X^3-7X^2+5X-1 h=28"
+ },
+ {
+  "id": "V4",
+  "ok": true,
+  "statement": "Cor 4: D_N^* >= |G_p(1)|/(4 sqrt2)",
+  "detail": "D_N^* = 0.12017, floor 0.05072"
+ },
+ {
+  "id": "V5",
+  "ok": true,
+  "statement": "Cor 5: different Bernoulli words give the same limit",
+  "detail": "spread over 3 seeds: 8.45e-04"
+ },
+ {
+  "id": "V6a",
+  "ok": true,
+  "statement": "Thm 7: N(a)=+1 quadratic unit => c_m = -(a-1)a^{-m-1}",
+  "detail": "max error 1.34e-51"
+ },
+ {
+  "id": "V6b",
+  "ok": true,
+  "statement": "Thm 7 remark: N(a)=-1 => c_m = (-1)^{m+1}(a+1)a^{-m-1}",
+  "detail": "max error 2.67e-51"
+ },
+ {
+  "id": "V6c",
+  "ok": true,
+  "statement": "Thm 7: |G| is a perfect square at 2+sqrt3, every h<=64",
+  "detail": "max |future - past| = 1.36e-49"
+ },
+ {
+  "id": "V7",
+  "ok": true,
+  "statement": "Thm 8: ||(a-1)a^m|| <= C_alpha rho^m (mpmath, 200 dps)",
+  "detail": "max ratio to the bound over m<40: 1.000000"
+ },
+ {
+  "id": "V8",
+  "ok": true,
+  "statement": "Prop 11: for quadratic units the window is empty iff alpha > 4",
+  "detail": "9 quadratic units, 5 subsumed, no mismatches"
+ },
+ {
+  "id": "V9",
+  "ok": true,
+  "statement": "M1 Lemma 1(iv): g a^{-k} <= |pi(e)-pi(e')| <= a^{-k}",
+  "detail": "min |pi-pi'| a^k = 0.732044, gap g = 0.464102"
+ },
+ {
+  "id": "V10",
+  "ok": true,
+  "statement": "Thm 13: memory-1 = memory-2 restricted = Bernoulli on its slice",
+  "detail": "max discrepancy 3.12e-15"
+ },
+ {
+  "id": "V11",
+  "ok": true,
+  "statement": "Sec 8: the memory ladder is monotone in k (it must be, by embedding)",
+  "detail": "5 alpha, 20 rungs, all monotone; below M3 floor: X^2-4X+1 k=2, X^2-4X+1 k=3, X^2-4X+1 k=4"
+ },
+ {
+  "id": "V12",
+  "ok": true,
+  "statement": "Sec 7: the second moment of the Weyl sum equals |G|^2 (X10 adds nothing)",
+  "detail": "mean |emp|^2 = 0.002167 vs |G|^2 = 0.002113 (CLT tolerance 0.000168)"
+ },
+ {
+  "id": "V13",
+  "ok": true,
+  "statement": "Sec 6: the truncation enclosure [lo,hi] contains the deeper value",
+  "detail": "lo=0.010633059872 val=0.010633059872 deeper=0.010633059872"
+ },
+ {
+  "id": "V14",
+  "ok": true,
+  "statement": "X5 / M0 sec 3 reproduced at 1+sqrt2",
+  "detail": "|G(3)| = 0.045962 (X5: 0.045962); ladder plateau |G(19601)| = 0.0345115 (M0: 0.0345113)"
+ },
+ {
+  "id": "V15",
+  "ok": true,
+  "statement": "Sec 8(B): where the entropy penalty binds, the optimum sits on the floor",
+  "detail": "3 binding cells, all with h(mu) >= h_min: X^2-4X+1 k=2 h=0.6585 vs 0.6585; X^2-4X+1 k=3 h=0.6585 vs 0.6585; X^2-4X+1 k=4 h=0.6585 vs 0.6585"
+ },
+ {
+  "id": "V16",
+  "ok": true,
+  "statement": "Sec 8(A): the h<=12 optimum is worse on h<=32, and often by a lot",
+  "detail": "14 of 20 cells grow by >5%; e.g. X^2-2X-1 k=2: 0.0197 -> 0.0217 at h=20; X^2-2X-1 k=4: 0.0171 -> 0.0205 at h=20; X^2-3X+1 k=3: 0.0846 -> 0.1442 at h=21"
+ }
+]

@@ -1,0 +1,68 @@
+========================================================================================
+R2a / row 1:  P(psi_a) < 0 proves K_H = empty.  Where does it happen, and to whom?
+========================================================================================
+
+# L=12  window (6,6)  eps=1.0101e-02   alpha=2.414213562   h_min=0.440687
+      H             P   pressure_ub       delta          cert   H*eps   box     xmax
+     32      0.687346      0.687346   3.729e-01    1.0603e+00   0.323 False    0.090
+     64      0.683271      0.683271   1.585e+00    2.2681e+00   0.646 False    0.093
+     96      0.681905      0.681905   4.278e+00    4.9596e+00   0.970 False    0.097
+    112      0.628103      0.628103   2.558e+01    2.6205e+01   1.131 False    0.701
+    128    -23.233141     25.093606   2.890e+03    2.9151e+03   1.293  True   60.000   <-- runaway: the constrained pressure is unbounded below
+
+# L=14  window (7,7)  eps=4.1841e-03   alpha=2.414213562   h_min=0.440687
+      H             P   pressure_ub       delta          cert   H*eps   box     xmax
+     32      0.687341      0.687341   1.586e-01    8.4598e-01   0.134 False    0.091
+     64      0.684420      0.684420   5.776e-01    1.2621e+00   0.268 False    0.092
+     96      0.684366      0.684366   7.115e-01    1.3959e+00   0.402 False    0.092
+    112      0.683422      0.683422   1.041e+00    1.7248e+00   0.469 False    0.092
+    128      0.680490      0.680490   1.963e+00    2.6434e+00   0.536 False    0.095
+    160      0.680362      0.680362   2.339e+00    3.0189e+00   0.669 False    0.096
+    192      0.678922      0.678922   4.561e+00    5.2403e+00   0.803 False    0.099
+    224      0.678621      0.678621   6.577e+00    7.2559e+00   0.937 False    0.099
+    256      0.638806      0.638806   3.665e+01    3.7287e+01   1.071 False    0.678
+    320    -54.926142           inf   4.255e+03           inf   1.339 False   59.999   <-- runaway: the constrained pressure is unbounded below
+
+# L=16  window (8,8)  eps=1.7331e-03   alpha=2.414213562   h_min=0.440687
+      H             P   pressure_ub       delta          cert   H*eps   box     xmax
+     32      0.687379      0.687379   6.516e-02    7.5254e-01   0.055 False    0.091
+     64      0.684433      0.684433   2.417e-01    9.2616e-01   0.111 False    0.094
+     96      0.684394      0.684394   2.884e-01    9.7283e-01   0.166 False    0.095
+    112      0.683675      0.683675   4.060e-01    1.0896e+00   0.194 False    0.095
+    128      0.681998      0.681998   7.018e-01    1.3838e+00   0.222 False    0.097
+    160      0.681948      0.681948   7.891e-01    1.4711e+00   0.277 False    0.098
+    192      0.681898      0.681898   9.078e-01    1.5897e+00   0.333 False    0.098
+    224      0.681888      0.681888   9.722e-01    1.6540e+00   0.388 False    0.098
+    256      0.681292      0.681292   1.192e+00    1.8737e+00   0.444 False    0.096
+    320      0.676594      0.676594   2.800e+00    3.4765e+00   0.555 False    0.101
+    384      0.676506      0.676506   3.255e+00    3.9310e+00   0.666 False    0.102
+    448      0.674632      0.674632   6.203e+00    6.8780e+00   0.776 False    0.105
+    512      0.674160      0.674160   7.921e+00    8.5955e+00   0.887 False    0.105
+    640      0.628961      0.628961   6.283e+01    6.3461e+01   1.109 False    0.743
+
+# pinning H_0(L) = min{H : pressure_ub < 0}   (the ceiling of the pool ladder)
+    L=12 H=120   P    -0.292287  pressure_ub     0.443093  xmax  60.000   EMPTY
+    L=12 H=116   P     0.608786  pressure_ub     0.608786  xmax   0.701   ok
+    L=12 H=118   P     0.595173  pressure_ub     0.595173  xmax   0.719   ok
+    L=12 H=119   P     0.409905  pressure_ub     0.409905  xmax   4.214   ok
+  H_0(12) = 120   eps = 1.0101e-02   H_0 * eps = 1.2122
+    L=14 H=288   P    -0.237450  pressure_ub    -0.237450  xmax  46.690   EMPTY
+    L=14 H=272   P     0.624684  pressure_ub     0.624684  xmax   0.700   ok
+    L=14 H=280   P     0.607469  pressure_ub     0.607469  xmax   0.733   ok
+    L=14 H=284   P     0.606553  pressure_ub     0.606553  xmax   0.742   ok
+    L=14 H=286   P     0.590988  pressure_ub     0.590988  xmax   0.739   ok
+    L=14 H=287   P     0.578968  pressure_ub     0.578968  xmax   0.757   ok
+  H_0(14) = 288   eps = 4.1841e-03   H_0 * eps = 1.2050
+  H_0(16) > 640   (the sweep did not reach it)
+  H_0 * eps over the pinned L: 1.2050 .. 1.2122 -- the threshold is the TRUNCATION SCALE, not a property of F
+
+# the runaway at L=12, H=128: pressure_ub -2.3387, delta 2.539e+03, cert 2.5370e+03, |a|_2 91.197, |a|_inf 52.467
+  the SAME multiplier vector, re-priced at finer windows (continuation in c,
+  so each Collatz-Wielandt bound is warm-started at the previous one):
+    L        eps  P_ub(0.05t)   P_ub(0.1t)   P_ub(0.2t)   P_ub(0.4t)   P_ub(0.7t)     P_ub(1t)        tau    kappa>=  kappa/tau
+   12  1.010e-02       0.1442      -0.0863      -0.4040      -0.8225      -0.1019       0.4915    27.8450    0.02255    0.00081
+   14  4.184e-03       7.1188      14.9234      33.1141      71.7054          inf          inf    11.5338   -1.56119   -0.13536
+   16  1.733e-03       7.5459      15.5170      27.8205      58.2257          inf          inf     4.7775   -1.52530   -0.31927
+   18  7.179e-04       8.9654      15.7871      29.6608      62.0033          inf          inf     1.9802   -1.62619   -0.82123
+
+# wrote /home/ralf/math/lean-code/BB61/r2a_flat.json

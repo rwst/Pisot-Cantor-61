@@ -1,0 +1,98 @@
+[
+ {
+  "id": "V1",
+  "what": "engine: BlockChain at q=1/2 = the closed Bernoulli product",
+  "ok": true,
+  "detail": "max |block - product| over 4 alpha, 4 memories = 4.8e-16"
+ },
+ {
+  "id": "V2",
+  "what": "engine: sparse M7 chain = dense M5 chain (Phi and entropy)",
+  "ok": true,
+  "detail": "max |Phi| diff 2.7e-15, max entropy diff 3.9e-16"
+ },
+ {
+  "id": "V3",
+  "what": "Thm 1 / Cor 3: at the optimum Phi = 0 and h(Gibbs) = P",
+  "ok": true,
+  "detail": "max|Phi| = 1.4e-09 ; |h(Gibbs) - P| = 3.6e-11 ; over all recorded rows max|Phi| = 1.3e-08"
+ },
+ {
+  "id": "V4",
+  "what": "Thm 5: the E_H bracket closes (upper - lower)",
+  "ok": true,
+  "detail": "largest gap over all recorded rows = 1.96e-02 (truncation of the upper side is ~1e-2 in F at L=12)"
+ },
+ {
+  "id": "V5",
+  "what": "Cor 2 at 2+sqrt3: E_1 < h_min, i.e. one cosine certifies",
+  "ok": true,
+  "detail": "E_1 = 0.510238  vs  h_min = 0.658479"
+ },
+ {
+  "id": "V6",
+  "what": "Thm 5 vs M4: no lower bound contradicts a certified alpha",
+  "ok": true,
+  "detail": "X^3-4X^2-3X-1: lower bound at H=64 is None, floor 0.5148"
+ },
+ {
+  "id": "V7",
+  "what": "Thm 6: the past weight -h c_m equals h(alpha-1)alpha^m mod 1",
+  "ok": true,
+  "detail": "max distance over 3 alpha, 4 modes, m<14 = 2.3e-14"
+ },
+ {
+  "id": "V8",
+  "what": "Thm 8: the proved dead-zone bound holds at every depth, k <= 16",
+  "ok": true,
+  "detail": "largest ratio to the bound: 1+sqrt2: future 0.586, past 0.586 of the bound; (3+sqrt5)/2: future 0.580, past 0.580 of the bound; (3+sqrt13)/2: future 0.566, past 0.566 of the bound; 2+sqrt3: future 0.559, past 0.559 of the bound"
+ },
+ {
+  "id": "V9",
+  "what": "Thm 9: plateau = (band product)^2, and the ladder limit converges",
+  "ok": true,
+  "detail": "max |band^2 - plateau| = 1.0e-12 over 10 ladders; along a ladder the successive same-parity differences of Phi contract by a factor at most 0.57 (12 random memory-2 chains at 3 alpha)"
+ },
+ {
+  "id": "V10",
+  "what": "Thm 10: the ladder value is flat iff |alpha_j alpha| = 1, and decays otherwise",
+  "ok": true,
+  "detail": "1+sqrt2: |a_j a| = 1.000, |Phi| ratio over three further rungs 1.0e+00; (3+sqrt5)/2: |a_j a| = 1.000, |Phi| ratio over three further rungs 1.0e+00; (3+sqrt13)/2: |a_j a| = 1.000, |Phi| ratio over three further rungs 1.0e+00; 2+sqrt3: |a_j a| = 1.000, |Phi| ratio over three further rungs 1.0e+00; X^3-4X^2-3X-1: |a_j a| = 2.165, |Phi| ratio over three further rungs 8.2e-07; X^3-6X^2+3X-1: |a_j a| = 2.342, |Phi| ratio over three further rungs 4.3e-04"
+ },
+ {
+  "id": "V11",
+  "what": "sec 7: memory-1 grid at 1+sqrt2 is minimised at the fair coin",
+  "ok": true,
+  "detail": "grid min 0.034511 at q = (0.500, 0.500); Bernoulli plateau 0.034511"
+ },
+ {
+  "id": "V12",
+  "what": "Prop 12: |Phi_1(Bern)| <= cos(pi/alpha) on all 42 candidates",
+  "ok": true,
+  "detail": "largest ratio to the bound = 0.6940"
+ },
+ {
+  "id": "V13",
+  "what": "sec 8: X^{n+1}-2X^n-1 is Pisot for n <= 10, and the table reproduces",
+  "ok": true,
+  "detail": "alpha = 2.0019362, h_min = 0.01509, sup|Phi| = 8.7e-22"
+ },
+ {
+  "id": "V14",
+  "what": "sec 11: the Lean instance 1,4,15,56,209 at 2+sqrt3, e0 = beta, C <= 1",
+  "ok": true,
+  "detail": "rungs [1, 4, 15, 56, 209] ; e0 = 0.267949 = beta ; dead-zone constant 0.4793"
+ },
+ {
+  "id": "V15",
+  "what": "sec 9: a stored M4 certificate re-certifies at its own window",
+  "ok": true,
+  "detail": "X^3-4X^2-3X-1: Lambda = 0.476494 < h_min = 0.514844"
+ },
+ {
+  "id": "V16",
+  "what": "Thm 7: the integer recurrence reproduces Tr(lam alpha^k)",
+  "ok": true,
+  "detail": "max |Tr(lam alpha^k) - h_k| over 5 ladders, k < 14 = 2.1e-53"
+ }
+]

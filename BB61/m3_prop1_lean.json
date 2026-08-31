@@ -1,0 +1,34 @@
+{
+ "P1": {
+  "ok": true,
+  "msg": "over 40 (target, interval) pairs at 1+sqrt2 the witness set for \"z - iota(u,v) in T_B\" and for the one-dimensional \"z_2 - (u + v beta) in B\" are identical and non-empty in every case (0 mismatches): the tube criterion sees only the conjugate coordinate, which is tube_add_eq_univ_iff"
+ },
+ "P2": {
+  "ok": true,
+  "msg": "alpha beta = -b to 1e-70 on all 15 quadratics of the sweep (0 exceptions), and the integer recursion (p,q) -> (q b, p + q a) reproduces beta^n for n <= 60 to 1e-60 on every one with b != 0 (0 exceptions): beta^n in Z + beta Z, the only arithmetic input to dense_shadow"
+ },
+ "P3": {
+  "ok": true,
+  "msg": "covol = |alpha - beta| satisfies covol^2 = a^2 + 4b to 1e-70 on all 15 sweep quadratics (0 exceptions); the four named values are {'1+sqrt2': '2.8284271', '(3+sqrt5)/2': '2.236068', '2+sqrt3': '3.4641016', '2+sqrt5': '4.472136'}"
+ },
+ "P4": {
+  "ok": true,
+  "msg": "at 1+sqrt2, B = (-r, r) with the plan's ratio Leb(B)/covol driven from 0.0707 down to 7.07e-07: every one of 60 targets is still covered at every r (0 failures), the witness box growing as (r, Leb(B)/covol, N with |v| <= N) = [('1e-1', '0.0707', 8), ('1e-2', '0.00707', 128), ('1e-3', '0.000707', 1024), ('1e-4', '7.07e-05', 8192), ('1e-5', '7.07e-06', 131072), ('1e-6', '7.07e-07', 1048576)].  No inequality between the size of the window and the covolume can produce a margin; only the search box grows"
+ },
+ "P5": {
+  "ok": true,
+  "msg": "for delta = 1e-1 .. 1e-4 the orbit {v beta mod 1} is delta-dense with the explicit N(delta) = [('1+sqrt2', [(1, 8), (2, 128), (3, 1024), (4, 8192)]), ('(3+sqrt5)/2', [(1, 8), (2, 128), (3, 1024), (4, 8192)]), ('2+sqrt3', [(1, 8), (2, 64), (3, 1024), (4, 8192)])] (as (log10(1/delta), N) pairs), so K_delta + (Z + beta Z) = R for every delta > 0 and every one of the three alpha (0 failures).  N grows like 1/delta: coverage is complete at each delta but the witness bound blows up"
+ },
+ "P6": {
+  "ok": true,
+  "msg": "over the 15 sweep quadratics with beta != 0, dim_B K <= log2/log|beta|^-1 is < 1 exactly when |beta| < 1/2 (0 exceptions) -- the plan's own \"expected coverage\" condition.  The 2^n covers of radius |beta-1||beta|^n/(1-|beta|) give the outer measures at n = 4, 8, 16, 32: [('1+sqrt2', '0.414214', '0.78644', ['2.27', '1.07', '0.238', '0.0117']), ('(3+sqrt5)/2', '0.381966', '0.72021', ['0.681', '0.232', '0.0269', '0.000362']), ('2+sqrt3', '0.267949', '0.526324', ['0.165', '0.0136', '9.25e-5', '4.28e-9']), ('2+sqrt5', '0.236068', '0.48014', ['0.161', '0.00799', '1.97e-5', '1.2e-10'])].  So the exact window is Lebesgue-null there and its tube misses a full-measure set"
+ },
+ "P7": {
+  "ok": true,
+  "msg": "the plan's \"expected coverage: all quadratic Pisot alpha > 2 with |alpha_2| < 1/2, in particular every X^2-aX+-1\" holds for all 9 units of the sweep with alpha > 2 (0 exceptions), since |beta| = 1/alpha there.  Its criterion quantity, as (alpha, plan bound on Leb_1(K), covol, ratio, TRUE Leb_1(K)): [('1+sqrt2', '2.41421', '2.82843', '0.853553', '0'), ('(3+sqrt5)/2', '1.0', '2.23607', '0.447214', '0'), ('2+sqrt3', '1.0', '3.4641', '0.288675', '0'), ('2+sqrt5', '1.61803', '4.47214', '0.361803', '0')].  The ratio is the continuous number Route B wanted; the Haar measure it was supposed to be is 1 at every delta > 0 and the true Leb_1(K) it bounds is 0"
+ },
+ "P8": {
+  "ok": true,
+  "msg": "the max gap of {v beta mod 1} is strictly decreasing in N with g*N of order 1, as (N, gap, gap*N) = [('1+sqrt2', [(10, '0.1716', '1.716'), (100, '0.01219', '1.219'), (1000, '0.001225', '1.225'), (10000, '0.0001487', '1.487')]), ('2+sqrt3', [(10, '0.1244', '1.244'), (100, '0.01408', '1.408'), (1000, '0.001381', '1.381'), (10000, '0.0001718', '1.718')])] (0 violations) -- so L is dense; and on every sweep quadratic with b != 0 the element |beta|^n of Z + beta Z is non-zero yet below 1e-6 (0 exceptions), which is the non-isolated-zero argument the Lean proof uses instead of the note's Pontryagin duality"
+ }
+}

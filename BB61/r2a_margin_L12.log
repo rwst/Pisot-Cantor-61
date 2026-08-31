@@ -1,0 +1,61 @@
+
+# H=4  L=12  pool 65  eps 1.481e-13  H*eps_window 0.040  optimiser 0.691068
+    round 0  m=65    delta 1.9641e-02  rho_upper 5.7008e-02  sigma 2.656e-01  |r| 5.34e-15
+    round 1  m=105   delta 1.7067e-02  rho_upper 8.3076e-02  sigma 3.972e-01  |r| 1.11e-14
+    round 2  m=141   delta 3.0944e-02  rho_upper 1.1567e-01  sigma 7.353e-01  |r| 1.05e-14
+    round 3  m=178   delta 3.3071e-02  rho_upper 1.1883e-01  sigma 8.486e-01  |r| 2.51e-14
+    round 4  m=209   delta 3.2775e-02  rho_upper 1.1883e-01  sigma 8.589e-01  |r| 3.27e-14
+    round 5  m=241   delta 3.1695e-02  rho_upper 1.1883e-01  sigma 8.661e-01  |r| 4.56e-14
+    converged: two rounds under 2%
+  H=4: m 65 -> 178   delta 1.9641e-02 -> 3.3071e-02 (1.68x)   rho_upper 5.7367e-02 -> 1.0428e-01   38s
+
+# H=8  L=12  pool 129  eps 1.481e-13  H*eps_window 0.081  optimiser 0.690096
+    round 0  m=129   delta 8.8814e-03  rho_upper 4.1141e-02  sigma 2.606e-01  |r| 9.41e-15
+    round 1  m=163   delta 8.1391e-03  rho_upper 4.3443e-02  sigma 3.266e-01  |r| 1.10e-14
+    round 2  m=199   delta 7.7341e-03  rho_upper 4.8635e-02  sigma 3.885e-01  |r| 2.71e-14
+    round 3  m=234   delta 8.6846e-03  rho_upper 5.0762e-02  sigma 5.047e-01  |r| 1.90e-14
+    round 4  m=270   delta 1.0587e-02  rho_upper 6.0748e-02  sigma 5.687e-01  |r| 8.79e-14
+    round 5  m=303   delta 1.1592e-02  rho_upper 6.0549e-02  sigma 7.101e-01  |r| 7.00e-14
+    round 6  m=343   delta 1.1265e-02  rho_upper 6.2051e-02  sigma 7.642e-01  |r| 1.89e-13
+    round 7  m=381   delta 1.0250e-02  rho_upper 6.2051e-02  sigma 7.858e-01  |r| 2.84e-13
+    round 8  m=418   delta 9.3740e-03  rho_upper 6.2051e-02  sigma 7.958e-01  |r| 4.47e-13
+  H=8: m 129 -> 303   delta 8.8814e-03 -> 1.1592e-02 (1.31x)   rho_upper 4.0352e-02 -> 7.4560e-02   58s
+
+# H=16  L=12  pool 257  eps 1.481e-13  H*eps_window 0.162  optimiser 0.689063
+    round 0  m=257   delta 4.1640e-03  rho_upper 2.1451e-02  sigma 2.134e-01  |r| 7.69e-15
+    round 1  m=287   delta 3.8350e-03  rho_upper 3.1662e-02  sigma 2.915e-01  |r| 3.70e-14
+    round 2  m=321   delta 3.5391e-03  rho_upper 3.5320e-02  sigma 3.141e-01  |r| 3.53e-14
+    round 3  m=352   delta 3.2171e-03  rho_upper 3.5832e-02  sigma 3.363e-01  |r| 6.05e-14
+    round 4  m=383   delta 3.2911e-03  rho_upper 3.6031e-02  sigma 3.514e-01  |r| 2.88e-14
+    converged: two rounds under 2%
+  H=16: m 257 -> 257   delta 4.1640e-03 -> 4.1640e-03 (1.00x)   rho_upper 2.5555e-02 -> 3.7392e-02   37s
+
+# H=32  L=12  pool 513  eps 1.481e-13  H*eps_window 0.323  optimiser 0.687346
+    round 0  m=513   delta 1.8406e-03  rho_upper 1.3447e-02  sigma 1.984e-01  |r| 1.01e-14
+    round 1  m=538   delta 2.0001e-03  rho_upper 1.5956e-02  sigma 2.530e-01  |r| 1.36e-14
+    round 2  m=571   delta 1.7804e-03  rho_upper 2.0009e-02  sigma 2.757e-01  |r| 8.14e-14
+    round 3  m=604   delta 1.6553e-03  rho_upper 1.9674e-02  sigma 2.935e-01  |r| 7.44e-14
+    round 4  m=634   delta 1.5466e-03  rho_upper 2.1283e-02  sigma 3.016e-01  |r| 1.98e-13
+    round 5  m=666   delta 1.5450e-03  rho_upper 2.0368e-02  sigma 3.107e-01  |r| 1.12e-13
+    round 6  m=693   delta 1.6041e-03  rho_upper 2.1251e-02  sigma 3.164e-01  |r| 3.21e-14
+    round 7  m=725   delta 1.5503e-03  rho_upper 2.1244e-02  sigma 3.201e-01  |r| 4.44e-14
+    round 8  m=752   delta 1.6008e-03  rho_upper 2.1244e-02  sigma 3.236e-01  |r| 4.07e-14
+  H=32: m 513 -> 538   delta 1.8406e-03 -> 2.0001e-03 (1.09x)   rho_upper 1.6787e-02 -> 2.2500e-02   102s
+
+# H=64  L=12  pool 1025  eps 1.481e-13  H*eps_window 0.646  optimiser 0.683271
+    round 0  m=1025  delta 5.4030e-04  rho_upper 5.9676e-03  sigma 1.433e-01  |r| 1.37e-14
+    round 1  m=1050  delta 6.0570e-04  rho_upper 7.6267e-03  sigma 1.694e-01  |r| 1.57e-14
+    round 2  m=1081  delta 5.9371e-04  rho_upper 8.9368e-03  sigma 1.796e-01  |r| 1.10e-13
+    round 3  m=1105  delta 5.8641e-04  rho_upper 8.7109e-03  sigma 1.823e-01  |r| 9.05e-14
+    round 4  m=1129  delta 5.8242e-04  rho_upper 8.6500e-03  sigma 1.827e-01  |r| 1.38e-13
+    converged: two rounds under 2%
+  H=64: m 1025 -> 1050   delta 5.4030e-04 -> 6.0570e-04 (1.12x)   rho_upper 7.0081e-03 -> 9.4976e-03   117s
+
+====================================================================================================
+      H   L      m   H eps   delta (certified)   rho (upper)  gamma_d  gamma_r      E_H >=
+      4  12    178   0.040        3.307147e-02  1.042837e-01      nan      nan    0.350027
+      8  12    303   0.081        1.159164e-02  7.456049e-02    1.513    0.484    0.469482
+     16  12    257   0.162        4.164041e-03  3.739194e-02    1.477    0.996    0.636398
+     32  12    538   0.323        2.000092e-03  2.249992e-02    1.058    0.733    0.631270
+     64  12   1050   0.646        6.057009e-04  9.497619e-03    1.723    1.244    0.632759
+====================================================================================================

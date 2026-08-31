@@ -1,0 +1,26 @@
+{
+ "C1": {
+  "ok": true,
+  "msg": "both constants recomputed from the roots of all 42 candidates at 60 dps; agreement with the stored float64 columns: alpha 4.41e-16, rho 2.72e-17, routeA 1.37e-15"
+ },
+ "C2": {
+  "ok": true,
+  "msg": "A(alpha) * h_min(alpha) = log 2 on all 42 candidates; worst deviation 7.78e-62 at 60 dps -- an identity, not a coincidence: A is log 2 times the sum whose inverse is h_min"
+ },
+ "C3": {
+  "ok": true,
+  "msg": "A < 1 <=> log 2 < h_min on all 42 candidates, 0 exceptions (Route A fires at 6 of them, and the floor exceeds log 2 at exactly the same 6)"
+ },
+ "C4": {
+  "ok": true,
+  "msg": "the budget log 2 - h_min is positive exactly where Route A fails, 0 exceptions; at 1+sqrt2 (X^2-2X-1) budget 0.252460, at 2+sqrt3 (X^2-4X+1) budget 0.034668, at (3+sqrt5)/2 (X^2-3X+1) budget 0.211935 -- all three positive, so all three are out of Route A"
+ },
+ "C5": {
+  "ok": true,
+  "msg": "on the 9 quadratic units of the sweep h_min = (1/2) log alpha to 7.78e-62, and log 2 < h_min <=> alpha > 4 with 0 exceptions; the smallest unit above 4 is 4.236068 (2+sqrt5)"
+ },
+ "C6": {
+  "ok": true,
+  "msg": "on the unit locus rho = 1/alpha the two criteria cross at the same point: A(4) = 1.0 (deviation 0.00e+00) and h_min(4) = log 2 (deviation 0.00e+00) -- the threshold of M2 Prop. 1 and the threshold of the entropy floor are one number"
+ }
+}

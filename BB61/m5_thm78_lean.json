@@ -1,0 +1,153 @@
+{
+ "C1": {
+  "ok": true,
+  "msg": "at the 4 quadratic units of norm +1, the window value of a digit word is exactly minus its Cantor value, w(delta) = -pi(delta) -- so K = -C(alpha): worst deviation 1.2e-61 (at X^2-6X+1) over 4 random words each"
+ },
+ "C2": {
+  "ok": true,
+  "msg": "the factor map is then a plain sum, F(omega) = pi(omega+) + pi(omega-): worst deviation 1.6e-61 (at X^2-3X+1); the sampled range sits in [0.1742, 1.8928] subset [0,2] = C+C, as confSet_eq_add requires"
+ },
+ "C3": {
+  "ok": true,
+  "msg": "the past product equals the future product FACTOR BY FACTOR at every p and every h, so G_p(h) = (prod_j phi_p(h(alpha-1)alpha^{-j}))^2: worst |past - future| = 1.6e-60 over 36 (alpha, p, h) triples (at ('X^2-6X+1', 0.72, 5))"
+ },
+ "C4": {
+  "ok": true,
+  "msg": "at the 5 units of norm -1 the past ladder is (-1)^{m+1}(alpha+1)/alpha^{m+1} instead (worst deviation 1.6e-61 at ('X^2-4X-1', 0)), and there the two products genuinely DIFFER -- max |past - future| = 0.2729 at X^2-3X-1, which is why \"a quadratic unit\" was too weak a hypothesis for M1 F9"
+ },
+ "C5": {
+  "ok": true,
+  "msg": "flipping the k-th digit moves xi alpha^n to within |beta-1||beta|^{n-k-1} of the integer +-T_{n-k-1}: worst ratio lhs/bound = 1.000000 over 12 setups x 4 flip positions x 25 times (at ('X^2-5X-1', 7, 31)) -- the bound is an EQUALITY, which is abs_sub_trace"
+ },
+ "C6": {
+  "ok": true,
+  "msg": "grafting a word onto a prefix of depth k moves the point by at most alpha^{-k}: worst ratio 0.9698 over 48 (alpha, k) pairs (at ('X^2-5X-1', 1)) -- this is the density modulus of Cor. 10"
+ },
+ "C7": {
+  "ok": true,
+  "msg": "two words differing in their first 6 digits at alpha = 2+sqrt3: the orbit difference returns to Z at the proved rate (||d alpha^n|| = 7.8e-32 at n = 60), so it is summable (sum = 2.3814) and the two Weyl sums differ by at most 2 pi sum / N = 7.48e-02, 1.87e-02, 4.68e-03, 1.17e-03 at N = 200, 800, 3200, 12800 -- one word is u.d. iff the other is.  Directly computed at N = 50, 100, 200 (400 digits): 3.43e-02, 1.72e-02, 8.59e-03, each under its bound"
+ },
+ "_tables": {
+  "C3": [
+   [
+    "X^2-3X+1",
+    0.5,
+    1,
+    0.06492257834667978,
+    0.06492257834667978
+   ],
+   [
+    "X^2-3X+1",
+    0.5,
+    2,
+    0.0027996533920098543,
+    0.0027996533920098543
+   ],
+   [
+    "X^2-3X+1",
+    0.5,
+    5,
+    0.0108469078368335,
+    0.0108469078368335
+   ],
+   [
+    "X^2-3X+1",
+    0.3,
+    1,
+    0.15397795517838117,
+    0.15397795517838117
+   ],
+   [
+    "X^2-3X+1",
+    0.3,
+    2,
+    0.07428448815445764,
+    0.07428448815445764
+   ],
+   [
+    "X^2-3X+1",
+    0.3,
+    5,
+    0.09492825486557206,
+    0.09492825486557206
+   ],
+   [
+    "X^2-3X+1",
+    0.72,
+    1,
+    0.1754181346298453,
+    0.1754181346298453
+   ],
+   [
+    "X^2-3X+1",
+    0.72,
+    2,
+    0.09272549460766111,
+    0.09272549460766111
+   ],
+   [
+    "X^2-3X+1",
+    0.72,
+    5,
+    0.11549879543443557,
+    0.11549879543443557
+   ],
+   [
+    "X^2-4X+1",
+    0.5,
+    1,
+    0.2869162180477625,
+    0.2869162180477625
+   ],
+   [
+    "X^2-4X+1",
+    0.5,
+    2,
+    0.001238075797555162,
+    0.001238075797555162
+   ],
+   [
+    "X^2-4X+1",
+    0.5,
+    5,
+    0.1011262026111463,
+    0.1011262026111463
+   ]
+  ],
+  "C7": [
+   [
+    200,
+    0.07481245072606114
+   ],
+   [
+    800,
+    0.018703112681515286
+   ],
+   [
+    3200,
+    0.0046757781703788215
+   ],
+   [
+    12800,
+    0.0011689445425947054
+   ]
+  ],
+  "C7_direct": [
+   [
+    50,
+    0.034345951621046714,
+    0.2992498029042446
+   ],
+   [
+    100,
+    0.017172975810523357,
+    0.1496249014521223
+   ],
+   [
+    200,
+    0.008586487905261678,
+    0.07481245072606114
+   ]
+  ]
+ }
+}

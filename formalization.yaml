@@ -1,0 +1,519 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+#
+# (C) 2026 Ralf Stephan, in collaboration with Claude Code.
+# Released under CC0 1.0 Universal (public-domain dedication).
+version: "v0.4"
+
+project:
+  name: "Lean formalization toward Bugeaud Problem 10.61"
+  description: >-
+    A Lean 4 / Mathlib development of criteria for Bugeaud's Problem 10.61
+    ([Bug12, p. 222], due to Mendès France [MF67]): for a Pisot number α > 2 and
+    the Cantor set C(α) = {(α−1) Σ_{k≥1} ε_k α^{−k} : ε_k ∈ {0,1}}, no ξ ∈ C(α)
+    has (ξαⁿ)_{n≥1} uniformly distributed modulo one. The problem is open; what
+    is proved here are criteria for it, plus two instances. Seventeen statements
+    are compared, in four groups.
+    (A) The reduction to symbolic dynamics is an equivalence, and it is
+    complete. (i) Some ξ ∈ C(α) is u.d. mod 1 iff the full two-shift {0,1}^ℤ
+    carries a shift-invariant Borel probability measure whose push-forward under
+    an explicit factor map F is Lebesgue measure on 𝕋. (ii) 10.61 holds at α iff
+    a finite certificate witnesses it: a mean-zero real trigonometric polynomial
+    G on 𝕋 and a c > 0 with ∫ G∘F dμ ≥ c for every invariant μ. (iii) The
+    pressure bracket that makes such a search terminate, −c/β ≤ ∫ g dμ over every
+    invariant μ whenever the pressure of −βg relative to a finite partition is at
+    most c.
+    (B) A pressure criterion. (ii) A bounded measurable potential annihilated by
+    every counterexample measure, an entropy floor h_min for those measures, and
+    a partition pressure below h_min together prove 10.61 at α; and its machine
+    form, where the potential carries a finite-state transfer bound with an
+    integer vector certificate, the hypothesis comparing the log of the
+    certificate ratio, less the Lebesgue mean, against h_min.
+    (iv) The budget identity A(α)·h_min(α) = log 2, tying the Route A exponent to
+    the floor.
+    (C) A covering criterion, effective and complete on its range. (i) The depth
+    slope 1 + L/R − L is negative exactly when (L−1)(R−1) > 1; at the balanced
+    depth M′ = ⌈M·L/R⌉ the covering total obeys an explicit logarithmic bound
+    linear in M with that slope; a numeric certificate at depths (M, M′) produces
+    one open interval J ⊆ (0,1), uniform in ξ and in n, that every orbit misses
+    at every time; and A(α) < 1 implies 10.61 at α. (ii) For quadratic α of norm
+    −b, A(α) < 1 ⟺ (log₂ α − 1)(log₂(α/|b|) − 1) > 1. (iii) For the family
+    Xᵈ − aXᵈ⁻¹ − 1 with d ≥ 2 and a ≥ 3, the real root exceeding a is a Pisot
+    number, every other conjugate has modulus at most (2/a)^{1/(d−1)}, and
+    a ≥ 2^{d+1} forces A < 1, so (i) fires at every member.
+    (D) Two instances: at α = 2+√5 both the strong form, an explicit interval
+    missed by every orbit at every time, and 10.61 itself; and at α = 2+√3 by a
+    confinement-gap certificate.
+    The informal account is the repository's paper.pdf: machine-written notes
+    documenting the Lean development, not a prior paper that the development
+    formalizes. Credit in contributor terms rather than bibliographic ones: the
+    mathematics and the Lean text are the agents' work, the Fable-5 agent having
+    written the notes and the Opus-5 agent the formalization, each directed turn
+    by turn by Ralf Stephan, who chose the targets, selected which outputs to
+    keep, and releases the files. He does not endorse the informal arguments and
+    has not independently verified informal-to-formal fidelity; where the prose
+    disagrees with the challenge file, the challenge file wins. Every compared
+    statement depends on propext, Classical.choice and Quot.sound and nothing
+    else.
+  authors:
+    - "Ralf Stephan"
+  license: "CC0-1.0"
+  responsible_maintainers:
+    - "Ralf Stephan"
+
+classification:
+  arxiv: [math.NT, math.DS]
+  msc2020: ["11K06", "11J71", "11R06", "37B10", "28A80", "37D35", "37A35"]
+
+status:
+  scope: >-
+    Problem 10.61 is not solved. What is compared are criteria for it, complete
+    on their stated ranges, and two numbers at which they fire. The seventeen
+    declarations named in comparator/std3-flat.json are the formalized clauses
+    of the notes' Theorems A, B(ii), B(iv), C and D that need nothing beyond
+    Lean's three standard axioms.
+    Three things the notes state are outside that config. Theorem B(i), the
+    Ledrappier–Young entropy floor at a quadratic unit, and Theorem D at
+    α = 2+√3 by the pressure certificate are proved in the repository but
+    consume a cited axiom, LY.entropyRate_floor ([You82] Thm 4.4 at d = 2,
+    [LY85] II, [BPS99]); Palomar permits no axiom beyond the standard three, so
+    they are certified only by the repository's own comparator/cited-ly-flat.json
+    lane and are not part of this submission. The same holds for Theorem B(iii)
+    as printed and for Corollary 3.5, which additionally consume
+    Walters.partitionPressure_le_measurePressure, the hard half of the
+    variational principle ([Wal82] Thm 9.10); the measure-side form of B(iii),
+    BB61.iInf_measurePressure_eq_priceEntropy, needs only the standard three but
+    has no challenge statement yet. Theorem D's census, the count "24 of the 42",
+    is a table rather than a Lean statement; its four formalized instances are
+    the ones listed here. Theorem E is formalized as the implication it is, from
+    a BB61.FlatPool hypothesis carrying the measures, the convex weights and the
+    flatness relation; the pools themselves are numerical linear-programming
+    output and are not in Lean.
+    The challenge file states nineteen theorems and declares the cited axiom
+    LY.entropyRate_floor, because one flat file serves both of the repository's
+    lanes. Only the seventeen named in comparator/std3-flat.json are compared
+    here, none of them reaches that axiom, and permitted_axioms lists only the
+    standard three.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "BB61.QuadSetup.equidistributed_iff_exists_invariant_measure"
+      file: "BB61/Saturation.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.QuadSetup.forall_not_equidistributed_iff_exists_trigCertificate"
+      file: "BB61/Saturation.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "MeasureTheory.le_integral_of_partitionPressure_le"
+      file: "ForMathlib/Dynamics/TopologicalPressure.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.forall_not_equidistributed_of_partitionPressure_lt"
+      file: "BB61/PressureCriterion.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.forall_not_equidistributed_of_transferBound"
+      file: "BB61/PressureCriterion.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.QuadSetup.routeAExponent_mul_hMin"
+      file: "BB61/EntropyBudget.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.slope_neg_iff"
+      file: "BB61/RouteADepth.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.logb_coverTotal_balancedDepth_le"
+      file: "BB61/RouteADepth.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.QuadSetup.exists_avoided_interval"
+      file: "BB61/Covering.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.QuadSetup.not_equidistributed_of_routeAExponent_lt_one"
+      file: "BB61/Criterion.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.QuadSetup.routeAExponent_lt_one_iff_quadratic"
+      file: "BB61/RouteANormalForm.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.isPisot_family"
+      file: "BB61/RouteAFamily.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.norm_le_familyConjBound"
+      file: "BB61/RouteAFamily.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.routeA_family_lt_one"
+      file: "BB61/RouteAFamily.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.routeA_two_add_sqrt5"
+      file: "BB61/RouteA.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.two_add_sqrt5_not_equidistributed"
+      file: "BB61/RouteA.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+    - declaration: "BB61.GapThree.problem_10_61_two_add_sqrt3_axiom_free"
+      file: "BB61/GapSqrtThree.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator/std3-flat.json"
+      literature_dependencies: []
+
+fidelity:
+  divergences: >-
+    Theorem A(i) is compared in the unbundled form, with Measure.map and an
+    explicit IsProbabilityMeasure hypothesis, rather than through the bundled
+    ProbabilityMeasure statement of the development: the bundled type mentions a
+    measurability proof and would drag some fifteen further proofs into the
+    compared closure. The Σ₁ wrapper that the notes put around Corollary
+    3.2 is prose; what is compared is the pressure bracket it runs on.
+    Theorem C(iii) is compared as its three ingredients — the Pisot property, the
+    conjugate bound and A < 1 — rather than as the packaged conclusion at every
+    member of the family: the packaged form's proof uses two private lemmas whose
+    mangled names embed their module, which no challenge file can reproduce
+    honestly. The conclusion follows from the third ingredient and C(i).
+    BB61.QuadSetup carries exactly three facts, that α is a root of
+    X² − aX − b, that α > 1, and that the conjugate has modulus below 1;
+    neither irreducibility nor α > 2 is assumed, since no lemma uses them.
+    Entropy relative to a partition is defined unconditionally as the infimum of
+    the normalized join entropies, which is the Fekete limit under the standing
+    hypotheses and agrees there with Kolmogorov–Sinai entropy.
+    Four definitions of the compared closure, routeAExponent, logAlpha,
+    coverTotal and familyConjBound, live together in BB61/RouteAConstants.lean
+    for a mechanical reason recorded in COMPARATOR.md: a real numeral in a
+    definition body makes Lean lift an instance proof into an auxiliary constant
+    named after the enclosing declaration, and that cache is module-local, so
+    four such definitions in four modules cannot agree with a single-file
+    challenge. ForMathlib/Dynamics/TopologicalPressure.lean imports
+    Mathlib.Analysis.InnerProductSpace.Basic for the same kind of reason, to fix
+    which NormedSpace instance the Bochner integral of A(iii) elaborates to; no
+    proof there uses it, and removing it breaks the comparison.
+    Lemma names follow the development, not the notes' numbering.
+
+sources:
+  - title: "Machine-written notes on Bugeaud Problem 61"
+    authors: ["Ralf Stephan"]
+    type: original-proof
+    location: "paper.pdf in this repository; Theorems A, B, C, D and E"
+    relationship: other
+    author_endorsement: participated
+    note: >-
+      The informal account of this development, written by the Fable-5 agent
+      under the releaser's direction and based on the Lean files and internal
+      planning documents, and released without an endorsement of its
+      mathematical arguments. It documents the formalization rather than
+      preceding it, which is why this entry is an original-proof source and not
+      a formalizes relationship. Its Appendix B indexes the printed statements by
+      Lean identifier and records where the Lean form differs. Prior-art gates
+      were run for the statements; novelty is unknown.
+
+  - title: "Distribution Modulo One and Diophantine Approximation"
+    authors: ["Yann Bugeaud"]
+    type: book
+    location: "Cambridge Tracts in Mathematics 193, CUP 2012; Problem 10.61, p. 222"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      The source of the problem. Nothing is assumed from it: the statement is
+      restated in Lean and everything compared here is proved from Mathlib.
+
+  - title: "Nombres normaux. Applications aux fonctions pseudo-aléatoires"
+    authors: ["Michel Mendès France"]
+    type: paper
+    location: "J. Analyse Math. 20 (1967), 1-56; Problème 1, p. 41"
+    relationship: background
+    author_endorsement: "n/a"
+    note: >-
+      Where the problem originates, in the language of normal sets. Not used.
+
+  - title: "Dimension, entropy and Lyapunov exponents"
+    authors: ["Lai-Sang Young"]
+    type: paper
+    location: "Ergodic Theory Dynam. Systems 2 (1982), 109-124; Thm 4.4"
+    relationship: background
+    author_endorsement: "n/a"
+    note: >-
+      With [LY85] II and Barreira–Pesin–Schmeling, Ann. of Math. 149 (1999),
+      755-783, the entropy floor recorded in the repository as the cited axiom
+      LY.entropyRate_floor. No declaration compared in this submission reaches
+      it; it is consumed only by the repository's cited-ly lane.
+
+  - title: "An Introduction to Ergodic Theory"
+    authors: ["Peter Walters"]
+    type: book
+    location: "GTM 79, Springer 1982; Theorem 9.10 and Chapter 4"
+    relationship: background
+    author_endorsement: "n/a"
+    note: >-
+      The hard half of the variational principle, recorded as the cited axiom
+      Walters.partitionPressure_le_measurePressure. The Jensen half is proved in
+      ForMathlib/Dynamics/TopologicalPressure.lean. Not reached by anything
+      compared here.
+
+  - title: "Uniform Distribution of Sequences"
+    authors: ["Lauwerens Kuipers", "Harald Niederreiter"]
+    type: book
+    location: "Wiley-Interscience 1974, Ch. 1"
+    relationship: background
+    author_endorsement: "n/a"
+    note: "Standard reference for uniform distribution modulo one; not used in any proof."
+
+  - title: "Pisot and Salem Numbers"
+    authors: ["Marie-José Bertin", "Annette Decomps-Guilloux", "Marthe Grandet-Hugot", "Martine Pathiaux-Delefosse", "Jean-Pierre Schreiber"]
+    type: book
+    location: "Birkhäuser 1992, Def. 15.3.1"
+    relationship: background
+    author_endorsement: "n/a"
+    note: >-
+      Identifies C(α) with the classical Salem–Zygmund set E_θ up to a
+      similarity. Context only; not used in any proof.
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5"]
+      framework: "Claude Code"
+      role: >-
+        The formalization. All Lean text: the BB61, ForMathlib and CITED
+        modules of the development, the challenge and solution modules, and the
+        generator scripts/flatten-challenge.py. Driven turn by turn from written
+        plans under the releaser's direction, which fixed the targets and the
+        axiom-hygiene gates, and used with the lean-lsp MCP server for goal
+        inspection, Mathlib search and tactic trials.
+    - method: agent
+      models: ["claude-fable-5"]
+      framework: "Claude Code"
+      role: >-
+        The informal account. The prose of paper.pdf, written from the Lean
+        files and internal planning documents under the releaser's direction.
+        The releaser did not revise it into an authored proof and does not
+        endorse its arguments; paper.pdf says so on its first page, and states
+        that where the prose disagrees with the challenge file the challenge
+        file wins.
+    - method: manual
+      models: []
+      role: >-
+        Direction and release. Ralf Stephan chose the problem and the targets,
+        set the axiom-hygiene gates, steered both agents turn by turn, selected
+        which outputs to keep, and releases the repository. He states explicitly
+        that he cannot reconstruct or endorse the informal mathematical
+        arguments and has not independently verified informal-to-formal
+        fidelity; the guarantee offered is the mechanical one, and the challenge
+        file is the statement of record.
+  spend_usd: "subscription-based Claude Code usage; per-project spend not recorded separately"
+  notes: >-
+    lake test runs leanprover/comparator over four configurations: two axiom
+    lanes, std3 and cited-ly, against each of two challenge shapes. The Challenge
+    tree is one module per module of the development that owns a compared
+    declaration, which is what a human edits; ChallengeFlat.lean is generated
+    from it by scripts/flatten-challenge.py as a single module importing only
+    Mathlib, which is the shape this registry requires, and comparator/
+    std3-flat.json is the configuration submitted. All four pass. Two negative
+    controls were confirmed to bite and should be re-run after any change:
+    adding a cited-axiom theorem to a std3 lane is rejected as an illegal axiom,
+    and weakening one challenge hypothesis is rejected as a statement mismatch.
+    Wall time and hardware were not recorded.
+
+review:
+  status: unchecked
+  notes: >-
+    No review was performed in the sense this field asks about. The releaser
+    directed the work and selected which outputs to keep, but states on the
+    first page of paper.pdf that he cannot reconstruct or endorse the
+    mathematical arguments and has not independently verified informal-to-formal
+    fidelity. No external referee has read the development or the notes, and the
+    agent that wrote the proofs is the one that ran the hygiene passes. What is
+    established is mechanical: comparator compares each named statement against
+    the challenge file constant by constant, checks the axiom list, and replays
+    the export through the Lean kernel.
+
+limitations:
+  - >-
+    The compared theorems depend on propext, Classical.choice and Quot.sound and
+    nothing else. The development contains no sorry and no native_decide. The
+    sorries in the challenge file are the deliberate placeholders that
+    comparator expects, and the configuration fixes no definition holes, so no
+    compared statement can be hollowed out by a definition value supplied
+    elsewhere.
+  - >-
+    The challenge file also states two theorems that this configuration does not
+    compare, and declares the cited axiom LY.entropyRate_floor, because one flat
+    file serves both of the repository's axiom lanes. Nothing named in
+    comparator/std3-flat.json reaches that axiom.
+  - >-
+    Problem 10.61 is open and is not solved here. The criteria are complete only
+    on their stated ranges: Theorem C settles every quadratic instance by the
+    normal-form equivalence, but the covering exponent A(α) < 1 fails for most
+    Pisot numbers close to 2, and only four instances are formalized.
+  - >-
+    Three cited axioms live in the repository and none is reachable from this
+    submission: LY.entropyRate_floor, Walters.partitionPressure_le_measurePressure
+    and Koksma.abs_average_sub_integral_le, the last consumed only by
+    BB61/DiscrepancyFloor.lean, which no lettered theorem needs.
+  - >-
+    Not formalized, and flagged as such in the notes' Appendix B: Theorem D's
+    census, the numerical tables of Sections 9 and 10, and the flat pools behind
+    Theorem E. Theorem E's Lean form is an implication from a BB61.FlatPool
+    hypothesis; a reader must not read it as an unconditional theorem.
+  - >-
+    Novelty is unknown. No prior-art search was run for the criteria of Theorems
+    A to C, and none is claimed. The releaser makes no priority claim.
+  - >-
+    The repository proves more than is compared: Theorem B(i) and Theorem D at
+    α = 2+√3 by the pressure certificate (both in the cited-ly lane), the
+    measure-side form of Theorem B(iii)
+    (BB61.iInf_measurePressure_eq_priceEntropy, which needs only the standard
+    three axioms but has no challenge statement), Theorem 9.1 and the Theorem E
+    implications, and the supporting ForMathlib material on topological
+    pressure, box dimension and entropy semicontinuity.
+
+alignment:
+  namespace: "BB61"
+  statements:
+    - source: "Theorem A(i) (Corollary 2.10): the reduction is an equivalence"
+      lean: "BB61.QuadSetup.equidistributed_iff_exists_invariant_measure"
+      module: "ChallengeFlat (statement), Solution / BB61.Saturation (proof)"
+      status: proved
+      note: "Compared in the unbundled Measure.map form; see fidelity."
+    - source: "Theorem A(ii) (Theorem 3.1): completeness of trigonometric certificates"
+      lean: "BB61.QuadSetup.forall_not_equidistributed_iff_exists_trigCertificate"
+      module: "ChallengeFlat (statement), Solution / BB61.Saturation (proof)"
+      status: proved
+      note: "An iff: 10.61 at a holds exactly when a finite mean-zero certificate exists."
+    - source: "Theorem A(iii) (Corollary 3.2): the pressure bracket"
+      lean: "MeasureTheory.le_integral_of_partitionPressure_le"
+      module: "ChallengeFlat (statement), Solution / ForMathlib.Dynamics.TopologicalPressure (proof)"
+      status: proved
+      note: "What makes a certificate search terminate. The Σ₁ wrapper around it is prose."
+    - source: "Theorem B(ii) (Theorem 4.2): the pressure criterion"
+      lean: "BB61.forall_not_equidistributed_of_partitionPressure_lt"
+      module: "ChallengeFlat (statement), Solution / BB61.PressureCriterion (proof)"
+      status: proved
+      note: "Annihilation, an entropy floor, and a pressure below it prove 10.61 at a."
+    - source: "Theorem B(ii), machine form (Theorem 4.5): the transfer bound"
+      lean: "BB61.forall_not_equidistributed_of_transferBound"
+      module: "ChallengeFlat (statement), Solution / BB61.PressureCriterion (proof)"
+      status: proved
+      note: "The same with a finite-state transfer bound and an integer vector certificate."
+    - source: "Theorem B(iv) (Corollary 4.3): the budget identity"
+      lean: "BB61.QuadSetup.routeAExponent_mul_hMin"
+      module: "ChallengeFlat (statement), Solution / BB61.EntropyBudget (proof)"
+      status: proved
+      note: "A(α)·h_min(α) = log 2. Mentions LY.hMin but does not use the cited axiom."
+    - source: "Theorem C(i) (Theorem 5.2(i)): the depth slope"
+      lean: "BB61.slope_neg_iff"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteADepth (proof)"
+      status: proved
+      note: "1 + L/R − L < 0 iff (L−1)(R−1) > 1, the normal form of Proposition 5.1."
+    - source: "Theorem C(i) (Theorem 5.2(i)): the certified depths"
+      lean: "BB61.logb_coverTotal_balancedDepth_le"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteADepth (proof)"
+      status: proved
+      note: "The covering total at the balanced depth, bounded linearly in M with that slope."
+    - source: "Theorem C(i) (Theorem 5.2(ii)): the avoided arc"
+      lean: "BB61.QuadSetup.exists_avoided_interval"
+      module: "ChallengeFlat (statement), Solution / BB61.Covering (proof)"
+      status: proved
+      note: "One open interval in (0,1), uniform in xi and n, missed by every orbit."
+    - source: "Theorem C(i) (Theorem 5.2(iv)): 10.61 from A(α) < 1"
+      lean: "BB61.QuadSetup.not_equidistributed_of_routeAExponent_lt_one"
+      module: "ChallengeFlat (statement), Solution / BB61.Criterion (proof)"
+      status: proved
+      note: "The criterion in the form the instances use."
+    - source: "Theorem C(ii) (Corollary 5.5): the complete quadratic answer"
+      lean: "BB61.QuadSetup.routeAExponent_lt_one_iff_quadratic"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteANormalForm (proof)"
+      status: proved
+      note: "A(α) < 1 ⟺ (log₂ α − 1)(log₂(α/|b|) − 1) > 1, with |b| the norm."
+    - source: "Theorem C(iii) (Theorem 5.4(i)): the family is Pisot"
+      lean: "BB61.isPisot_family"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteAFamily (proof)"
+      status: proved
+      note: "The real root above a of Xᵈ − aXᵈ⁻¹ − 1, for d ≥ 2 and a ≥ 3."
+    - source: "Theorem C(iii) (Theorem 5.4(ii)): the conjugate bound"
+      lean: "BB61.norm_le_familyConjBound"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteAFamily (proof)"
+      status: proved
+      note: "Every conjugate other than the real root has modulus at most (2/a)^{1/(d−1)}."
+    - source: "Theorem C(iii) (Theorem 5.4(iii)): the family satisfies A < 1"
+      lean: "BB61.routeA_family_lt_one"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteAFamily (proof)"
+      status: proved
+      note: "For a ≥ 2^{d+1}. With C(i) this gives 10.61 at every member; see fidelity."
+    - source: "Theorem D at α = 2+√5, strong form"
+      lean: "BB61.routeA_two_add_sqrt5"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteA (proof)"
+      status: proved
+      note: "An explicit interval in (0,1) that every orbit misses at every time."
+    - source: "Theorem D at α = 2+√5: Problem 10.61 itself"
+      lean: "BB61.two_add_sqrt5_not_equidistributed"
+      module: "ChallengeFlat (statement), Solution / BB61.RouteA (proof)"
+      status: proved
+      note: "The stated conclusion, for every xi in the Cantor set."
+    - source: "Theorem D at α = 2+√3, by the confinement-gap certificate"
+      lean: "BB61.GapThree.problem_10_61_two_add_sqrt3_axiom_free"
+      module: "ChallengeFlat (statement), Solution / BB61.GapSqrtThree (proof)"
+      status: proved
+      note: "Carries no cited axiom, unlike the pressure route at the same number."
+    # --- definitions the compared statements mention, restated in the challenge ---
+    - source: "The Cantor set C(α) of (1.1) and the quadratic data"
+      lean: "BB61.cantorSet, BB61.piVal, BB61.QuadSetup"
+      module: "ChallengeFlat (statement), BB61.Defs (definition)"
+      status: proved
+      note: "QuadSetup carries only root, 1 < α and |conjugate| < 1; see fidelity."
+    - source: "The two-shift, the factor map F, and M(sigma)"
+      lean: "BB61.Shift, BB61.shiftZ, BB61.QuadSetup.fMap, BB61.invMeasures"
+      module: "ChallengeFlat (statement), BB61.Factor and BB61.Certificate (definitions)"
+      status: proved
+      note: "The coding of Lemma 6; invMeasures is the set of shift-invariant probability measures."
+    - source: "Entropy and pressure relative to a partition"
+      lean: "MeasureTheory.entropyRate, Dynamics.partitionPressure, BB61.coordPartition"
+      module: "ChallengeFlat (statement), ForMathlib.Dynamics.KolmogorovSinai, ForMathlib.Dynamics.TopologicalPressure, BB61.PressureCriterion"
+      status: proved
+      note: "Entropy is the unconditional infimum form; the partition is the time-zero coordinate."
+    - source: "The Route A exponent and the covering data"
+      lean: "BB61.QuadSetup.routeAExponent, BB61.QuadSetup.logAlpha, BB61.coverTotal, BB61.balancedDepth, BB61.QuadSetup.delta, BB61.familyConjBound"
+      module: "ChallengeFlat (statement), BB61.RouteAConstants and BB61.RouteADepth (definitions)"
+      status: proved
+      note: "Four of these share one module for the mechanical reason given under fidelity."

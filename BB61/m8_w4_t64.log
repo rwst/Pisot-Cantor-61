@@ -1,0 +1,7 @@
+# W4  2026-08-25 17:16  search L=18  deep [22, 24]  H [4, 8, 16, 32, 64, 128, 256, 512]  cap 20  maxiter 400
+(3+sqrt5)/2  alpha=2.618033989  h_min=0.481212  budget=0.2119
+  search (8,10) L=18 eps=2.39e-04   deep (11,11):3.49e-05 (12,12):1.33e-05   surrogate charged at eps=1.33e-05
+  H=4    P~=0.671954  sum h|a|=    1.51  surrogate=0.672081  max|x|=0.288  box=.  23s
+  H=8    P~=0.648992  sum h|a|=    5.18  surrogate=0.649426  max|x|=0.340  box=.  51s
+  H=16   P~=0.640356  sum h|a|=    9.99  surrogate=0.641193  max|x|=0.445  box=.  69s
+  H=32   P~=0.593725  sum h|a|=   45.58  surrogate=0.597542  max|x|=0.775  box=.  164s

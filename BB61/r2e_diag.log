@@ -1,0 +1,6 @@
+# R2e diagnosis   L=12  window (6,6)  eps=1.010e-02  trust wall 2 pi H eps < 1 at H = 15.8
+    H centre                P     max|x|   sum h|a|    chains    finite
+  128 optimised     -17.195496    59.7924 58647.6716      2049         0   (107s)
+  128 frozen         0.683271     0.0928    24.9704      2049      2049   (39s)
+  256 optimised     -10.902530    21.4135 15477.3962      4097      4097   (195s)
+  256 frozen         0.683271     0.0928    24.9704      4097      4097   (147s)

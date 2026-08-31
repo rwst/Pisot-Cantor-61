@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BB61.floor_of_quadratic_unit",
+    "BB61.problem_10_61_two_add_sqrt3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice",
+    "LY.entropyRate_floor"
+  ],
+  "enable_nanoda": false
+}

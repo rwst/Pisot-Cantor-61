@@ -1,0 +1,50 @@
+{
+ "n_quadratic": 1561,
+ "n_cubic": 2038,
+ "verdict": {
+  "norm_bound": {
+   "kind": "1 <= alpha rho^(d-1)  (one_le_mul_pow_of_monic_int)",
+   "ok": true,
+   "min_alpha_rho_pow": 1.0,
+   "max_prod_minus_c0": 0.0
+  },
+  "rho_lower_bound": {
+   "kind": "rho >= alpha^{-1/(d-1)}  (rpow_neg_inv_le_of_one_le_mul_pow)",
+   "ok": true,
+   "min_slack": -9.860761315262648e-32
+  },
+  "ceiling_sharp": {
+   "kind": "A(alpha) log2 alpha >= d, min = d exactly  (routeA_ge_of_one_le_mul_pow)",
+   "ok": true,
+   "quad_min": 2.0,
+   "cubic_min": 3.0,
+   "quad_equality_iff_unit": true,
+   "cubic_equality_cases": 116
+  },
+  "ceiling": {
+   "kind": "A(alpha) < 1  =>  alpha > 2^d  (two_pow_natDegree_lt_of_routeA_lt_one)",
+   "ok": true,
+   "quad_firing": 629,
+   "cubic_firing": 69,
+   "quad_min_alpha": 4.23606797749979,
+   "cubic_min_alpha": 8.015564378615998
+  },
+  "hard_slice": {
+   "kind": "no alpha in (2,4] has A < 1  (one_le_routeAExponent_of_alpha_le_four)",
+   "ok": true,
+   "hits": 0,
+   "in_slice": 60
+  },
+  "never_below_two": {
+   "kind": "A(alpha) < 1  =>  alpha > 2  (two_lt_alpha_of_routeAExponent_lt_one)",
+   "ok": true,
+   "hits": 0
+  },
+  "degree_two_identity": {
+   "kind": "alpha |beta| = |b|, so rho = 1/alpha iff |b| = 1  (one_le_alpha_mul_abs_beta)",
+   "ok": true,
+   "max_defect": 6.310887241768095e-30,
+   "equality_iff_unit": true
+  }
+ }
+}

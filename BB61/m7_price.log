@@ -1,0 +1,47 @@
+1+sqrt2          alpha=2.41421  h_min=0.440687  pool window (6,6) eps=1.0e-02
+   H=1    E_ub=0.693098 (|Phi|<=2.1e-17)   E_lb=0.693098  atoms=2     NO CERTIFICATE of degree <= 1  0s
+   H=2    E_ub=0.693098 (|Phi|<=2.1e-16)   E_lb=0.693098  atoms=3     NO CERTIFICATE of degree <= 2  1s
+   H=4    E_ub=0.691068 (|Phi|<=1.7e-10)   E_lb=0.691073  atoms=9     NO CERTIFICATE of degree <= 4  3s
+   H=8    E_ub=0.690096 (|Phi|<=2.5e-09)   E_lb=0.690102  atoms=17    NO CERTIFICATE of degree <= 8  11s
+   H=16   E_ub=0.689063 (|Phi|<=7.7e-10)   E_lb=0.689054  atoms=33    NO CERTIFICATE of degree <= 16  46s
+   H=32   E_ub=0.687346 (|Phi|<=6.6e-09)   E_lb=0.687024  atoms=65    NO CERTIFICATE of degree <= 32  195s
+   H=64   E_ub=0.683271 (|Phi|<=3.6e-09)   E_lb=0.677497  atoms=129   NO CERTIFICATE of degree <= 64  864s
+(3+sqrt5)/2      alpha=2.61803  h_min=0.481212  pool window (5,7) eps=4.3e-03
+   H=1    E_ub=0.689241 (|Phi|<=4.0e-18)   E_lb=infeasible  atoms=0       0s
+   H=2    E_ub=0.689004 (|Phi|<=2.1e-13)   E_lb=0.689004  atoms=5     NO CERTIFICATE of degree <= 2  1s
+   H=4    E_ub=0.672111 (|Phi|<=4.0e-11)   E_lb=0.671937  atoms=9     NO CERTIFICATE of degree <= 4  3s
+   H=8    E_ub=0.649254 (|Phi|<=4.2e-09)   E_lb=0.648870  atoms=17    NO CERTIFICATE of degree <= 8  9s
+   H=16   E_ub=0.640665 (|Phi|<=1.8e-09)   E_lb=0.639979  atoms=33    NO CERTIFICATE of degree <= 16  33s
+   H=32   E_ub=0.596576 (|Phi|<=7.4e-09)   E_lb=0.576992  atoms=65    NO CERTIFICATE of degree <= 32  143s
+   H=64   E_ub=0.544161 (|Phi|<=1.3e-08)   E_lb=infeasible  atoms=0       43553s
+(3+sqrt13)/2     alpha=3.30278  h_min=0.597382  pool window (6,6) eps=1.2e-03
+   H=1    E_ub=0.689855 (|Phi|<=1.9e-17)   E_lb=0.689855  atoms=2     NO CERTIFICATE of degree <= 1  0s
+   H=2    E_ub=0.687838 (|Phi|<=6.8e-10)   E_lb=infeasible  atoms=0       1s
+   H=4    E_ub=0.681631 (|Phi|<=4.3e-10)   E_lb=0.681613  atoms=9     NO CERTIFICATE of degree <= 4  2s
+   H=8    E_ub=0.679809 (|Phi|<=8.3e-10)   E_lb=infeasible  atoms=0       7s
+   H=16   E_ub=0.672736 (|Phi|<=2.1e-09)   E_lb=0.672729  atoms=33    NO CERTIFICATE of degree <= 16  26s
+   H=32   E_ub=0.668581 (|Phi|<=3.0e-09)   E_lb=0.668510  atoms=65    NO CERTIFICATE of degree <= 32  109s
+   H=64   E_ub=0.654501 (|Phi|<=7.3e-09)   E_lb=0.653915  atoms=129   NO CERTIFICATE of degree <= 64  619s
+2+sqrt3          alpha=3.73205  h_min=0.658479  pool window (5,7) eps=4.7e-04
+   H=1    E_ub=0.510238 (|Phi|<=3.9e-10)   E_lb=0.510197  atoms=3     inconclusive (lb below the floor)  0s
+   H=2    E_ub=0.506120 (|Phi|<=3.1e-09)   E_lb=0.506079  atoms=5     inconclusive (lb below the floor)  1s
+/home/ralf/math/lean-code/BB61/m7_price.py:87: RuntimeWarning: divide by zero encountered in log
+  if np.all(np.isfinite(pi)) and pi.min() > -1e-12:
+/home/ralf/math/lean-code/BB61/m7_price.py:87: RuntimeWarning: invalid value encountered in multiply
+  if np.all(np.isfinite(pi)) and pi.min() > -1e-12:
+Traceback (most recent call last):
+  File [35m"/home/ralf/math/lean-code/BB61/m7_run_price.py"[0m, line [35m75[0m, in [35m<module>[0m
+    lb, lam = [31mlp_lower[0m[1;31m(ent, phi, H)[0m
+              [31m~~~~~~~~[0m[1;31m^^^^^^^^^^^^^[0m
+  File [35m"/home/ralf/math/lean-code/BB61/m7_price.py"[0m, line [35m156[0m, in [35mlp_lower[0m
+    u = np.arange(1 << L, dtype=np.int64)
+  File [35m"/home/ralf/math/.venv/lib64/python3.13/site-packages/scipy/optimize/_linprog.py"[0m, line [35m649[0m, in [35mlinprog[0m
+    lp, solver_options = [31m_parse_linprog[0m[1;31m(lp, options, meth)[0m
+                         [31m~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/ralf/math/.venv/lib64/python3.13/site-packages/scipy/optimize/_linprog_util.py"[0m, line [35m1026[0m, in [35m_parse_linprog[0m
+    lp = _clean_inputs(lp._replace(A_ub=A_ub, A_eq=A_eq))
+  File [35m"/home/ralf/math/.venv/lib64/python3.13/site-packages/scipy/optimize/_linprog_util.py"[0m, line [35m306[0m, in [35m_clean_inputs[0m
+    raise ValueError(
+        "Invalid input for linprog: c must not contain values "
+        "inf, nan, or None")
+[1;35mValueError[0m: [35mInvalid input for linprog: c must not contain values inf, nan, or None[0m

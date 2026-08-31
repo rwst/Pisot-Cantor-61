@@ -1,0 +1,20 @@
+# R1b pool   root13: alpha=3.302775638  abar=-0.302775638  h_min=0.597382   transfer window (6,6) eps=1.21e-03   L=12   enclosure window (60,60)
+H=1    pool   17  upper(optimiser) 0.689855  lower 0.689855   maximin t = 5.766e-02   hull dist -0.0e+00   radius 1.48e-13   19s
+       M7 sec 4 row: upper 0.689855  lower 0.689855
+H=2    pool   33  upper(optimiser) 0.687838  entropy LP infeasible   maximin t = 2.869e-02   hull dist -0.0e+00   radius 1.48e-13   38s
+       M7 sec 4 row: upper 0.687838  lower -- (pool too small)   <<< M7 said POOL TOO SMALL; maximin says 0 is inside
+H=4    pool   65  upper(optimiser) 0.681631  lower 0.681613   maximin t = 1.428e-02   hull dist -0.0e+00   radius 1.48e-13   76s
+       M7 sec 4 row: upper 0.681631  lower 0.681613
+H=8    pool  129  upper(optimiser) 0.679809  entropy LP infeasible   maximin t = 6.743e-03   hull dist -0.0e+00   radius 1.48e-13   147s
+       M7 sec 4 row: upper 0.679809  lower -- (pool too small)   <<< M7 said POOL TOO SMALL; maximin says 0 is inside
+# R1b pool   root13: alpha=3.302775638  abar=-0.302775638  h_min=0.597382   transfer window (6,6) eps=1.21e-03   L=12   enclosure window (60,60)
+# resumed from /home/ralf/math/lean-code/BB61/r1b_pool_root13.json: rows [1, 2, 4, 8], warm start at none (pre-xstar file)
+H=8    pool  129  upper(optimiser) 0.679809  entropy LP infeasible   maximin t = 6.743e-03   hull dist -0.0e+00   radius 1.48e-13   119s
+       M7 sec 4 row: upper 0.679809  lower -- (pool too small)   <<< M7 said POOL TOO SMALL; maximin says 0 is inside
+H=16   pool  257  upper(optimiser) 0.672736  lower 0.672729   maximin t = 3.160e-03   hull dist -0.0e+00   radius 1.48e-13   245s
+       M7 sec 4 row: upper 0.672736  lower 0.672729
+H=32   pool  513  upper(optimiser) 0.668581  lower 0.668510   maximin t = 1.258e-03   hull dist -0.0e+00   radius 1.48e-13   524s
+       M7 sec 4 row: upper 0.668581  lower 0.668510
+H=64   pool 1025  upper(optimiser) 0.654501  lower 0.653915   maximin t = 5.200e-04   hull dist -0.0e+00   radius 1.48e-13   1247s
+       M7 sec 4 row: upper 0.654501  lower 0.653915
+# wrote /home/ralf/math/lean-code/BB61/r1b_pool_root13.json

@@ -1,0 +1,14 @@
+V1   PASS  every sampled point of T^d_Lambda has a lattice translate with conjugate part inside the window tube |w_j| <= W; largest coefficient used 5 (240 samples over 6 alpha, d = 2 and 3): Haar(T_K) = 1
+V2   PASS  corrected Meyer bound |chi_gamma - e(Tr(gamma) t)| <= 2 pi delta (W+d-1) holds in all 336 cases (worst actual/bound = 0.4635); the plan's |chi_gamma - chi_{Tr gamma}| reaches 1.9999, i.e. O(1)
+V3   PASS  transport identity chi_{h alpha^-m} o Phi = e(h alpha^-m t) e(h[t^(m) - S] o sigma^-m) holds to 2.2e-56 (3 alpha, 2 frequencies, 3 depths, 7 times)
+V4   PASS  ladder limit |lambda-hat(h) - nu-hat(h Tr_m)| <= 2 pi |h| rho^m (W+d-1) in all 36 cases (6 alpha x 2 frequencies x 3 depths); largest ratio 0.176
+V5   PASS  Bernoulli plateau constants from the closed-form Erdos products match M0: 1+sqrt2 0.03451 (M0 0.0345), (3+sqrt5)/2 0.13413 (M0 0.1341), (3+sqrt13)/2 0.10130 (M0 0.1013), 2+sqrt3 0.35929 (M0 0.3593), 2+sqrt5 0.28986 (M0 0.2899)
+V6   PASS  1+sqrt2: {0,1,alpha^2} is a clique (alpha^2-1=2*alpha); 1+sqrt2: sup_Omega Re chi_gamma = sup_Omega Re chi_{alpha gamma} = 1 (M Omega = Omega); 2+sqrt3: {0,-1,alpha^2} is a clique (alpha^2--1=4*alpha); 2+sqrt3: sup_Omega Re chi_gamma = sup_Omega Re chi_{alpha gamma} = 1 (M Omega = Omega)
+V7   PASS  pressure sandwich for g = 1-cos(2 pi F) at 2+sqrt3 (true min = 0): beta=2 -> [-0.01968, 0.32689], beta=8 -> [-0.00000, 0.08664], beta=32 -> [0.00000, 0.02166], beta=128 -> [0.00000, 0.00542]
+V8   PASS  log2 < h_min(alpha) iff A(alpha) < 1 on all 42 candidates (the a=0 case of Theorem 12 is exactly Route A); h_min(2+sqrt3)=0.658479, h_min(1+sqrt2)=0.440687
+V9   PASS  entropy certificate at 2+sqrt3: P+delta = 0.510207893 < h_min = 0.658478948 at N=M=11 (margin 0.148271); stable at N=M=8,9,10,11; the rational multiplier a_1=-9/4 also certifies (P+delta = 0.510210456)
+V10  PASS  1+sqrt2: 0 in V_H up to H=256 (513 atoms, resid 4.1e-15); (3+sqrt5)/2: 0 in V_H up to H=128 (257 atoms, resid 2.2e-15); (3+sqrt13)/2: 0 in V_H up to H=256 (513 atoms, resid 2.4e-15); 2+sqrt3: 0 in V_H up to H=3 (7 atoms, resid 1.2e-17), 0 outside V_4; interior of V_8 at 1+sqrt2 contains the l-inf ball of radius 1e-3: True
+V11  PASS  the M1 splitting {xi alpha^n} = {t_n - S_n} against a 200-dps direct evaluation at 6 alpha, 15 times each: max deviation 0.0e+00
+V12  PASS  S(H) ~ c_alpha log H and H* = min{H : S(H) >= budget}: 1+sqrt2 c=0.0065 H*=2.9e+18, (3+sqrt5)/2 c=0.0302 H*=17711, (3+sqrt13)/2 c=0.0121 H*=12970, 2+sqrt3 c=1.4782 H*=1
+
+12/12 PASS

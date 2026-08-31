@@ -1,0 +1,9 @@
+{
+ "128": {
+  "inside": true,
+  "atoms": 257,
+  "resid": 2.2e-15,
+  "pool": 43520,
+  "note": "periods <= 22, per_period = 60*H, seed 11; H=160+ not attempted"
+ }
+}

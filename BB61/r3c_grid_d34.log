@@ -1,0 +1,10 @@
+  d=3 H=8    L=8   cap 0.25 fx | K=286 | ||Phi|| 2.099e-34 (+rad 1.7e-30) | s_min 4.268e-04 | eta 5.711e-27 rho 1.14e-26 | kappa 4.9112e-10 | CERTIFIED | h(mu) >= 0.693136 | 2s
+  d=3 H=16   L=8   cap 0.25 fx | K=289 | ||Phi|| 4.270e-34 (+rad 2.1e-30) | s_min 4.569e-04 | eta 9.314e-27 rho 1.86e-26 | kappa 9.2891e-10 | CERTIFIED | h(mu) >= 0.693106 | 4s
+  d=3 H=32   L=8   cap 0.25 fx | K=291 | ||Phi|| 2.167e-34 (+rad 3.8e-30) | s_min 1.974e-05 | eta 3.805e-25 rho 7.61e-25 | kappa 2.9183e-08 | CERTIFIED | h(mu) >= 0.693072 | 9s
+  d=3 H=64   L=10  cap 0.25 fx | K=293 | ||Phi|| 2.615e-34 (+rad 5.8e-30) | s_min 2.452e-05 | eta 7.647e-25 rho 1.53e-24 | kappa 6.4657e-08 | CERTIFIED | h(mu) >= 0.692945 | 73s
+  d=3 H=128  L=12  cap 0.25 fx | K=296 | ||Phi|| 1.593e-34 (+rad 7.5e-30) | s_min 5.704e-06 | eta 3.711e-24 rho 7.42e-24 | kappa 4.9854e-07 | CERTIFIED | h(mu) >= 0.693043 | 798s
+  d=4 H=8    L=8   cap 0.25 fx | K=469 | ||Phi|| 3.454e-35 (+rad 2.2e-30) | s_min 6.913e-06 | eta 7.486e-25 rho 1.50e-24 | kappa 8.7728e-08 | CERTIFIED | h(mu) >= 0.693092 | 5s
+  d=4 H=16   L=8   cap 0.25 fx | K=473 | ||Phi|| 1.148e-34 (+rad 3.1e-30) | s_min 8.208e-07 | eta 7.675e-24 rho 1.53e-23 | kappa 9.3163e-07 | CERTIFIED | h(mu) >= 0.693091 | 9s
+  d=4 H=32   L=10  cap 0.25 fx | K=478 | ||Phi|| 1.162e-34 (+rad 3.9e-30) | s_min 5.634e-08 | eta 1.392e-22 rho 2.78e-22 | kappa 1.9904e-05 | CERTIFIED | h(mu) >= 0.693134 | 96s
+  d=4 H=64   L=12  cap 0.25 fx | K=482 | ||Phi|| 5.146e-13 (+rad 5.5e-30) | s_min 1.762e-09 | eta 2.807e-04 rho 5.61e-04 | kappa 4.4670e+11 | fails | h(mu) >= 0.691168 | 878s
+done

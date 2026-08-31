@@ -1,0 +1,7 @@
+# the hybrid: pressure optimiser GENERATES, max-plus oracle EVALUATES and improves
+#   L=12.  kappa and tau for the direction renormalised to sum_h h|a_h| = 1.
+      H  kappa (pressure dir)   kappa (after FW)        tau   kappa/tau
+    112         -5.283014e-04      -5.283014e-04    0.06347   -0.008324
+    116         -4.908889e-04      -4.908889e-04    0.06347   -0.007734
+    120          1.501137e-05       1.501137e-05    0.06347    0.000237
+    128          1.086234e-05       1.086234e-05    0.06347    0.000171

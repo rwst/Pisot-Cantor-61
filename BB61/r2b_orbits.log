@@ -1,0 +1,39 @@
+================================================================================================
+R2b by-product: the periodic-orbit pool, certified with R2a Theorem 1'
+================================================================================================
+
+# 1+sqrt2 -- the cross-check against R1b's M7-pool certificates
+       1+sqrt2 H=8    q<=10  m=262   eps 5.64e-14  sigma 2.595e+00  delta  4.60143e-02  nu_up 1.264e-12  K_H != empty CERTIFIED  (1s)
+       1+sqrt2 H=8    q<=12  m=802   eps 5.64e-14  sigma 4.545e+00  delta  4.80558e-02  nu_up 1.923e-12  K_H != empty CERTIFIED  (4s)
+       1+sqrt2 H=8    q<=14  m=2616  eps 5.64e-14  sigma 8.540e+00  delta  4.49670e-02  nu_up 1.381e-12  K_H != empty CERTIFIED  (7s)
+       1+sqrt2 H=16   q<=10  m=262   eps 1.56e-13  sigma 2.140e+00  delta  2.39421e-02  nu_up 2.543e-07  K_H != empty CERTIFIED  (4s)
+       1+sqrt2 H=16   q<=12  m=802   eps 1.56e-13  sigma 3.773e+00  delta  3.00675e-02  nu_up 8.381e-13  K_H != empty CERTIFIED  (5s)
+       1+sqrt2 H=16   q<=14  m=2616  eps 1.56e-13  sigma 7.941e+00  delta  3.02038e-02  nu_up 2.822e-12  K_H != empty CERTIFIED  (6s)
+       1+sqrt2 H=32   q<=10  m=262   eps 4.36e-13  sigma 7.990e-01  delta  2.22143e-03  nu_up 4.366e-04  K_H != empty CERTIFIED  (4s)
+       1+sqrt2 H=32   q<=12  m=802   eps 4.36e-13  sigma 2.603e+00  delta  1.64513e-02  nu_up 9.560e-06  K_H != empty CERTIFIED  (5s)
+       1+sqrt2 H=32   q<=14  m=2616  eps 4.36e-13  sigma 7.167e+00  delta  1.89332e-02  nu_up 8.161e-07  K_H != empty CERTIFIED  (9s)
+       1+sqrt2 H=64   q<=10  m=262   eps 1.23e-12  sigma 0.000e+00  delta         -inf  nu_up 1.248e-03  not certified  (5s)
+       1+sqrt2 H=64   q<=12  m=802   eps 1.23e-12  sigma 1.839e+00  delta  5.90611e-03  nu_up 3.013e-04  K_H != empty CERTIFIED  (5s)
+       1+sqrt2 H=64   q<=14  m=2616  eps 1.23e-12  sigma 6.709e+00  delta  1.18913e-02  nu_up 9.604e-05  K_H != empty CERTIFIED  (11s)
+
+# (3+sqrt5)/2 -- R1b's one refutation: its H=64 M7 pool was proved too small
+   (3+sqrt5)/2 H=8    q<=10  m=262   eps 3.41e-14  sigma 2.402e+00  delta  3.56454e-02  nu_up 5.539e-13  K_H != empty CERTIFIED  (1s)
+   (3+sqrt5)/2 H=8    q<=12  m=802   eps 3.41e-14  sigma 3.968e+00  delta  3.05577e-02  nu_up 6.728e-13  K_H != empty CERTIFIED  (5s)
+   (3+sqrt5)/2 H=8    q<=14  m=2616  eps 3.41e-14  sigma 6.501e+00  delta  2.70664e-02  nu_up 4.128e-13  K_H != empty CERTIFIED  (7s)
+   (3+sqrt5)/2 H=16   q<=10  m=262   eps 9.28e-14  sigma 1.839e+00  delta  1.82132e-02  nu_up 5.320e-10  K_H != empty CERTIFIED  (4s)
+   (3+sqrt5)/2 H=16   q<=12  m=802   eps 9.28e-14  sigma 3.415e+00  delta  1.71266e-02  nu_up 6.752e-11  K_H != empty CERTIFIED  (5s)
+   (3+sqrt5)/2 H=16   q<=14  m=2616  eps 9.28e-14  sigma 5.727e+00  delta  1.52243e-02  nu_up 9.790e-13  K_H != empty CERTIFIED  (7s)
+   (3+sqrt5)/2 H=32   q<=10  m=262   eps 2.58e-13  sigma 8.711e-01  delta  1.97644e-03  nu_up 1.423e-04  K_H != empty CERTIFIED  (4s)
+   (3+sqrt5)/2 H=32   q<=12  m=802   eps 2.58e-13  sigma 2.603e+00  delta  5.33924e-03  nu_up 2.527e-05  K_H != empty CERTIFIED  (5s)
+   (3+sqrt5)/2 H=32   q<=14  m=2616  eps 2.58e-13  sigma 5.256e+00  delta  5.60413e-03  nu_up 8.362e-06  K_H != empty CERTIFIED  (9s)
+   (3+sqrt5)/2 H=64   q<=10  m=262   eps 7.21e-13  sigma 0.000e+00  delta         -inf  nu_up 3.358e-03  not certified  (4s)
+   (3+sqrt5)/2 H=64   q<=12  m=802   eps 7.21e-13  sigma 1.551e+00  delta         -inf  nu_up 3.501e-04  not certified  (7s)
+   (3+sqrt5)/2 H=64   q<=14  m=2616  eps 7.21e-13  sigma 4.139e+00  delta  2.30290e-03  nu_up 2.270e-04  K_H != empty CERTIFIED  (10s)
+
+# (3+sqrt13)/2 -- the third unit of M7 sec 4
+  (3+sqrt13)/2 H=32   q<=12  m=802   eps 3.67e-13  sigma 1.808e+00  delta  1.49142e-02  nu_up 1.580e-05  K_H != empty CERTIFIED  (5s)
+  (3+sqrt13)/2 H=32   q<=14  m=2616  eps 3.67e-13  sigma 3.143e+00  delta  1.40312e-02  nu_up 6.733e-06  K_H != empty CERTIFIED  (8s)
+  (3+sqrt13)/2 H=64   q<=12  m=802   eps 1.03e-12  sigma 1.548e+00  delta  6.39919e-03  nu_up 2.899e-04  K_H != empty CERTIFIED  (6s)
+  (3+sqrt13)/2 H=64   q<=14  m=2616  eps 1.03e-12  sigma 2.856e+00  delta  7.46727e-03  nu_up 1.166e-04  K_H != empty CERTIFIED  (11s)
+
+# wrote /home/ralf/math/lean-code/BB61/r2b_orbits.json

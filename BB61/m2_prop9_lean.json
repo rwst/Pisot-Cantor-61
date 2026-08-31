@@ -1,0 +1,42 @@
+{
+ "P1": {
+  "ok": true,
+  "msg": "bins ARE the fibres of floor(x*G) at G = 7, 64, 1000, 4096 (24000 points); S <= occSet(S) always, and every point of an occupied bin is within 1/G of S (worst observed 0.9883/G, bound 1/G)"
+ },
+ "P2": {
+  "ok": true,
+  "msg": "the run i = floor(a*G)+1, length ceil(b*G)-1-i always satisfies ell >= (b-a)*G - 2 and lies inside (a,b) over 6000 random (G, a, b); the alignment loss never exceeds 2 bins (slack from the bound at most 1.987)"
+ },
+ "P3": {
+  "ok": true,
+  "msg": "with Cov <= Imp <= Cov+[-e,e], the run found after shrinking by e+1/G is empty and has ell >= (b-a-2e)*G - 4 over 4000 random instances (slack at most 1.984); the note spends 6/G where 4/G suffices"
+ },
+ "P4": {
+  "ok": true,
+  "msg": "at G = 2^(W+3)/(1-3T) the note's (1-3T)2^-W - 6/G is positive and at least a QUARTER of the guaranteed gap (ratio >= 1.000000 over 40 x 8 (W,T)), and the sharper - 4/G is at least a HALF (ratio >= 1.000000)"
+ },
+ "P5": {
+  "ok": true,
+  "msg": "the depth-2 remainders are ONE-SIDED and lie in [0, beta^2] = [0, 0.0717968]: future in [2.95e-08, 0.0717968], past in [0.00e+00, 0.0717967] over 3000 random (word, n).  The engine's two-sided delta(2,2) = 0.196152 is 7.5x the half-gap 0.026279, so BB61/Covering.lean's bound cannot see this certificate"
+ },
+ "P6": {
+  "ok": true,
+  "msg": "the nine left endpoints are exactly {0, 3r-5, 6r-10, r-1, 4r-6, 7r-11, 2r-2, 5r-7, 8r-12} with r = sqrt3, the width is exactly 14-8r = 0.1435935, and the two depth-2 weights are r-1 and 3r-5 -- all exact in Z[sqrt3], no floating point"
+ },
+ "P7": {
+  "ok": true,
+  "msg": "all 18 shifted intervals miss the OPEN gap; exactly 2 do so with margin zero -- [(2, 0, 1), (2, 1, 1)], where 2(r-1)+14-8r = 12-6r = 1+gapLo and 2(r-1)+3r-5 = 5r-7 = 1+gapHi are EQUALITIES.  Smallest nonzero margin 0.071797"
+ },
+ "P8": {
+  "ok": true,
+  "msg": "the depth-(2,2) covering leaves EXACTLY two gaps, both of length 11r-19 = 0.0525589, at 0.33975 and 0.60770 -- M0 sec 6.2 reports 0.052558 at 0.3397 and 0.6077.  At depth 1 the covering fills the circle (0 gaps), so depth 2 is the FIRST depth that certifies.  20000 orbit points {xi alpha^n} (80 random xi in C(alpha), n < 250, at dps 400): 0 landings in either gap"
+ },
+ "P9": {
+  "ok": true,
+  "msg": "the zero run is nonempty from G > 4/(gapHi-gapLo) = 76.11 on (the Lean file states G >= 100); at G = 100 it is 3 bin(s), at 2^12 it is 212, and at M0's 2^21 it is 110221 bins = 0.052557, against the true gap 0.052559"
+ },
+ "P10": {
+  "ok": true,
+  "msg": "A(2+sqrt3) = 1.052649 > 1, so Route A does NOT fire, while the certificate above does: Route A is a PROPER subset of X8.  On all 40 quadratic units of the enumeration the Route A criterion is exactly alpha > 4 (M2 Cor. 6), 0 exceptions"
+ }
+}

@@ -1,0 +1,9 @@
+# R1a pool   alpha=2.414213562  h_min=0.440687  transfer window (6,6) eps=1.01e-02  L=12  T=1e10  enclosure window (60,60)
+Traceback (most recent call last):
+  File "/home/ralf/math/lean-code/BB61/r1a_pool.py", line 127, in <module>
+    main()
+    ~~~~^^
+  File "/home/ralf/math/lean-code/BB61/r1a_pool.py", line 103, in main
+    val, lam, resid, atoms = lp_lower(ent, phi, H)
+    ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)

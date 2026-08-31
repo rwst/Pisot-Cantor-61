@@ -1,0 +1,12 @@
+# R2a pool ladder  alpha^2 = 2 alpha + 1  (1+sqrt2)  L=14  H = [32, 64, 128, 14]
+    minimize_pressure H=32: P=0.687340804  2s
+    H=32 256/513  220s
+    H=32 512/513  563s
+# H=32   pool   513  upper(optimiser) 0.687341  radius 1.481e-13  repair 4.0e-06  566s  -> r2a_pool_1+sqrt2_L14_32.npz
+    minimize_pressure H=64: P=0.684419765  17s
+    H=64 256/1025  884s
+    H=64 512/1025  1592s
+    H=64 768/1025  43603s
+    H=64 1024/1025  44287s
+# H=64   pool  1025  upper(optimiser) 0.684420  radius 1.481e-13  repair 4.0e-06  44307s  -> r2a_pool_1+sqrt2_L14_64.npz
+    minimize_pressure H=128: P=0.680489590  28s

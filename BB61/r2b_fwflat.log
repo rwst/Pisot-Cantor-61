@@ -1,0 +1,7 @@
+# does the SEARCH find a direction the pressure optimiser does not?
+#   L=12, r=0: kappa > 0 certifies K_H(F~_12) = empty.  Pressure needs H_0 = 120.
+  H=64   best kappa -6.00468e-03  nu_up 1.2172e-03  not shown  (25s)
+  H=96   best kappa -5.34032e-03  nu_up 1.1623e-03  not shown  (33s)
+  H=112  best kappa -4.50296e-03  nu_up 1.2370e-03  not shown  (34s)
+  H=116  best kappa -4.87904e-03  nu_up 1.2258e-03  not shown  (34s)
+  H=120  best kappa -3.45869e-03  nu_up 1.2622e-03  not shown  (34s)

@@ -1,0 +1,4 @@
+  d=3 H=8    L=8   cap 0.25 fx | K=286 | ||Phi|| 2.099e-34 (+rad 1.7e-30) | s_min 4.268e-04 | eta 5.711e-27 rho 1.14e-26 | kappa 7.4759e-07 | CERTIFIED | h(mu) >= 0.693136 | 3s
+  d=4 H=8    L=8   cap 0.25 fx | K=469 | ||Phi|| 3.454e-35 (+rad 2.2e-30) | s_min 6.913e-06 | eta 7.486e-25 rho 1.50e-24 | kappa 1.4757e-04 | CERTIFIED | h(mu) >= 0.693092 | 5s
+  d=3 H=64   L=10  cap 0.25 fx | K=293 | ||Phi|| 2.615e-34 (+rad 5.8e-30) | s_min 2.452e-05 | eta 7.647e-25 rho 1.53e-24 | kappa 8.3283e-05 | CERTIFIED | h(mu) >= 0.692945 | 90s
+  d=4 H=32   L=10  cap 0.25 fx | K=478 | ||Phi|| 1.162e-34 (+rad 3.9e-30) | s_min 5.634e-08 | eta 1.392e-22 rho 2.78e-22 | kappa 3.2183e-02 | CERTIFIED | h(mu) >= 0.693134 | 94s

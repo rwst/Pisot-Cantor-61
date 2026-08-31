@@ -1,0 +1,42 @@
+{
+ "covering_condition": {
+  "detail": "rho*L = 1.414213562 (silver), 1.236067977 (goldenSq); both >= 1",
+  "ok": true
+ },
+ "goldenSq_reconstruction": {
+  "detail": "max |pi(eps) - w(delta) - y| = 3.11e-61 over 801 targets",
+  "ok": true
+ },
+ "greedy_invariant": {
+  "detail": "digits in {0,1,2} and residual in [0,L] at every step; slack 0.0",
+  "ok": true
+ },
+ "hull_sharpness": {
+  "detail": "interval = [-P, 1+Q], length 1+diam K = 3.414213562 (silver), 2.0 (goldenSq); both > 1",
+  "ok": true
+ },
+ "setups": {
+  "detail": "alpha^2 = a alpha + b, beta = a - alpha, |N| = 1 at both",
+  "ok": true
+ },
+ "silver_parity_constants": {
+  "detail": "sum_odd rho^m = 0.5 = 1/2 exactly; sum_even rho^m = 1.20710678119 = (sqrt2+1)/2",
+  "ok": true
+ },
+ "silver_reconstruction": {
+  "detail": "max |pi(eps) - w(delta) - y| = 6.22e-61 over 801 targets; top bit set at 332/801",
+  "ok": true
+ },
+ "tsum_covDigit": {
+  "detail": "max |sum u_i rho^i - t| = 3.11e-61",
+  "ok": true
+ },
+ "unit_interval_inside": {
+  "detail": "[0,1] subset C-K at both, which is what `confCircle_eq_univ_of_Icc_subset` needs",
+  "ok": true
+ },
+ "window_endpoints": {
+  "detail": "silver P = 0.7071067812 = sqrt2/2, Q = 1.707106781 = 1+sqrt2/2; goldenSq P = 0, Q = 1",
+  "ok": true
+ }
+}

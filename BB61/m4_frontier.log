@@ -1,0 +1,84 @@
+undecided: 20   of which units (in scope for Thm 11): 17
+X^3-4X^2-3X-1  alpha=4.68578 rho=0.4620 h_min=0.514844  search (11,5) eps=9.3e-04  deep (13,7):1.2e-04 (15,7):4.2e-05 (16,8):1.4e-05
+   H=4   P~=0.613982  sum h|a|=    1.8  surrogate=0.615361  (floor 0.514844)  1s
+   H=8   P~=0.575511  sum h|a|=    6.7  surrogate=0.580742  (floor 0.514844)  17s
+   H=16  P~=0.567437  sum h|a|=   10.8  surrogate=0.575818  (floor 0.514844)  69s
+   H=24  P~=0.527892  sum h|a|=   29.7  surrogate=0.550959  (floor 0.514844)  96s
+   H=32  P~=0.470000  sum h|a|=   61.7  surrogate=0.517870  (floor 0.514844)  131s
+   H=48  P~=0.468290  sum h|a|=   63.3  surrogate=0.517353  (floor 0.514844)  179s
+   H=64  P~=0.467643  sum h|a|=   64.0  surrogate=0.517313  (floor 0.514844)  206s
+   CERT L=20  (13,7) H=64  Lambda_ub=0.476494  FIRES  5s
+X^3-4X^2-4X-1  alpha=4.86454 rho=0.4534 h_min=0.527324  search (11,5) eps=7.6e-04  deep (13,7):9.7e-05 (15,7):3.2e-05 (16,8):1.1e-05
+   H=4   P~=0.688595  sum h|a|=    0.1  surrogate=0.688681  (floor 0.527324)  2s
+   H=8   P~=0.600014  sum h|a|=    9.1  surrogate=0.605590  (floor 0.527324)  2s
+   H=16  P~=0.588560  sum h|a|=   15.4  surrogate=0.597934  (floor 0.527324)  57s
+   H=24  P~=0.584184  sum h|a|=   19.3  surrogate=0.595953  (floor 0.527324)  82s
+   H=32  P~=0.395106  sum h|a|=  102.5  surrogate=0.457682  (floor 0.527324)  129s
+   H=48  P~=0.390240  sum h|a|=  107.6  surrogate=0.455928  (floor 0.527324)  171s
+   H=64  P~=0.375721  sum h|a|=  120.6  surrogate=0.449346  (floor 0.527324)  193s
+   CERT L=20  (13,7) H=64  Lambda_ub=0.399817  FIRES  6s
+X^2-3X-1       alpha=3.30278 rho=0.3028 h_min=0.597382  search (8,8) eps=1.1e-04  deep (10,10):1.0e-05 (11,11):3.1e-06 (12,12):9.3e-07
+   H=4   P~=0.681615  sum h|a|=    0.9  surrogate=0.681674  (floor 0.597382)  0s
+   H=8   P~=0.679793  sum h|a|=    1.8  surrogate=0.679905  (floor 0.597382)  4s
+   H=16  P~=0.672743  sum h|a|=    5.8  surrogate=0.673113  (floor 0.597382)  2s
+   H=24  P~=0.669186  sum h|a|=   12.0  surrogate=0.669951  (floor 0.597382)  29s
+   H=32  P~=0.668605  sum h|a|=   15.1  surrogate=0.669565  (floor 0.597382)  56s
+   H=48  P~=0.660086  sum h|a|=   31.2  surrogate=0.662075  (floor 0.597382)  124s
+   H=64  P~=0.655216  sum h|a|=   52.4  surrogate=0.658552  (floor 0.597382)  169s
+   CERT L=20  (10,10) H=64  Lambda_ub=0.655591  -  5s
+   CERT L=20  (10,10) H=48  Lambda_ub=0.660326  -  5s
+   CERT L=20  (10,10) H=32  Lambda_ub=0.668738  -  3s
+   CERT L=22  (11,11) H=64  Lambda_ub=0.655315  -  31s
+   CERT L=22  (11,11) H=48  Lambda_ub=0.660153  -  39s
+   CERT L=22  (11,11) H=32  Lambda_ub=0.668646  -  11s
+   CERT L=24  (12,12) H=64  Lambda_ub=0.655232  -  106s
+   CERT L=24  (12,12) H=48  Lambda_ub=0.660101  -  81s
+   CERT L=24  (12,12) H=32  Lambda_ub=0.668618  -  50s
+X^3-6X^2+3X-1  alpha=5.48642 rho=0.4269 h_min=0.567425  search (10,6) eps=2.8e-04  deep (13,7):2.6e-05 (14,8):9.4e-06 (16,8):2.7e-06
+   H=4   P~=0.671722  sum h|a|=    0.9  surrogate=0.671860  (floor 0.567425)  1s
+   H=8   P~=0.668350  sum h|a|=    2.5  surrogate=0.668761  (floor 0.567425)  1s
+   H=16  P~=0.665759  sum h|a|=    5.8  surrogate=0.666696  (floor 0.567425)  2s
+   H=24  P~=0.662542  sum h|a|=   11.5  surrogate=0.664403  (floor 0.567425)  58s
+   H=32  P~=0.661958  sum h|a|=   13.4  surrogate=0.664128  (floor 0.567425)  88s
+   H=48  P~=0.653850  sum h|a|=   30.1  surrogate=0.658720  (floor 0.567425)  124s
+   H=64  P~=0.653700  sum h|a|=   30.9  surrogate=0.658698  (floor 0.567425)  173s
+   CERT L=20  (13,7) H=64  Lambda_ub=0.654400  -  4s
+   CERT L=20  (13,7) H=48  Lambda_ub=0.654550  -  3s
+   CERT L=20  (13,7) H=32  Lambda_ub=0.662281  -  2s
+   CERT L=22  (14,8) H=64  Lambda_ub=0.653924  -  16s
+   CERT L=22  (14,8) H=48  Lambda_ub=0.654074  -  13s
+   CERT L=22  (14,8) H=32  Lambda_ub=0.662071  -  9s
+   CERT L=24  (16,8) H=64  Lambda_ub=0.653733  -  65s
+   CERT L=24  (16,8) H=48  Lambda_ub=0.653882  -  52s
+   CERT L=24  (16,8) H=32  Lambda_ub=0.661987  -  37s
+X^3-5X^2-3X-1  alpha=5.57075 rho=0.4237 h_min=0.572510  search (11,5) eps=3.4e-04  deep (13,7):3.4e-05 (15,7):1.1e-05 (16,8):3.2e-06
+   H=4   P~=0.691613  sum h|a|=    0.2  surrogate=0.691647  (floor 0.572510)  3s
+   H=8   P~=0.681146  sum h|a|=    2.6  surrogate=0.681686  (floor 0.572510)  1s
+   H=16  P~=0.672943  sum h|a|=    7.6  surrogate=0.674549  (floor 0.572510)  18s
+   H=24  P~=0.672827  sum h|a|=    8.0  surrogate=0.674526  (floor 0.572510)  68s
+   H=32  P~=0.663631  sum h|a|=   16.0  surrogate=0.667011  (floor 0.572510)  92s
+   H=48  P~=0.660139  sum h|a|=   23.7  surrogate=0.665135  (floor 0.572510)  130s
+   H=64  P~=0.660118  sum h|a|=   23.8  surrogate=0.665134  (floor 0.572510)  147s
+   CERT L=20  (13,7) H=64  Lambda_ub=0.661124  -  4s
+   CERT L=20  (13,7) H=48  Lambda_ub=0.661142  -  3s
+   CERT L=20  (13,7) H=32  Lambda_ub=0.664489  -  2s
+   CERT L=22  (15,7) H=64  Lambda_ub=0.660478  -  17s
+   CERT L=22  (15,7) H=48  Lambda_ub=0.660498  -  14s
+   CERT L=22  (15,7) H=32  Lambda_ub=0.663936  -  10s
+   CERT L=24  (16,8) H=64  Lambda_ub=0.660258  -  67s
+   CERT L=24  (16,8) H=48  Lambda_ub=0.660278  -  55s
+   CERT L=24  (16,8) H=32  Lambda_ub=0.663746  -  41s
+X^3-5X^2-X-1   alpha=5.22787 rho=0.4374 h_min=0.551335  search (11,5) eps=4.6e-04  deep (13,7):4.9e-05 (15,7):1.7e-05 (16,8):5.1e-06
+   H=4   P~=0.687144  sum h|a|=    0.5  surrogate=0.687295  (floor 0.551335)  1s
+   H=8   P~=0.687051  sum h|a|=    0.6  surrogate=0.687241  (floor 0.551335)  5s
+   H=16  P~=0.685440  sum h|a|=    1.9  surrogate=0.686029  (floor 0.551335)  36s
+   H=24  P~=0.685440  sum h|a|=    1.9  surrogate=0.686029  (floor 0.551335)  2s
+   H=32  P~=0.670132  sum h|a|=   13.5  surrogate=0.674284  (floor 0.551335)  95s
+   H=48  P~=0.668113  sum h|a|=   17.2  surrogate=0.673404  (floor 0.551335)  138s
+   H=64  P~=0.668109  sum h|a|=   17.2  surrogate=0.673404  (floor 0.551335)  147s
+   CERT L=20  (13,7) H=48  Lambda_ub=0.669144  -  3s
+   CERT L=20  (13,7) H=64  Lambda_ub=0.669140  -  4s
+   CERT L=20  (13,7) H=32  Lambda_ub=0.671062  -  3s
+   CERT L=22  (15,7) H=48  Lambda_ub=0.668409  -  14s
+   CERT L=22  (15,7) H=64  Lambda_ub=0.668405  -  18s
+   CERT L=22  (15,7) H=32  Lambda_ub=0.670397  -  11s

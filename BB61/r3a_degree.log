@@ -1,0 +1,84 @@
+=== self-checks ===
+    [ok ] d=2 alpha = 1+sqrt2  alpha = 2.4142135623730950488
+    [ok ] d=2 conjugate = 1-sqrt2, certified  Smith radius 6.60e-302
+    [ok ] Smith discs disjoint at every degree in the family
+    [ok ] d=3: rho = alpha^{-1/2} (unit, one complex pair)  rho = 0.673348090898, alpha^-1/2 = 0.673348090898
+    [ok ] d=2 is the only member with rho*alpha = 1 (M7 Thm 10)
+    [ok ] eps(10,10) matches r1a_enclose at 1+sqrt2  mine 2.973536e-04, R1a [2.973536e-04, 2.973536e-04]
+    [ok ] eps(40,40) matches r1a_enclose at 1+sqrt2  mine 9.772430e-16, R1a [9.772430e-16, 9.772430e-16]
+    [ok ] eps(60,60) matches r1a_enclose at 1+sqrt2  mine 2.160175e-23, R1a [2.160175e-23, 2.160175e-23]
+    [ok ] per-conjugate tail <= max-rho tail, every degree
+    [ok ] sharpening is strict from d=4 on  crude/sharp at L=12, d=4: 2.098
+    [ok ] folder default (60,60) returns noise at d>=4, H=4096  2piH eps = 9.868e-01 at d=4, 5.559e-19 at d=2
+    [ok ] d=2 certified |Phi_3| brackets the M7 sec 8 float  [4.5962350598e-02, 4.5962350598e-02] vs 4.5962350598e-02
+    [ok ] d=3 certified |Phi_1| brackets the M7 sec 8 float  [1.9552548568e-03, 1.9552548568e-03] vs 1.9552548568e-03
+    [ok ] d=4 certified |Phi_1| brackets the M7 sec 8 float  [1.6098780326e-03, 1.6098780326e-03] vs 1.6098780326e-03
+    [ok ] d=5 certified |Phi_1| brackets the M7 sec 8 float  [3.2054890108e-05, 3.2054890108e-05] vs 3.2054890108e-05
+    [ok ] enclosure is tight: relative width < 1e-20 at d=4, h=1  relative width 8.27e-82
+    [ok ] Theorem B holds at d=2 (worst ratio <= 1)  worst 0.585786 at (i,j)=(0, 39)
+    [ok ] Theorem B holds at d=3 (worst ratio <= 1)  worst 0.559245 at (i,j)=(0, 11)
+    [ok ] Theorem B holds at d=4 (worst ratio <= 1)  worst 0.528616 at (i,j)=(0, 0)
+    [ok ] Theorem B is not vacuous (worst ratio > 0.01 somewhere)
+# 20 ok, 0 FAILED
+=== certified conjugates ===
+X^2-2X-1       d=2   alpha=2.414213562  rho=0.414213562  rho*alpha=1.00000  Smith radius 6.60e-302  disjoint=True  moduli 0.41421
+X^3-2X^2-1     d=3   alpha=2.205569430  rho=0.673348091  rho*alpha=1.48512  Smith radius 4.85e-301  disjoint=True  moduli 0.67335 0.67335
+X^4-2X^3-1     d=4   alpha=2.106919340  rho=0.813796091  rho*alpha=1.71460  Smith radius 5.54e-301  disjoint=True  moduli 0.81380 0.81380 0.71667
+X^5-2X^4-1     d=5   alpha=2.055967397  rho=0.888584000  rho*alpha=1.82690  Smith radius 4.00e-301  disjoint=True  moduli 0.88858 0.88858 0.78486 0.78486
+X^6-2X^5-1     d=6   alpha=2.029074361  rho=0.930339402  rho*alpha=1.88773  Smith radius 8.51e-301  disjoint=True  moduli 0.93034 0.93034 0.83681 0.83681 0.81313
+X^7-2X^6-1     d=7   alpha=2.014942526  rho=0.954689627  rho*alpha=1.92364  Smith radius 1.10e-300  disjoint=True  moduli 0.95469 0.95469 0.87451 0.87451 0.84380 0.84380
+X^8-2X^7-1     d=8   alpha=2.007607609  rho=0.969441170  rho*alpha=1.94626  Smith radius 9.41e-301  disjoint=True  moduli 0.96944 0.96944 0.90201 0.90201 0.87003 0.87003 0.86058
+X^9-2X^8-1     d=9   alpha=2.003846663  rho=0.978696016  rho*alpha=1.96116  Smith radius 1.46e-300  disjoint=True  moduli 0.97870 0.97870 0.92237 0.92237 0.89140 0.89140 0.87789 0.87789
+X^10-2X^9-1    d=10  alpha=2.001936190  rho=0.984696472  rho*alpha=1.97130  Smith radius 1.00e-300  disjoint=True  moduli 0.98470 0.98470 0.93771 0.93771 0.90865 0.90865 0.89352 0.89352 0.88881
+X^11-2X^10-1   d=11  alpha=2.000971830  rho=0.988708619  rho*alpha=1.97838  Smith radius 6.87e-301  disjoint=True  moduli 0.98871 0.98871 0.94943 0.94943 0.92261 0.92261 0.90706 0.90706 0.89990 0.89990
+=== enclosure accounting ===
+X^2-2X-1       d=2   rho=0.414214 | eps(60,60)=2.160e-23  2piH eps=5.559e-19  OK    | need J=47  M=47   K=95   (crude K=95  ) | eps at L=12: 1.010e-02 sharp, 1.010e-02 crude (1.00x)
+X^3-2X^2-1     d=3   rho=0.673348 | eps(60,60)=2.627e-10  2piH eps=6.761e-06  weak  | need J=52  M=108  K=161  (crude K=161 ) | eps at L=12: 2.443e-01 sharp, 2.443e-01 crude (1.00x)
+X^4-2X^3-1     d=4   rho=0.813796 | eps(60,60)=3.834e-05  2piH eps=9.868e-01  weak  | need J=55  M=209  K=265  (crude K=268 ) | eps at L=12: 1.516e+00 sharp, 2.182e+00 crude (1.44x)
+X^5-2X^4-1     d=5   rho=0.888584 | eps(60,60)=1.100e-02  2piH eps=2.832e+02  NOISE | need J=57  M=368  K=426  (crude K=435 ) | eps at L=12: 4.923e+00 sharp, 1.133e+01 crude (2.30x)
+X^6-2X^5-1     d=6   rho=0.930339 | eps(60,60)=2.389e-01  2piH eps=6.149e+03  NOISE | need J=58  M=605  K=664  (crude K=686 ) | eps at L=12: 1.171e+01 sharp, 3.803e+01 crude (3.25x)
+X^7-2X^6-1     d=7   rho=0.954690 | eps(60,60)=1.501e+00  2piH eps=3.862e+04  NOISE | need J=59  M=949  K=1009 (crude K=1049) | eps at L=12: 2.234e+01 sharp, 9.491e+01 crude (4.25x)
+X^8-2X^7-1     d=8   rho=0.969441 | eps(60,60)=4.902e+00  2piH eps=1.262e+05  NOISE | need J=59  M=1425 K=1485 (crude K=1556) | eps at L=12: 3.712e+01 sharp, 1.970e+02 crude (5.31x)
+=== the Bernoulli residual, certified ===
+X^2-2X-1       d=2    sup|Phi| in [4.596235e-02, 4.596235e-02] at h*=3    PROVED    (K=12, rest <= 3.832e-02)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [3, 3, 3, 3, 3, 3, 3]
+                 sup_{h != h*} |Phi_h| <= 3.4862e-02 (attained at h=17, K=18) PROVED ; concentration |Phi_{h*}|/sup_rest = 1.318
+X^3-2X^2-1     d=3    sup|Phi| in [1.955255e-03, 1.955255e-03] at h*=1    PROVED    (K=18, rest <= 4.980e-04)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 4.8719e-04 (attained at h=36, K=40) PROVED ; concentration |Phi_{h*}|/sup_rest = 4.013
+X^4-2X^3-1     d=4    sup|Phi| in [1.609878e-03, 1.609878e-03] at h*=1    PROVED    (K=20, rest <= 1.471e-03)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 5.6228e-06 (attained at h=2, K=64) PROVED ; concentration |Phi_{h*}|/sup_rest = 286.3
+X^5-2X^4-1     d=5    sup|Phi| in [3.205489e-05, 3.205489e-05] at h*=1    PROVED    (K=24, rest <= 8.846e-06)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 1.5119e-09 (attained at h=11, K=124) PROVED ; concentration |Phi_{h*}|/sup_rest = 2.12e+04
+X^6-2X^5-1     d=6    sup|Phi| in [1.802807e-07, 1.802807e-07] at h*=1    PROVED    (K=34, rest <= 2.631e-08)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 2.6809e-13 (attained at h=3, K=184) PROVED ; concentration |Phi_{h*}|/sup_rest = 6.725e+05
+X^7-2X^6-1     d=7    sup|Phi| in [4.738540e-09, 4.738540e-09] at h*=1    PROVED    (K=42, rest <= 2.690e-09)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 9.1843e-18 (attained at h=2, K=278) PROVED ; concentration |Phi_{h*}|/sup_rest = 5.159e+08
+X^8-2X^7-1     d=8    sup|Phi| in [4.159791e-13, 4.159791e-13] at h*=1    PROVED    (K=58, rest <= 3.226e-13)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 7.8827e-23 (attained at h=2, K=398) unproved ; concentration |Phi_{h*}|/sup_rest = 5.277e+09
+=== the plateau, at degree d ===
+X^2-2X-1       d=2  seed=(2, 2)       | Thm B worst ratio 0.5858 at (i,j)=(0, 38), E=2.8284 K=1.7071 | rho*alpha=1.0000 | |Phi_{h_k}| 8.09e-04 8.09e-04 8.40e-08 1.36e-04 6.83e-05 7.78e-05 7.61e-05 7.64e-05
+X^2-2X-1       d=2  seed=(1, 1)       | Thm B worst ratio 0.5858 at (i,j)=(0, 38), E=1.4142 K=1.7071 | rho*alpha=1.0000 | |Phi_{h_k}| 8.74e-03 8.74e-03 4.60e-02 3.24e-02 3.49e-02 3.45e-02 3.45e-02 3.45e-02
+X^2-2X-1       d=2  seed=(1, 2)       | Thm B worst ratio 0.5858 at (i,j)=(0, 38), E=0.4142 K=1.7071 | rho*alpha=1.0000 | |Phi_{h_k}| 8.74e-03 8.09e-04 2.07e-05 6.24e-07 1.83e-08 5.39e-10 1.59e-11 4.67e-13
+X^3-2X^2-1     d=3  seed=(3, 2, 4)    | Thm B worst ratio 0.5595 at (i,j)=(0, 2), E=4.8047 K=1.7868 | rho*alpha=1.4851 | |Phi_{h_k}| 4.14e-04 8.27e-05 2.54e-04 4.00e-06 6.50e-05 4.98e-08 3.07e-11 8.48e-09
+X^3-2X^2-1     d=3  seed=(1, 1, 1)    | Thm B worst ratio 0.5596 at (i,j)=(0, 17), E=2.3334 K=1.7868 | rho*alpha=1.4851 | |Phi_{h_k}| 1.96e-03 1.96e-03 1.96e-03 4.14e-04 3.77e-07 3.35e-04 3.96e-07 1.05e-05
+X^3-2X^2-1     d=3  seed=(1, 2, 3)    | Thm B worst ratio 0.5595 at (i,j)=(0, 30), E=2.1621 K=1.7868 | rho*alpha=1.4851 | |Phi_{h_k}| 1.96e-03 8.27e-05 4.14e-04 3.77e-07 4.10e-07 2.45e-05 2.10e-08 7.33e-06
+X^4-2X^3-1     d=4  seed=(4, 2, 4, 8) | Thm B worst ratio 0.5145 at (i,j)=(0, 0), E=6.7309 K=1.8560 | rho*alpha=1.7146 | |Phi_{h_k}| 1.62e-08 5.62e-06 1.62e-08 2.11e-09 4.20e-10 6.82e-12 2.70e-12 1.89e-14
+X^4-2X^3-1     d=4  seed=(1, 1, 1, 1) | Thm B worst ratio 0.4395 at (i,j)=(0, 9), E=2.7568 K=1.8560 | rho*alpha=1.7146 | |Phi_{h_k}| 1.61e-03 1.61e-03 1.61e-03 1.61e-03 4.28e-09 8.06e-09 4.31e-09 1.67e-10
+X^4-2X^3-1     d=4  seed=(1, 2, 3, 4) | Thm B worst ratio 0.4588 at (i,j)=(0, 2), E=4.1148 K=1.8560 | rho*alpha=1.7146 | |Phi_{h_k}| 1.61e-03 5.62e-06 4.28e-09 1.62e-08 2.01e-10 4.20e-10 1.27e-10 1.94e-09
+X^5-2X^4-1     d=5  seed=(5, 2, 4, 8, 16) | Thm B worst ratio 0.5003 at (i,j)=(0, 0), E=8.6895 K=1.9046 | rho*alpha=1.8269 | |Phi_{h_k}| 1.54e-11 9.18e-13 8.62e-11 4.09e-10 2.99e-16 1.15e-21 3.36e-18 2.51e-18
+X^5-2X^4-1     d=5  seed=(1, 1, 1, 1, 1) | Thm B worst ratio 0.3583 at (i,j)=(0, 12), E=3.0100 K=1.9046 | rho*alpha=1.8269 | |Phi_{h_k}| 3.21e-05 3.21e-05 3.21e-05 3.21e-05 3.21e-05 2.93e-11 3.37e-12 1.52e-14
+X^5-2X^4-1     d=5  seed=(1, 2, 3, 4, 5) | Thm B worst ratio 0.3925 at (i,j)=(0, 3), E=6.1464 K=1.9046 | rho*alpha=1.8269 | |Phi_{h_k}| 3.21e-05 9.18e-13 2.93e-11 8.62e-11 1.54e-11 1.51e-09 4.28e-11 1.31e-16
+=== the reading ===
+X^2-2X-1       d=2   | residual 4.5962e-02 (h*=3) | Prop.12 bound 0.2663, slack 5.79 | concentration 1.318     | window L: trust rule 16 (H=64) / 25 (H=4096), residual scale 9 (2^L = 1e2.7, past 5 / future 4)
+X^3-2X^2-1     d=3   | residual 1.9553e-03 (h*=1) | Prop.12 bound 0.1459, slack 74.6 | concentration 4.013     | window L: trust rule 30 (H=64) / 46 (H=4096), residual scale 31 (2^L = 1e9.3, past 21 / future 10)
+X^4-2X^3-1     d=4   | residual 1.6099e-03 (h*=1) | Prop.12 bound 0.0796, slack 49.5 | concentration 286.3     | window L: trust rule 52 (H=64) / 77 (H=4096), residual scale 54 (2^L = 1e16.3, past 43 / future 11)
+X^5-2X^4-1     d=5   | residual 3.2055e-05 (h*=1) | Prop.12 bound 0.0427, slack 1.33e+03 | concentration 2.12e+04  | window L: trust rule 85 (H=64) / 126 (H=4096), residual scale 128 (2^L = 1e38.5, past 111 / future 17)
+X^6-2X^5-1     d=6   | residual 1.8028e-07 (h*=1) | Prop.12 bound 0.0225, slack 1.25e+05 | concentration 6.725e+05 | window L: trust rule 137 (H=64) / 200 (H=4096), residual scale 282 (2^L = 1e84.9, past 257 / future 25)
+X^7-2X^6-1     d=7   | residual 4.7385e-09 (h*=1) | Prop.12 bound 0.0116, slack 2.46e+06 | concentration 5.159e+08 | window L: trust rule 212 (H=64) / 308 (H=4096), residual scale 515 (2^L = 1e155.0, past 484 / future 31)
+-> /home/ralf/math/lean-code/BB61/r3a_degree.json

@@ -1,0 +1,15 @@
+# R1a pool   alpha=2.414213562  h_min=0.440687  transfer window (6,6) eps=1.01e-02  L=12  T=1e10  enclosure window (60,60)
+# resumed from /home/ralf/math/lean-code/BB61/r1b_pool256.json: rows [4, 8, 16, 32, 64], warm start at H=64
+/home/ralf/math/lean-code/BB61/m7_price.py:152: RuntimeWarning: invalid value encountered in divide
+  qw = num / (w0 * r[t0] + num)
+Traceback (most recent call last):
+  File "/home/ralf/math/lean-code/BB61/r1a_pool.py", line 252, in <module>
+    main()
+    ~~~~^^
+  File "/home/ralf/math/lean-code/BB61/r1a_pool.py", line 210, in main
+    d_circ, d_m7 = hull_distance(phi, H), hull_distance(raw, H)
+                   ~~~~~~~~~~~~~^^^^^^^^
+  File "/home/ralf/math/lean-code/BB61/r1a_pool.py", line 47, in hull_distance
+    v = np.concatenate([np.asarray(phi)[:, :H].real, np.asarray(phi)[:, :H].imag], axis=1)
+                        ~~~~~~~~~~~~~~~^^^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed

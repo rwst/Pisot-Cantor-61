@@ -1,0 +1,83 @@
+X^2-2X-1       alpha=2.41421 h_min=0.440687 eps=1.73e-03  gap=0.0
+   fourier H=1   params=2   E=0.693098  gain=0.000049  0s
+   fourier H=2   params=4   E=0.693098  gain=0.000050  1s
+   fourier H=4   params=8   E=0.691078  gain=0.002069  1s
+   fourier H=8   params=16  E=0.690119  gain=0.003028  1s
+   fourier H=16  params=32  E=0.689090  gain=0.004057  3s
+   partit  B=3   params=2   E=0.693147  ub=0.693147  gain=0.000000  split=0.014  0s
+   partit  B=5   params=4   E=0.693132  ub=0.693132  gain=0.000015  split=0.019  3s
+   partit  B=9   params=8   E=0.692473  ub=0.692473  gain=0.000675  split=0.033  7s
+   partit  B=17  params=16  E=0.692010  ub=0.692010  gain=0.001137  split=0.069  9s
+   partit  B=33  params=32  E=0.691743  ub=0.691743  gain=0.001404  split=0.125  30s
+X^2-3X+1       alpha=2.61803 h_min=0.481212 eps=6.26e-04  gap=0.0
+   fourier H=1   params=2   E=0.689242  gain=0.003906  1s
+   fourier H=2   params=4   E=0.689004  gain=0.004143  1s
+   fourier H=4   params=8   E=0.671951  gain=0.021196  2s
+   fourier H=8   params=16  E=0.648977  gain=0.044171  3s
+   fourier H=16  params=32  E=0.640337  gain=0.052810  4s
+   partit  B=3   params=2   E=0.691196  ub=0.691196  gain=0.001951  split=0.009  2s
+   partit  B=5   params=4   E=0.683946  ub=0.683946  gain=0.009202  split=0.011  7s
+   partit  B=9   params=8   E=0.677565  ub=0.677565  gain=0.015583  split=0.017  4s
+   partit  B=17  params=16  E=0.664816  ub=0.664816  gain=0.028331  split=0.026  5s
+   partit  B=33  params=32  E=0.654994  ub=0.654994  gain=0.038153  split=0.047  29s
+X^2-3X-1       alpha=3.30278 h_min=0.597382 eps=1.11e-04  gap=0.0
+   fourier H=1   params=2   E=0.689855  gain=0.003292  0s
+   fourier H=2   params=4   E=0.687838  gain=0.005309  0s
+   fourier H=4   params=8   E=0.681615  gain=0.011533  1s
+   fourier H=8   params=16  E=0.679792  gain=0.013355  1s
+   fourier H=16  params=32  E=0.672736  gain=0.020411  3s
+   partit  B=3   params=2   E=0.689290  ub=0.689290  gain=0.003857  split=0.001  2s
+   partit  B=5   params=4   E=0.683803  ub=0.683803  gain=0.009344  split=0.002  3s
+   partit  B=9   params=8   E=0.685807  ub=0.685807  gain=0.007340  split=0.003  2s
+   partit  B=17  params=16  E=0.678099  ub=0.678099  gain=0.015048  split=0.004  3s
+   partit  B=33  params=32  E=0.674107  ub=0.674107  gain=0.019040  split=0.010  5s
+X^2-4X+1       alpha=3.73205 h_min=0.658479 eps=3.37e-05  gap=0.05256
+   fourier H=1   params=2   E=0.510195  gain=0.182952  1s
+   fourier H=2   params=4   E=0.506077  gain=0.187070  1s
+   fourier H=4   params=8   E=-0.089744  gain=0.782892  11s
+   fourier H=8   params=16  E=-2.466271  gain=3.159418  29s
+   fourier H=16  params=32  E=-2.466271  gain=3.159418  10s
+   partit  B=3   params=2   E=0.541131  ub=0.541131  gain=0.152016  split=0.004  21s
+   partit  B=5   params=4   E=0.607630  ub=0.607630  gain=0.085518  split=0.005  10s
+   partit  B=9   params=8   E=0.470765  ub=0.470765  gain=0.222382  split=0.004  45s
+   partit  B=17  params=16  E=0.018070  ub=0.018070  gain=0.675077  split=0.005  9s
+   partit  B=33  params=32  E=-0.301921  ub=1.819851  gain=-1.126704  split=0.006  56s
+X^3-4X^2-3X-1  alpha=4.68578 h_min=0.514844 eps=4.91e-03  gap=0.0
+   fourier H=1   params=2   E=0.622819  gain=0.070328  0s
+   fourier H=2   params=4   E=0.619118  gain=0.074030  1s
+   fourier H=4   params=8   E=0.613799  gain=0.079348  1s
+   fourier H=8   params=16  E=0.575053  gain=0.118094  2s
+   fourier H=16  params=32  E=0.565634  gain=0.127513  5s
+   partit  B=3   params=2   E=0.661704  ub=0.661704  gain=0.031444  split=0.029  7s
+   partit  B=5   params=4   E=0.639406  ub=0.639406  gain=0.053742  split=0.059  3s
+   partit  B=9   params=8   E=0.645007  ub=0.645007  gain=0.048140  split=0.085  6s
+   partit  B=17  params=16  E=0.611834  ub=0.611834  gain=0.081314  split=0.172  21s
+   partit  B=33  params=32  E=0.603051  ub=0.603051  gain=0.090096  split=0.325  61s
+
+wrote m4_basis.json
+alpha          params fourier    partition  winner
+X^2-2X-1       2      0.693098   0.693147   fourier
+X^2-2X-1       4      0.693098   0.693132   fourier
+X^2-2X-1       8      0.691078   0.692473   fourier
+X^2-2X-1       16     0.690119   0.692010   fourier
+X^2-2X-1       32     0.689090   0.691743   fourier
+X^2-3X+1       2      0.689242   0.691196   fourier
+X^2-3X+1       4      0.689004   0.683946   partition
+X^2-3X+1       8      0.671951   0.677565   fourier
+X^2-3X+1       16     0.648977   0.664816   fourier
+X^2-3X+1       32     0.640337   0.654994   fourier
+X^2-3X-1       2      0.689855   0.689290   partition
+X^2-3X-1       4      0.687838   0.683803   partition
+X^2-3X-1       8      0.681615   0.685807   fourier
+X^2-3X-1       16     0.679792   0.678099   partition
+X^2-3X-1       32     0.672736   0.674107   fourier
+X^2-4X+1       2      0.510195   0.541131   fourier
+X^2-4X+1       4      0.506077   0.607630   fourier
+X^2-4X+1       8      -0.089744  0.470765   fourier
+X^2-4X+1       16     -2.466271  0.018070   fourier
+X^2-4X+1       32     -2.466271  1.819851   fourier
+X^3-4X^2-3X-1  2      0.622819   0.661704   fourier
+X^3-4X^2-3X-1  4      0.619118   0.639406   fourier
+X^3-4X^2-3X-1  8      0.613799   0.645007   fourier
+X^3-4X^2-3X-1  16     0.575053   0.611834   fourier
+X^3-4X^2-3X-1  32     0.565634   0.603051   fourier

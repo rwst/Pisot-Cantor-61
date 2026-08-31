@@ -1,0 +1,2 @@
+    1+sqrt2 H=128  orb+B m=8807   q<=16   delta +6.8435e-09  E_128 >= 0.448496  (h_min 0.440687)  H_flat,H_ent > 128  (152s)
+    1+sqrt2 H=256  orb+B m=8807   q<=16   delta +3.2245e-09  E_256 >= 0.398581  (h_min 0.440687)  H_flat > 256 only  (951s)

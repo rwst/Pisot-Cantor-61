@@ -1,0 +1,23 @@
+=== the Bernoulli residual, certified ===
+X^2-2X-1       d=2    sup|Phi| in [4.596235e-02, 4.596235e-02] at h*=3    PROVED    (K=12, rest <= 3.832e-02)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [3, 3, 3, 3, 3, 3, 3]
+                 sup_{h != h*} |Phi_h| <= 3.4862e-02 (attained at h=17, K=18) PROVED ; concentration |Phi_{h*}|/sup_rest = 1.318
+X^3-2X^2-1     d=3    sup|Phi| in [1.955255e-03, 1.955255e-03] at h*=1    PROVED    (K=18, rest <= 4.980e-04)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 4.8719e-04 (attained at h=36, K=40) PROVED ; concentration |Phi_{h*}|/sup_rest = 4.013
+X^4-2X^3-1     d=4    sup|Phi| in [1.609878e-03, 1.609878e-03] at h*=1    PROVED    (K=20, rest <= 1.471e-03)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 5.6228e-06 (attained at h=2, K=64) PROVED ; concentration |Phi_{h*}|/sup_rest = 286.3
+X^5-2X^4-1     d=5    sup|Phi| in [3.205489e-05, 3.205489e-05] at h*=1    PROVED    (K=24, rest <= 8.846e-06)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 1.5119e-09 (attained at h=11, K=124) PROVED ; concentration |Phi_{h*}|/sup_rest = 2.12e+04
+X^6-2X^5-1     d=6    sup|Phi| in [1.802807e-07, 1.802807e-07] at h*=1    PROVED    (K=34, rest <= 2.631e-08)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 2.6809e-13 (attained at h=3, K=184) PROVED ; concentration |Phi_{h*}|/sup_rest = 6.725e+05
+X^7-2X^6-1     d=7    sup|Phi| in [4.738540e-09, 4.738540e-09] at h*=1    PROVED    (K=42, rest <= 2.690e-09)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 9.1843e-18 (attained at h=2, K=278) PROVED ; concentration |Phi_{h*}|/sup_rest = 5.159e+08
+X^8-2X^7-1     d=8    sup|Phi| in [4.159791e-13, 4.159791e-13] at h*=1    PROVED    (K=58, rest <= 3.226e-13)
+                 argmax over H=[4, 16, 64, 256, 1024, 4096, 16384] : [1, 1, 1, 1, 1, 1, 1]
+                 sup_{h != h*} |Phi_h| <= 7.8827e-23 (attained at h=2, K=416) PROVED ; concentration |Phi_{h*}|/sup_rest = 5.277e+09
+-> /home/ralf/math/lean-code/BB61/r3a_degree.json

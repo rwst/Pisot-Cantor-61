@@ -1,0 +1,65 @@
+============================================================================================
+R2b: the entropy-free dual minimiser at 1+sqrt2.  nu_H = min_mu max_h |Phi_h|/h.
+============================================================================================
+
+# R2a's row-1 direction at L=12, H=128, reproduced: pressure_ub -2.3387, |a|_2 91.197, |a|_inf 52.467
+    L        eps  beta(a^) exact      kappa        tau   kappa/tau  kappa (P_ub)
+   12  1.010e-02       -0.026451    0.02645    27.8450    0.000950       0.02255
+   14  4.184e-03        0.880398   -0.88040    11.5338   -0.076332      -1.56119
+   16  1.733e-03        0.804635   -0.80464     4.7775   -0.168423      -1.52530
+   18  7.179e-04        0.820805   -0.82080     1.9802   -0.414506      -1.62619
+
+# nu_H^(q): the observable from ABOVE, on the hull of Bernoulli(1/2) and the
+#   periodic orbits of period <= q.  TRUE Phi (`orbit_phi_true`): no window.
+       H        q<=4        q<=6        q<=8       q<=10       q<=12       q<=14
+       8  1.6031e-02  2.9771e-03  7.7038e-07  1.2855e-12  1.3775e-12  1.4476e-12
+      16  1.6052e-02  3.1372e-03  2.3209e-03  2.4153e-06  3.7651e-11  3.8047e-12
+      32  1.6006e-02  3.2898e-03  2.7466e-03  4.6609e-04  2.3854e-05  6.8953e-06
+      64  1.5999e-02  3.3415e-03  2.5530e-03  1.2566e-03  3.6833e-04  1.7745e-04
+     128  1.5995e-02  3.3522e-03  2.6289e-03  1.1475e-03  5.5271e-04  2.6959e-04
+     256  1.5993e-02  3.3982e-03  2.6309e-03  1.1316e-03  5.7107e-04  3.0262e-04
+     512  1.5992e-02  3.4508e-03  2.6422e-03  1.1189e-03  5.6352e-04  3.0056e-04
+
+# what that costs.  (6) needs a window with 2 pi eps_L < nu_H; at a quadratic
+#   unit eps_L ~ alpha^(-L/2), so the state count grows like nu^(-2log2/log alpha).
+  exponent 2 log 2 / log alpha = 1.5729
+       H     nu_H <=  L needed       states   reading
+       8  1.4476e-12        --           --   nu_H = 0: an explicit member of K_H out of periodic orbits; (6) can NEVER fire at this H
+      16  3.8047e-12        --           --   nu_H = 0: an explicit member of K_H out of periodic orbits; (6) can NEVER fire at this H
+      32  6.8953e-06      32.7    7.035e+09   necessary, not sufficient
+      64  1.7745e-04      25.3    4.253e+07   necessary, not sufficient
+     128  2.6959e-04      24.4    2.203e+07   necessary, not sufficient
+     256  3.0262e-04      24.1    1.837e+07   necessary, not sufficient
+     512  3.0056e-04      24.1    1.857e+07   necessary, not sufficient
+
+# R1b's own theorem, as a price.  Any mu in K_{H0} has |Phi_h| = 0 for h <= H0
+#   and |Phi_h| <= 1 above it, so nu_H <= 1/(H0+1) for EVERY H.  Each degree at
+#   which non-emptiness is certified raises this machine's entry price.
+      H0     nu_H <=  L needed       states
+      64  1.5385e-02      15.2    3.806e+04
+     128  7.7519e-03      16.8    1.118e+05
+     256  3.8911e-03      18.3    3.307e+05
+     512  1.9493e-03      19.9    9.809e+05
+    1024  9.7561e-04      21.5    2.914e+06
+
+# the no-fire certificate at the windows anyone can afford: an explicit measure
+#   with max_h |Phi~_h|/h <= 2 pi eps_L blocks EVERY direction at that (H, L).
+       H      L=12      L=14      L=16      L=18      L=20      L=22      L=24
+      32       yes       yes       yes       yes       yes       yes       yes
+      64       yes       yes       yes       yes       yes       yes        no
+     128       yes       yes       yes       yes       yes       yes        no
+     256       yes       yes       yes       yes       yes       yes        no
+  ('yes' = the criterion provably cannot fire there, whatever direction is found)
+
+# entropy-free flatness at L=12 (eps 1.0101e-02); the pressure route needs H_0 = 120 here
+      H            P  pressure_ub   beta (exact)    K_H(F~)
+     64     0.683271     0.683271       0.110559  not shown
+     80     0.682070     0.682070       0.131726  not shown
+     96     0.681905     0.681905       0.136847  not shown
+    104     0.641982     0.641982       0.194629  not shown
+    112     0.628103     0.628103       0.212899  not shown
+    116     0.608786     0.608786       0.215522  not shown
+    120    -0.159976    -0.159978      -0.166776      EMPTY
+    128     2.363144     5.341301      -0.073487      EMPTY
+
+# wrote /home/ralf/math/lean-code/BB61/r2b_ergodic.json

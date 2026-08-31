@@ -1,0 +1,12 @@
+=== the chord Newton iteration ===
+d=2 H=32   L=12  | ||Phi|| 8.117e-02 -> 7.851e-03 -> 1.347e-03 -> 2.795e-04 -> 5.451e-05 -> 1.143e-05 | sup|Phi_h| 4.60e-02 -> 4.06e-06 | max|dq| 1.90e-01 | window floor 8.1e-14 | 1s
+d=3 H=32   L=12  | ||Phi|| 2.048e-03 -> 5.791e-06 -> 4.841e-08 -> 3.635e-10 -> 3.838e-12 -> 5.120e-14 | sup|Phi_h| 1.96e-03 -> 2.96e-14 | max|dq| 1.04e-02 | window floor 6.6e-14 | 2s
+d=4 H=32   L=12  | ||Phi|| 1.610e-03 -> 3.398e-06 -> 2.713e-08 -> 5.630e-09 -> 3.881e-10 -> 2.346e-09 | sup|Phi_h| 1.61e-03 -> 2.34e-09 | max|dq| 4.42e-03 | window floor 6.9e-14 | 2s
+    positivity lost at iteration 4
+d=4 H=64   L=12  | ||Phi|| 1.610e-03 -> 3.400e-06 -> 6.398e-08 -> 2.648e-04 | sup|Phi_h| 1.61e-03 -> 1.53e-04 | max|dq| 3.75e+04 | window floor 7.1e-14 | 3s
+    positivity lost at iteration 4
+d=4 H=64   L=14  | ||Phi|| 1.610e-03 -> 3.666e-06 -> 1.202e-08 -> 3.363e-05 | sup|Phi_h| 1.61e-03 -> 2.34e-05 | max|dq| 4.11e+03 | window floor 7.1e-14 | 13s
+d=3 H=64   L=14  | ||Phi|| 2.106e-03 -> 6.846e-06 -> 6.726e-08 -> 8.899e-10 -> 2.343e-11 -> 6.014e-13 | sup|Phi_h| 1.96e-03 -> 2.89e-13 | max|dq| 1.11e-02 | window floor 7.5e-14 | 11s
+    positivity lost at iteration 4
+d=4 H=128  L=14  | ||Phi|| 1.610e-03 -> 3.648e-06 -> 1.560e-08 -> 3.826e-05 | sup|Phi_h| 1.61e-03 -> 2.29e-05 | max|dq| 4.72e+03 | window floor 7.3e-14 | 22s
+-> /home/ralf/math/lean-code/BB61/r3b_jacobian.json

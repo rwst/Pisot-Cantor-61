@@ -1,0 +1,8 @@
+2+sqrt3          alpha=3.73205  h_min=0.658479  pool window (5,7) eps=4.7e-04
+   H=1    E_ub=0.510238 (|Phi|<=3.9e-10)   E_lb=0.510197  atoms=3     inconclusive (lb below the floor)  40s
+   H=2    E_ub=0.506120 (|Phi|<=3.1e-09)   E_lb=0.506079  atoms=5     inconclusive (lb below the floor)  83s
+/home/ralf/math/lean-code/BB61/m7_price.py:104: RuntimeWarning: divide by zero encountered in log
+  return float(-np.sum(pi * (p * np.log(p) + (1 - p) * np.log(1 - p))))
+/home/ralf/math/lean-code/BB61/m7_price.py:104: RuntimeWarning: invalid value encountered in multiply
+  return float(-np.sum(pi * (p * np.log(p) + (1 - p) * np.log(1 - p))))
+   H=4    E_ub=-3.851261 (|Phi|<=9.0e-01)   E_lb=0.000000  atoms=1     inconclusive (lb below the floor)  177s

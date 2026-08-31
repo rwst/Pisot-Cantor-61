@@ -1,0 +1,7 @@
+V1   PASS  E_theta = (theta/(theta-1)) C(alpha) on 80 words, 4 alpha: max dev 1.9e-120
+V2   PASS  theta^j E \subset Lambda + E, j<=24, 50 words, 5 alpha: 0 escapes, max dev 2.4e-103
+V3   PASS  Pisot: sum sin^2 = 1.2519 (tail k>=100: 3.3e-76), inf_n |Gamma(theta^n)| = 0.0491 ; non-Pisot 5/2: max|P_n| = 6.0e-01 1.3e-01 2.0e-03 9.5e-08 8.7e-19
+V4   PASS  rational log-ratio: inf_r |Gamma_th Gamma_phi|(omega^r) = 0.0359 (r<=13); irrational (ratio 0.9158): max over 10^m windows = 4.2e-03 4.4e-03 1.0e-03 1.1e-04 3.2e-06 1.7e-07 2.8e-06
+V5   PASS  (3+sqrt5)/2 N=+1 |Phi_h|=Gamma^2 dev 2.2e-16 | 2+sqrt3 N=+1 |Phi_h|=Gamma^2 dev 2.0e-15 | 1+sqrt2 N=-1 |Phi_h|=Gamma((a-1)/a)Gamma((a+1)/a) dev 1.9e-16 | 3+2sqrt2 N=+1 |Phi_h|=Gamma^2 dev 4.8e-16
+
+5/5 checks pass

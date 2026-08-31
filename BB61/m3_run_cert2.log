@@ -1,0 +1,27 @@
+X^3-5X^2-2X-1  alpha=5.40431 h_min=0.562399  H=8  (pass 1: P=0.361568 delta=0.4531)
+   X^3-5X^2-2X-1  n=8   P=0.361568 (pass 1 0.361568, drift 4.4e-14)  P_ub=0.361568  |grad|=1.81e-08  10s
+   X^3-5X^2-2X-1  n=10  P_ub=0.372723 delta=8.38e-02  P_ub+delta=0.456529  h_min=0.562399  PROVED  3s
+X^3-6X^2+2X-1  alpha=5.67882 h_min=0.578915  H=8  (pass 1: P=0.539701 delta=0.1848)
+   X^3-6X^2+2X-1  n=8   P=0.539701 (pass 1 0.539701, drift 8.9e-16)  P_ub=0.539701  |grad|=1.43e-09  2s
+   X^3-6X^2+2X-1  n=10  P_ub=0.540858 delta=3.25e-02  P_ub+delta=0.573386  h_min=0.578915  PROVED  2s
+   X^3-6X^2+2X-1  n=12  P_ub=0.541074 delta=5.73e-03  P_ub+delta=0.546802  h_min=0.578915  PROVED  37s
+X^3-6X^2+X-1   alpha=5.85844 h_min=0.589295  H=8  (pass 1: P=0.484110 delta=0.1907)
+   X^3-6X^2+X-1   n=8   P=0.484110 (pass 1 0.484110, drift 4.4e-16)  P_ub=0.484110  |grad|=6.30e-09  5s
+   X^3-6X^2+X-1   n=10  P_ub=0.486525 delta=3.25e-02  P_ub+delta=0.519066  h_min=0.589295  PROVED  2s
+X^3-6X^2+1     alpha=5.97196 h_min=0.580271  H=8  (pass 1: P=0.538705 delta=0.1292)
+   X^3-6X^2+1     n=8   P=0.538705 (pass 1 0.538705, drift 2.2e-16)  P_ub=0.538705  |grad|=8.69e-09  3s
+   X^3-6X^2+1     n=10  P_ub=0.538223 delta=2.32e-02  P_ub+delta=0.561381  h_min=0.580271  PROVED  2s
+   X^3-6X^2+1     n=12  P_ub=0.538167 delta=4.15e-03  P_ub+delta=0.542319  h_min=0.580271  PROVED  38s
+X^3-6X^2-1     alpha=6.02752 h_min=0.598779  H=8  (pass 1: P=0.532319 delta=0.1002)
+   X^3-6X^2-1     n=8   P=0.532319 (pass 1 0.532319, drift 1.1e-15)  P_ub=0.532319  |grad|=5.05e-09  3s
+   X^3-6X^2-1     n=10  P_ub=0.532683 delta=1.66e-02  P_ub+delta=0.549300  h_min=0.598779  PROVED  1s
+
+--- audit of pass-1 certificates (Collatz-Wielandt) ---
+X^2-4X+1       H=1  P=0.510195  P_ub=0.510195  delta=0.0005  P_ub+delta=0.510675  h_min=0.658479  sound
+X^2-6X+2       H=1  P=0.542261  P_ub=0.542261  delta=0.0010  P_ub+delta=0.543279  h_min=0.648782  sound
+X^3-5X^2-4X-1  H=1  P=0.536688  P_ub=0.536688  delta=0.0102  P_ub+delta=0.546857  h_min=0.581830  sound
+X^3-6X^2-2X-1  H=6  P=0.324915  P_ub=0.324915  delta=0.1307  P_ub+delta=0.455616  h_min=0.615643  sound
+X^3-7X^2+4X-1  H=8  P=-26.367018  P_ub=inf  delta=4.0384  P_ub+delta=inf  h_min=0.618732  SPURIOUS (power iteration did not certify)
+   repair cap=4.0   P=-0.200884  P_ub=-0.200884  delta=0.2608  P_ub+delta=0.059938  PROVED
+
+wrote m3_cert2.json;  5/5 pending certified;  5/5 pass-1 certificates sound

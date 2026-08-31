@@ -1,0 +1,10 @@
+alpha=3.732050808 rho=0.267949192  h_min=0.658478948  log2=0.693147181  Bernoulli |Phi_1|=0.286916
+n=8    a_1 = -2.266490 -0.000240i   P = 0.510194943   delta = 4.80e-04   P+delta = 0.510674737  PROVED  margin 0.147804
+n=9    a_1 = -2.266226 -0.000064i   P = 0.510197558   delta = 1.29e-04   P+delta = 0.510326104  PROVED  margin 0.148153
+n=10   a_1 = -2.266199 -0.000017i   P = 0.510198802   delta = 3.44e-05   P+delta = 0.510233245  PROVED  margin 0.148246
+n=11   a_1 = -2.266210 -0.000005i   P = 0.510198664   delta = 9.23e-06   P+delta = 0.510207893  PROVED  margin 0.148271
+   rational a_1 = -2.25    P = 0.510201293  delta = 9.16e-06  P+delta = 0.510210456  PROVED
+   rational a_1 = -2.3     P = 0.510209867  delta = 9.37e-06  P+delta = 0.510219234  PROVED
+   rational a_1 = -2.0     P = 0.510984586  delta = 8.14e-06  P+delta = 0.510992731  PROVED
+   rational a_1 = -2.5     P = 0.510696387  delta = 1.02e-05  P+delta = 0.510706568  PROVED
+wrote m3_2r3.json

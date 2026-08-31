@@ -1,0 +1,389 @@
+{
+ "cases": [
+  {
+   "label": "1+sqrt2, trace ladder",
+   "a": 2,
+   "b": 1,
+   "h0": 2,
+   "h1": 2,
+   "norm": -1,
+   "unit": true,
+   "lam_sym": true,
+   "alpha": 2.414213562373095,
+   "futProd": 0.008739045899429417,
+   "pastProd": 0.008739045899429417,
+   "biProd_A": 0.008739045899429417,
+   "biProd_B": 0.008739045899429417,
+   "biProd_Ac": 0.008739045899429417,
+   "err_fut": 9.103958552104591e-32,
+   "err_past": 1.7340955973981518e-31,
+   "err_reflect": 0.0,
+   "gap": 0.0
+  },
+  {
+   "label": "1+sqrt2, Pell 1,2,5,12",
+   "a": 2,
+   "b": 1,
+   "h0": 1,
+   "h1": 2,
+   "norm": -1,
+   "unit": true,
+   "lam_sym": false,
+   "alpha": 2.414213562373095,
+   "futProd": 3.7284347979806266e-32,
+   "pastProd": 3.7284347979806266e-32,
+   "biProd_A": 1.8283834213495803e-122,
+   "biProd_B": 1.8283834213495803e-122,
+   "biProd_Ac": 6.549033855604113e-121,
+   "err_fut": 3.7284347979806266e-32,
+   "err_past": 3.7284347979806266e-32,
+   "err_reflect": 6.366195513469154e-121,
+   "gap": 0.0
+  },
+  {
+   "label": "(3+sqrt13)/2, trace ladder",
+   "a": 3,
+   "b": 1,
+   "h0": 2,
+   "h1": 3,
+   "norm": -1,
+   "unit": true,
+   "lam_sym": true,
+   "alpha": 3.302775637731995,
+   "futProd": 0.07815882381984735,
+   "pastProd": 0.07815882381984735,
+   "biProd_A": 0.07815882381984735,
+   "biProd_B": 0.07815882381984735,
+   "biProd_Ac": 0.07815882381984735,
+   "err_fut": 1.6167076697823527e-41,
+   "err_past": 1.6783000477427586e-41,
+   "err_reflect": 8.756996227880969e-114,
+   "gap": 8.756996227880969e-114
+  },
+  {
+   "label": "(3+sqrt13)/2, ladder 1,4,13,43",
+   "a": 3,
+   "b": 1,
+   "h0": 1,
+   "h1": 4,
+   "norm": -1,
+   "unit": true,
+   "lam_sym": false,
+   "alpha": 3.302775637731995,
+   "futProd": 0.4004074010047121,
+   "pastProd": 0.012659790730380356,
+   "biProd_A": 0.4004074010047121,
+   "biProd_B": 0.012659790730380356,
+   "biProd_Ac": 0.012659790730380356,
+   "err_fut": 1.8475502512842044e-43,
+   "err_past": 8.225538033109081e-44,
+   "err_reflect": 9.714328852616138e-115,
+   "gap": 0.3877476102743318
+  },
+  {
+   "label": "(5+sqrt29)/2, trace ladder",
+   "a": 5,
+   "b": 1,
+   "h0": 2,
+   "h1": 5,
+   "norm": -1,
+   "unit": true,
+   "lam_sym": true,
+   "alpha": 5.192582403567252,
+   "futProd": 0.4419764577392423,
+   "pastProd": 0.4419764577392423,
+   "biProd_A": 0.4419764577392423,
+   "biProd_B": 0.4419764577392423,
+   "biProd_Ac": 0.4419764577392423,
+   "err_fut": 1.460042081407797e-56,
+   "err_past": 1.9279576585929547e-56,
+   "err_reflect": 6.593107155601868e-142,
+   "gap": 6.593107155601868e-142
+  },
+  {
+   "label": "golden, Lucas 2,1,3,4,7",
+   "a": 1,
+   "b": 1,
+   "h0": 2,
+   "h1": 1,
+   "norm": -1,
+   "unit": true,
+   "lam_sym": true,
+   "alpha": 1.618033988749895,
+   "futProd": 0.006613493035344129,
+   "pastProd": 0.006613493035344123,
+   "biProd_A": 0.006613493035344122,
+   "biProd_B": 0.006613493035344122,
+   "biProd_Ac": 0.006613493035344122,
+   "err_fut": 6.7031665555732864e-18,
+   "err_past": 4.702770168478069e-19,
+   "err_reflect": 6.6719842384175454e-68,
+   "gap": 6.6719842384175454e-68
+  },
+  {
+   "label": "golden, ladder 1,3,4,7,11",
+   "a": 1,
+   "b": 1,
+   "h0": 1,
+   "h1": 3,
+   "norm": -1,
+   "unit": true,
+   "lam_sym": false,
+   "alpha": 1.618033988749895,
+   "futProd": 0.006613493035344122,
+   "pastProd": 0.00661349303534412,
+   "biProd_A": 0.006613493035344122,
+   "biProd_B": 0.006613493035344122,
+   "biProd_Ac": 0.006613493035344122,
+   "err_fut": 1.7962983630795821e-19,
+   "err_past": 2.5603817919774357e-18,
+   "err_reflect": 1.991999904492528e-67,
+   "gap": 1.734959937345528e-67
+  },
+  {
+   "label": "2+sqrt3, trace ladder",
+   "a": 4,
+   "b": -1,
+   "h0": 2,
+   "h1": 4,
+   "norm": 1,
+   "unit": true,
+   "lam_sym": true,
+   "alpha": 3.732050807568877,
+   "futProd": 0.2869162180477625,
+   "pastProd": 0.2869162180477625,
+   "biProd_A": 0.2869162180477625,
+   "biProd_B": 0.2869162180477625,
+   "biProd_Ac": 0.2869162180477625,
+   "err_fut": 3.832481544977662e-44,
+   "err_past": 3.832481544977662e-44,
+   "err_reflect": 4.1466029762406126e-119,
+   "gap": 4.1466029762406126e-119
+  },
+  {
+   "label": "2+sqrt3, ladder 1,4,15,56",
+   "a": 4,
+   "b": -1,
+   "h0": 1,
+   "h1": 4,
+   "norm": 1,
+   "unit": true,
+   "lam_sym": false,
+   "alpha": 3.732050807568877,
+   "futProd": 0.599416186112424,
+   "pastProd": 0.599416186112424,
+   "biProd_A": 0.599416186112424,
+   "biProd_B": 0.599416186112424,
+   "biProd_Ac": 0.599416186112424,
+   "err_fut": 5.0746335977019234e-46,
+   "err_past": 5.0746335977019234e-46,
+   "err_reflect": 7.8266504601001e-120,
+   "gap": 1.0202824370686326e-118
+  },
+  {
+   "label": "2+sqrt3, ladder 3,7,25,93",
+   "a": 4,
+   "b": -1,
+   "h0": 3,
+   "h1": 7,
+   "norm": 1,
+   "unit": true,
+   "lam_sym": false,
+   "alpha": 3.732050807568877,
+   "futProd": 0.1634243806197396,
+   "pastProd": 0.1634243806197396,
+   "biProd_A": 0.1634243806197396,
+   "biProd_B": 0.1634243806197396,
+   "biProd_Ac": 0.1634243806197396,
+   "err_fut": 3.2652543258977203e-44,
+   "err_past": 3.2652543258977203e-44,
+   "err_reflect": 3.1463251547557015e-119,
+   "gap": 7.654668453880255e-119
+  },
+  {
+   "label": "NON-UNIT X^2-5X-2, trace",
+   "a": 5,
+   "b": 2,
+   "h0": 2,
+   "h1": 5,
+   "norm": -2,
+   "unit": false,
+   "lam_sym": true,
+   "alpha": 5.372281323269014,
+   "futProd": 0.007909132269545583,
+   "pastProd": 9.521450852125779e-18,
+   "biProd_A": 0.007909132269545583,
+   "biProd_B": 0.024956285480316212,
+   "biProd_Ac": 0.007909132269545583,
+   "err_fut": 1.0033701870596393e-35,
+   "err_past": 0.024956285480316205,
+   "err_reflect": 0.017047153210770633,
+   "gap": 0.017047153210770633
+  },
+  {
+   "label": "NON-UNIT X^2-4X-2, trace",
+   "a": 4,
+   "b": 2,
+   "h0": 2,
+   "h1": 4,
+   "norm": -2,
+   "unit": false,
+   "lam_sym": true,
+   "alpha": 4.449489742783178,
+   "futProd": 0.025335704633669066,
+   "pastProd": 3.151090167873921e-20,
+   "biProd_A": 0.025335704633669066,
+   "biProd_B": 0.0035759373683938657,
+   "biProd_Ac": 0.025335704633669066,
+   "err_fut": 1.1004854940927422e-28,
+   "err_past": 0.0035759373683938657,
+   "err_reflect": 0.0217597672652752,
+   "gap": 0.0217597672652752
+  }
+ ],
+ "verdict": {
+  "tendsto_futProd": {
+   "kind": "futProd(h_k) -> biProd(shapeFut), every alpha",
+   "ok": true,
+   "failures": [],
+   "worst_ratio": 0.21841571110974228
+  },
+  "tendsto_pastProd": {
+   "kind": "pastProd(h_k) -> biProd(shapePast), needs |b|=1",
+   "ok": true,
+   "failures": [],
+   "worst_ratio": 0.21841571110974228
+  },
+  "unit_hypothesis_needed": {
+   "kind": "off a unit the past factor collapses to 0, biProd(B) does not",
+   "ok": true,
+   "non_unit": [
+    [
+     "NON-UNIT X^2-5X-2, trace",
+     9.521450852125779e-18,
+     0.024956285480316212
+    ],
+    [
+     "NON-UNIT X^2-4X-2, trace",
+     3.151090167873921e-20,
+     0.0035759373683938657
+    ]
+   ]
+  },
+  "biProd_shapePast_eq_shapeFutC": {
+   "kind": "biProd(B) = biProd(A') at a unit",
+   "ok": true,
+   "failures": [],
+   "worst": 1.991999904492528e-67
+  },
+  "obs16i_when_sym": {
+   "kind": "2h1 = a h0  =>  the two limits agree",
+   "ok": true,
+   "worst": 6.6719842384175454e-68
+  },
+  "obs16i_false_in_general": {
+   "kind": "(i) as stated is FALSE without 2h1 = a h0",
+   "ok": true,
+   "witness": "(3+sqrt13)/2, ladder 1,4,13,43",
+   "futLimit": 0.4004074010047121,
+   "pastLimit": 0.012659790730380356,
+   "gap": 0.3877476102743318,
+   "note": "norm +1 ladders still agree for every h, by past_eq_future"
+  },
+  "norm_plus_one_always": {
+   "kind": "b = -1: futProd = pastProd at EVERY mode, no limit involved",
+   "ok": true,
+   "worst": 0.0
+  },
+  "rate_rho_2k": {
+   "kind": "|futProd(h_k) - biProd(A)| ~ rho^{2k} (abs_future_band)",
+   "ok": true,
+   "rates": [
+    {
+     "label": "1+sqrt2, trace ladder",
+     "exponents": [
+      2.0,
+      2.0
+     ]
+    },
+    {
+     "label": "1+sqrt2, Pell 1,2,5,12",
+     "exponents": [
+      2.0,
+      2.0
+     ]
+    },
+    {
+     "label": "(3+sqrt13)/2, trace ladder",
+     "exponents": [
+      2.0,
+      2.0
+     ]
+    },
+    {
+     "label": "(3+sqrt13)/2, ladder 1,4,13,43",
+     "exponents": [
+      2.0,
+      2.0
+     ]
+    },
+    {
+     "label": "(5+sqrt29)/2, trace ladder",
+     "exponents": [
+      2.0,
+      2.0
+     ]
+    },
+    {
+     "label": "golden, Lucas 2,1,3,4,7",
+     "exponents": [
+      1.999999999999925,
+      1.9999999999999967
+     ]
+    },
+    {
+     "label": "golden, ladder 1,3,4,7,11",
+     "exponents": [
+      2.0000000000035962,
+      2.0000000000000857
+     ]
+    },
+    {
+     "label": "2+sqrt3, trace ladder",
+     "exponents": [
+      1.9766537469317373,
+      1.9792130786288913
+     ]
+    },
+    {
+     "label": "2+sqrt3, ladder 1,4,15,56",
+     "exponents": [
+      1.978189672765273,
+      1.9804392828820963
+     ]
+    },
+    {
+     "label": "2+sqrt3, ladder 3,7,25,93",
+     "exponents": [
+      1.977179921968305,
+      1.9796311428086215
+     ]
+    },
+    {
+     "label": "NON-UNIT X^2-5X-2, trace",
+     "exponents": [
+      1.9999999953288663,
+      1.9999999997080542
+     ]
+    },
+    {
+     "label": "NON-UNIT X^2-4X-2, trace",
+     "exponents": [
+      1.9999999992425301,
+      1.999999999952658
+     ]
+    }
+   ]
+  }
+ }
+}

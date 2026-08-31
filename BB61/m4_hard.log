@@ -1,0 +1,24 @@
+X^2-3X+1       alpha=2.61803 rho=0.3820 h_min=0.481212  search (8,8) eps=6.3e-04  deep (10,10):9.1e-05 (11,11):3.5e-05 (12,12):1.3e-05
+   H=4   P~=0.671970  sum h|a|=    1.5  surrogate=0.672806  (floor 0.481212)  1s
+   H=8   P~=0.649074  sum h|a|=    4.9  surrogate=0.651884  (floor 0.481212)  4s
+   H=16  P~=0.640804  sum h|a|=    8.5  surrogate=0.645712  (floor 0.481212)  71s
+   H=24  P~=0.607170  sum h|a|=   22.3  surrogate=0.619949  (floor 0.481212)  127s
+   H=32  P~=0.598563  sum h|a|=   30.3  surrogate=0.615976  (floor 0.481212)  156s
+   H=48  P~=0.598138  sum h|a|=   31.0  surrogate=0.615952  (floor 0.481212)  193s
+   H=64  P~=0.563736  sum h|a|=   52.5  surrogate=0.593884  (floor 0.481212)  229s
+   CERT L=20  (10,10) H=64  eps=9.1e-05 Lambda_ub=0.570995  -  6s
+   CERT L=22  (11,11) H=64  eps=3.5e-05 Lambda_ub=0.566611  -  28s
+   CERT L=24  (12,12) H=64  eps=1.3e-05 Lambda_ub=0.564986  -  110s
+X^2-2X-1       alpha=2.41421 rho=0.4142 h_min=0.440687  search (8,8) eps=1.7e-03  deep (10,10):3.0e-04 (11,11):1.2e-04 (12,12):5.1e-05
+   H=4   P~=0.691156  sum h|a|=    0.2  surrogate=0.691606  (floor 0.440687)  4s
+   H=8   P~=0.690600  sum h|a|=    0.5  surrogate=0.691473  (floor 0.440687)  19s
+   H=16  P~=0.689922  sum h|a|=    0.7  surrogate=0.691286  (floor 0.440687)  56s
+   H=24  P~=0.689922  sum h|a|=    0.7  surrogate=0.691286  (floor 0.440687)  9s
+   H=32  P~=0.689922  sum h|a|=    0.7  surrogate=0.691286  (floor 0.440687)  1s
+   H=48  P~=0.689922  sum h|a|=    0.7  surrogate=0.691286  (floor 0.440687)  4s
+   H=64  P~=0.689922  sum h|a|=    0.7  surrogate=0.691286  (floor 0.440687)  4s
+   CERT L=20  (10,10) H=16  eps=3.0e-04 Lambda_ub=0.690324  -  1s
+   CERT L=22  (11,11) H=16  eps=1.2e-04 Lambda_ub=0.690086  -  6s
+   CERT L=24  (12,12) H=16  eps=5.1e-05 Lambda_ub=0.689990  -  26s
+
+m4_frontier.json now holds 7 records; 2 certified

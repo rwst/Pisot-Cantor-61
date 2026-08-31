@@ -1,0 +1,20 @@
+# R1b pool   golden2: alpha=2.618033989  abar=0.381966011  h_min=0.481212   transfer window (5,7) eps=4.29e-03   L=12   enclosure window (60,60)
+H=1    pool   17  upper(optimiser) 0.689241  entropy LP infeasible   maximin t = 5.641e-02   hull dist -0.0e+00   radius 1.48e-13   19s
+       M7 sec 4 row: upper 0.689241  lower -- (pool too small)   <<< M7 said POOL TOO SMALL; maximin says 0 is inside
+H=2    pool   33  upper(optimiser) 0.689004  lower 0.689004   maximin t = 2.936e-02   hull dist -0.0e+00   radius 1.48e-13   38s
+       M7 sec 4 row: upper 0.689004  lower 0.689004
+H=4    pool   65  upper(optimiser) 0.672111  lower 0.671937   maximin t = 1.454e-02   hull dist -0.0e+00   radius 1.48e-13   76s
+       M7 sec 4 row: upper 0.672111  lower 0.671937
+H=8    pool  129  upper(optimiser) 0.649254  lower 0.648870   maximin t = 6.038e-03   hull dist -0.0e+00   radius 1.48e-13   147s
+       M7 sec 4 row: upper 0.649254  lower 0.648870
+# R1b pool   golden2: alpha=2.618033989  abar=0.381966011  h_min=0.481212   transfer window (5,7) eps=4.29e-03   L=12   enclosure window (60,60)
+# resumed from /home/ralf/math/lean-code/BB61/r1b_pool_golden2.json: rows [1, 2, 4, 8], warm start at none (pre-xstar file)
+H=8    pool  129  upper(optimiser) 0.649254  lower 0.648870   maximin t = 6.038e-03   hull dist -0.0e+00   radius 1.48e-13   134s
+       M7 sec 4 row: upper 0.649254  lower 0.648870
+H=16   pool  257  upper(optimiser) 0.640665  lower 0.639979   maximin t = 2.657e-03   hull dist -0.0e+00   radius 1.48e-13   265s
+       M7 sec 4 row: upper 0.640665  lower 0.639979
+H=32   pool  513  upper(optimiser) 0.596576  lower 0.576990   maximin t = 7.526e-04   hull dist -0.0e+00   radius 1.48e-13   572s
+       M7 sec 4 row: upper 0.596576  lower 0.576992
+H=64   pool 1025  upper(optimiser) 0.544161  entropy LP infeasible   maximin t = INFEASIBLE   hull dist 1.6e-03   radius 1.48e-13   1268s
+       M7 sec 4 row: upper 0.544161  lower -- (pool too small)
+# wrote /home/ralf/math/lean-code/BB61/r1b_pool_golden2.json

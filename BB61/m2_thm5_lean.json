@@ -1,0 +1,49 @@
+{
+ "F1": {
+  "ok": true,
+  "msg": "the largest root is real and lies in (a, a+1) in all 91 cases (d in [2, 3, 4, 5, 6, 7, 8], a in [3, 4, 5, 7, 8, 9, 16, 17, 32, 33, 64, 65, 129])"
+ },
+ "F2": {
+  "ok": true,
+  "msg": "|z| >= 1 forces |z| >= a - 1/2 on every root of every case (tightest slack 5.000e-01)"
+ },
+ "F3": {
+  "ok": true,
+  "msg": "|z| < 1 forces |z|^{d-1} >= 1/(a+1) on every root of every case (tightest slack 2.975e-05)"
+ },
+ "F4": {
+  "ok": true,
+  "msg": "exactly one root of modulus >= 1, simple, and the product of all moduli is 1, in all 91 cases"
+ },
+ "F5": {
+  "ok": true,
+  "msg": "(a-1/2)^{2(d-1)} > (a+1)^{d-2} for 2<=d<40, 3<=a<200 -- the contradiction of the Lean count; with the cruder bound a-1 the chain degenerates to 4 <= 4 at a = 3, which is why the second pass to a - 1/2 is in the proof"
+ },
+ "F6": {
+  "ok": true,
+  "msg": "a|z|^{d-1} <= 2 and |z| <= (2/a)^{1/(d-1)} for every conjugate in all 91 cases (largest a|z|^{d-1} seen: 1.336339)"
+ },
+ "F7": {
+  "ok": true,
+  "note_rows": {
+   "4,16": 1.0032941972253282,
+   "4,17": 0.9815162168872297,
+   "5,32": 1.002150036211998,
+   "5,33": 0.9932317362423841,
+   "6,64": 1.001105969959983,
+   "6,65": 0.9973633447088084
+  }
+ },
+ "F8": {
+  "ok": true,
+  "msg": "d=2: rho = 1/alpha exactly, alpha = (a+sqrt(a^2+4))/2, and A<1 iff a>=4, for 1<=a<60; alpha_{2,3} = 3.3028 < 4 < 4.2361 = alpha_{2,4} = 2+sqrt5"
+ },
+ "F9": {
+  "ok": true,
+  "msg": "d=3: the two conjugates are a complex pair with |z|^2 alpha = 1, A log2 alpha = 3 (on the Prop. 4 ceiling) and A<1 iff a>=8, for 3<=a<60; alpha_{3,7} = 7.0203 < 8 < 8.0156 = alpha_{3,8}"
+ },
+ "F10": {
+  "ok": true,
+  "msg": "X^d - aX^{d-1} - 1 is irreducible over Q in all 49 checked (d,a)"
+ }
+}
