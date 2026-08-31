@@ -31,7 +31,11 @@ namespace QuadSetup
 
 variable (P : QuadSetup)
 
-/-- **Theorem C(i)** (Theorem 5.2(iv)).  Problem 10.61 holds at every `α` with `A(α) < 1`. -/
+/-- **Theorem C(i)** (Theorem 5.2(iv)).  Problem 10.61 holds at every **quadratic** setup with
+`A(α) < 1`.  The note states Theorem C(i) for a Pisot number of any degree `d ≥ 2`; this is the
+degree-two case, and the only form proved.  It is the sole statement here that turns
+`A(α) < 1` into non-equidistribution, so the arbitrary-degree results of Theorem C(iii) stop
+short of Problem 10.61. -/
 theorem not_equidistributed_of_routeAExponent_lt_one
     (hβ : P.β ≠ 0) (h : P.routeAExponent < 1) :
     ∀ ξ ∈ cantorSet P.α, ¬ IsEquidistributedModuloOne fun n : ℕ => ξ * P.α ^ n := sorry

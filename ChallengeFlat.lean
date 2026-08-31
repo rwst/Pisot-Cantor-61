@@ -673,7 +673,11 @@ namespace QuadSetup
 
 variable (P : QuadSetup)
 
-/-- **Theorem C(i)** (Theorem 5.2(iv)).  Problem 10.61 holds at every `α` with `A(α) < 1`. -/
+/-- **Theorem C(i)** (Theorem 5.2(iv)).  Problem 10.61 holds at every **quadratic** setup with
+`A(α) < 1`.  The note states Theorem C(i) for a Pisot number of any degree `d ≥ 2`; this is the
+degree-two case, and the only form proved.  It is the sole statement here that turns
+`A(α) < 1` into non-equidistribution, so the arbitrary-degree results of Theorem C(iii) stop
+short of Problem 10.61. -/
 theorem not_equidistributed_of_routeAExponent_lt_one
     (hβ : P.β ≠ 0) (h : P.routeAExponent < 1) :
     ∀ ξ ∈ cantorSet P.α, ¬ IsEquidistributedModuloOne fun n : ℕ => ξ * P.α ^ n := sorry
@@ -890,8 +894,12 @@ theorem norm_le_familyConjBound (hd : 2 ≤ d) (ha : 3 ≤ a) {α : ℝ} (hlt : 
     {z : ℂ} (hz : z ∈ ((familyPoly d a).map (Int.castRingHom ℂ)).roots) (hne : z ≠ (α : ℂ)) :
     ‖z‖ ≤ familyConjBound d a := sorry
 
-/-- **Theorem C(iii)** (Theorem 5.4(iii)).  If `a ≥ 2^{d+1}` then `A(α_{d,a}) < 1`, so
-Theorem C(i) fires at every member of the family. -/
+/-- **Theorem C(iii)** (Theorem 5.4(iii)).  A conditional inequality about two reals: if
+`a ≥ 2^{d+1}`, `a < α`, `0 < ρ` and `a·ρ^{d-1} ≤ 2`, then the Route A exponent formed from `α`
+and `ρ` is below one.  It does not mention the family polynomial and is not a
+non-equidistribution statement; it is an **ingredient**.  Nothing here carries it to Problem
+10.61 above degree two, since Theorem C(i) is stated for a `QuadSetup`.  At `d = 2` the family's
+members are quadratic and the first of them is `2 + √5`, which Theorem D certifies directly. -/
 theorem routeA_family_lt_one (hd : 2 ≤ d) (ha : 2 ^ (d + 1) ≤ a) {α ρ : ℝ}
     (hlt : (a : ℝ) < α) (hρ0 : 0 < ρ) (hρ : (a : ℝ) * ρ ^ (d - 1) ≤ 2) :
     Real.log 2 / Real.log α + Real.log 2 / Real.log ρ⁻¹ < 1 := sorry

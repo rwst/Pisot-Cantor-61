@@ -543,7 +543,13 @@ theorem inv_add_inv_lt_one_of_deg {L R : ℝ} (hd : 2 ≤ d)
 
 /-- **M2 Theorem 5(iii).**  If `a ≥ 2^{d+1}` then the Route A exponent of the family member is
 below one, at any positive conjugate bound `ρ` with `a·ρ^{d-1} ≤ 2` — in particular at
-`familyConjBound`, by Theorem 5(ii). -/
+`familyConjBound`, by Theorem 5(ii).
+
+This is a conditional inequality about two reals, and an **ingredient**: nothing derives Problem
+10.61 from it above degree two, because the covering criterion that would consume it,
+`QuadSetup.not_equidistributed_of_routeAExponent_lt_one`, is stated for a `QuadSetup`.  At
+`d = 2` the member *is* a `QuadSetup` — `familyQuad` — and the conclusion does follow, as
+`familyQuad_not_equidistributed`. -/
 theorem routeA_family_lt_one (hd : 2 ≤ d) (ha : 2 ^ (d + 1) ≤ a) {α ρ : ℝ}
     (hlt : (a : ℝ) < α) (hρ0 : 0 < ρ) (hρ : (a : ℝ) * ρ ^ (d - 1) ≤ 2) :
     Real.log 2 / Real.log α + Real.log 2 / Real.log ρ⁻¹ < 1 := by

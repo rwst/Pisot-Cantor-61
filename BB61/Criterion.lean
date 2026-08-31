@@ -221,9 +221,12 @@ theorem not_denseModuloOne_of_routeAExponent_lt_one
   rintro ξ ⟨ε, rfl⟩
   exact not_denseModuloOne_of_avoided hr hsub (havoid ε)
 
-/-- **Problem 10.61 holds at every `α` with `A(α) < 1`.**  This is M1 Corollary 5: the
-Route A ceiling, in effective form.  Together with the ceiling `A(α) ≥ d·log2/log α` of the
-note — so that a firing of degree `d` needs `α > 2^d` — it delimits Route A exactly. -/
+/-- **Problem 10.61 holds at every quadratic setup with `A(α) < 1`.**  This is M1 Corollary 5,
+the Route A ceiling in effective form, **at degree two**: the note states Theorem C(i) for a
+Pisot number of any degree `d ≥ 2`, and this quadratic case is the only one proved here — every
+consumer of the covering criterion, `BB61/RouteAFamily.lean` included, goes through a
+`QuadSetup`.  Together with the ceiling `A(α) ≥ d·log2/log α` of the note — so that a firing of
+degree `d` needs `α > 2^d` — it delimits Route A exactly. -/
 theorem not_equidistributed_of_routeAExponent_lt_one
     (hβ : P.β ≠ 0) (h : P.routeAExponent < 1) :
     ∀ ξ ∈ cantorSet P.α, ¬ IsEquidistributedModuloOne fun n : ℕ => ξ * P.α ^ n := by
